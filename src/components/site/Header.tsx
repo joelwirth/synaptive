@@ -80,21 +80,20 @@ export function Header({ activeCase = false }: { activeCase?: boolean }) {
 
       {/* Mobile menu overlay */}
       <div
-        className={`md:hidden fixed inset-0 top-0 z-40 transition-all duration-500 ${
+        className={`md:hidden fixed inset-0 z-40 transition-opacity duration-300 ${
           open ? "opacity-100 pointer-events-auto" : "opacity-0 pointer-events-none"
         }`}
       >
         <div className="absolute inset-0 bg-background/95 backdrop-blur-2xl" />
-        <nav className="relative h-full flex flex-col justify-center px-8 gap-2">
-          {nav.map((n, i) => (
+        <nav className="relative h-full flex flex-col justify-center px-8 gap-6">
+          {nav.map((n) => (
             <a
               key={n.label}
               href={n.to}
               onClick={() => setOpen(false)}
-              style={{ transitionDelay: open ? `${100 + i * 60}ms` : "0ms" }}
-              className={`text-4xl font-semibold tracking-tight transition-all duration-500 ${
-                open ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4"
-              } ${activeCase && n.label === "Case Studies" ? "text-primary" : "text-foreground hover:text-primary"}`}
+              className={`text-4xl font-light tracking-tight ${
+                activeCase && n.label === "Case Studies" ? "text-primary" : "text-foreground hover:text-primary transition-colors"
+              }`}
             >
               {n.label}
             </a>
@@ -102,10 +101,7 @@ export function Header({ activeCase = false }: { activeCase?: boolean }) {
           <a
             href="/#contact"
             onClick={() => setOpen(false)}
-            style={{ transitionDelay: open ? `${100 + nav.length * 60}ms` : "0ms" }}
-            className={`mt-8 inline-flex items-center gap-3 self-start rounded-full bg-primary text-primary-foreground px-6 py-3 text-base font-medium transition-all duration-500 ${
-              open ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4"
-            }`}
+            className="mt-6 inline-flex items-center gap-3 self-start rounded-full bg-primary text-primary-foreground px-6 py-3 text-base font-medium"
           >
             Let's create
             <ArrowRight className="w-4 h-4" />
