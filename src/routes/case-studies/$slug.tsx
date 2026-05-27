@@ -2,7 +2,7 @@ import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { ArrowLeft, ArrowRight, Check, Quote } from "lucide-react";
 import { Header } from "@/components/site/Header";
 import { Footer } from "@/components/site/Footer";
-import { getCase } from "@/lib/cases";
+import { getCase, type CaseStudy } from "@/lib/cases";
 
 export const Route = createFileRoute("/case-studies/$slug")({
   loader: ({ params }) => {
@@ -22,7 +22,7 @@ export const Route = createFileRoute("/case-studies/$slug")({
 });
 
 function CasePage() {
-  const c = Route.useLoaderData();
+  const c = Route.useLoaderData() as CaseStudy;
 
   return (
     <div className="min-h-screen bg-background text-foreground overflow-x-hidden">
