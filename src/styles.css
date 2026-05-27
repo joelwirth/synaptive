@@ -104,13 +104,13 @@
   will-change: transform;
 }
 .custom-cursor[data-hover="true"] {
-  width: 48px;
-  height: 48px;
-  background: rgba(215, 255, 63, 0.18);
+  width: 34px;
+  height: 34px;
+  background: rgba(215, 255, 63, 0.12);
   border-color: #D7FF3F;
   box-shadow:
-    0 0 22px 4px rgba(215, 255, 63, 0.55),
-    0 0 52px 14px rgba(215, 255, 63, 0.3);
+    0 0 14px 2px rgba(215, 255, 63, 0.45),
+    0 0 32px 8px rgba(215, 255, 63, 0.22);
 }
 .custom-cursor[data-hidden="true"] {
   opacity: 0 !important;
