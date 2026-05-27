@@ -99,11 +99,11 @@ function Landing() {
           <p className="text-primary text-xs tracking-[0.25em] uppercase mb-6">What we do</p>
           <div className="grid md:grid-cols-2 gap-10 items-start">
             <h2 className="text-4xl md:text-5xl font-semibold tracking-tight leading-tight">
-              Ideas. Strategy.<br />Visuals. Impact.
+              Ideen. Strategie.<br />Visuals. Wirkung.
             </h2>
             <p className="text-muted-foreground max-w-md">
-              We combine strategic thinking with high-end visual production to create content that
-              inspires, informs and moves your audience.
+              Wir verbinden strategisches Denken mit High-End-Produktion und schaffen Inhalte, die
+              dein Publikum inspirieren, informieren und bewegen.
             </p>
           </div>
           <div className="mt-14 grid md:grid-cols-3 gap-6">
@@ -118,7 +118,7 @@ function Landing() {
                 <h3 className="text-lg font-semibold mb-3">{s.title}</h3>
                 <p className="text-sm text-muted-foreground mb-8">{s.body}</p>
                 <a className="inline-flex items-center gap-2 text-sm text-primary" href="#work">
-                  Learn more <ArrowRight className="w-3.5 h-3.5" />
+                  Mehr erfahren <ArrowRight className="w-3.5 h-3.5" />
                 </a>
               </div>
             ))}
