@@ -1,4 +1,5 @@
 import { createServerFn } from "@tanstack/react-start";
+import { createClient } from "@supabase/supabase-js";
 import { z } from "zod";
 
 const contactSchema = z.object({
@@ -12,18 +13,18 @@ const contactSchema = z.object({
 });
 
 const TO_EMAIL = "fabio@synaptive.studio";
+const SENDER_DOMAIN = "notify.synaptive.studio";
+const FROM_ADDRESS = "Synaptive Website <notify@synaptive.studio>";
 
 export const sendContactEmail = createServerFn({ method: "POST" })
   .inputValidator((input) => contactSchema.parse(input))
   .handler(async ({ data }) => {
-    const LOVABLE_API_KEY = process.env.LOVABLE_API_KEY;
-    if (!LOVABLE_API_KEY) {
-      console.error("[contact] LOVABLE_API_KEY is missing");
+    const supabaseUrl = import.meta.env.VITE_SUPABASE_URL;
+    const serviceKey = process.env.SUPABASE_SERVICE_ROLE_KEY;
+    if (!supabaseUrl || !serviceKey) {
+      console.error("[contact] Supabase env missing");
       throw new Error("Email service is not configured yet.");
     }
-
-    const fromAddress =
-      process.env.CONTACT_FROM_EMAIL ?? "Synaptive Website <notify@synaptive.studio>";
 
     const subject = `Neue Anfrage von ${data.firstName} ${data.lastName}`;
     const lines = [
@@ -39,8 +40,8 @@ export const sendContactEmail = createServerFn({ method: "POST" })
     const text = lines.join("\n");
 
     const html = `
-      <div style="font-family: 'Helvetica Neue', Arial, sans-serif; color:#0d0d0d; line-height:1.55">
-        <h2 style="margin:0 0 16px;font-size:18px;color:#0d0d0d">Neue Anfrage über synaptive.studio</h2>
+      <div style="font-family:'Helvetica Neue',Arial,sans-serif;color:#0d0d0d;line-height:1.55">
+        <h2 style="margin:0 0 16px;font-size:18px">Neue Anfrage über synaptive.studio</h2>
         <table cellpadding="6" cellspacing="0" style="border-collapse:collapse;font-size:14px">
           <tr><td style="color:#666">Name</td><td>${escapeHtml(data.firstName)} ${escapeHtml(data.lastName)}</td></tr>
           <tr><td style="color:#666">E-Mail</td><td><a href="mailto:${escapeHtml(data.email)}">${escapeHtml(data.email)}</a></td></tr>
@@ -53,27 +54,40 @@ export const sendContactEmail = createServerFn({ method: "POST" })
       </div>
     `;
 
-    const res = await fetch("https://email.lovable.app/v1/emails", {
-      method: "POST",
-      headers: {
-        "Content-Type": "application/json",
-        Authorization: `Bearer ${LOVABLE_API_KEY}`,
-      },
-      body: JSON.stringify({
-        from: fromAddress,
-        to: TO_EMAIL,
-        reply_to: data.email,
-        subject,
-        text,
-        html,
-      }),
+    const supabase = createClient(supabaseUrl, serviceKey);
+    const messageId = `contact-${crypto.randomUUID()}`;
+
+    const payload = {
+      to: TO_EMAIL,
+      from: FROM_ADDRESS,
+      sender_domain: SENDER_DOMAIN,
+      reply_to: data.email,
+      subject,
+      html,
+      text,
+      purpose: "transactional",
+      label: "contact-form",
+      idempotency_key: messageId,
+      message_id: messageId,
+      queued_at: new Date().toISOString(),
+    };
+
+    const { error } = await supabase.rpc("enqueue_email", {
+      queue_name: "transactional_emails",
+      payload,
     });
 
-    if (!res.ok) {
-      const body = await res.text().catch(() => "");
-      console.error(`[contact] email send failed: ${res.status} ${body}`);
+    if (error) {
+      console.error(`[contact] enqueue failed: ${error.message}`);
       throw new Error("Email delivery failed.");
     }
+
+    await supabase.from("email_send_log").insert({
+      message_id: messageId,
+      template_name: "contact-form",
+      recipient_email: TO_EMAIL,
+      status: "pending",
+    });
 
     return { success: true };
   });
