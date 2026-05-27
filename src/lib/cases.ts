@@ -20,6 +20,11 @@ import dfbConductorHat from "@/assets/dfb-conductor-hat.webp";
 import dfbValleyTrain from "@/assets/dfb-valley-train.webp";
 import dfbWomanDoorway from "@/assets/dfb-woman-doorway.webp";
 
+import buhlerSpread1 from "@/assets/buhler-spread-1.webp";
+import buhlerSpread2 from "@/assets/buhler-spread-2.webp";
+import buhlerSpread3 from "@/assets/buhler-spread-3.webp";
+import buhlerSpread4 from "@/assets/buhler-spread-4.webp";
+
 export type CreditGroup = {
   title: string;
   entries: { role?: string; name: string }[];
@@ -46,6 +51,7 @@ export type CaseStudy = {
   bts: { src: string; alt: string }[];
   videos?: { src: string; alt: string }[];
   website?: { label: string; href: string };
+  links?: { label: string; href: string }[];
   credits?: CreditGroup[];
 };
 
@@ -180,6 +186,51 @@ export const cases: CaseStudy[] = [
           { name: "Blickwerk GmbH" },
         ],
       },
+    ],
+  },
+  {
+    slug: "buhler",
+    client: "Bühler Group",
+    title: "Bühler Group – Oat Mill",
+    titleAccent: "Finland.",
+    intro:
+      "Stimmungsvolle Fotoaufnahmen der modernsten Hafermühle Finnlands für das Bühler-Magazin – entstanden auf einer eigens unternommenen Reise nach Rauma.",
+    services: "Fotografie, Reportage, Editorial",
+    year: "2024",
+    heroImage: buhlerSpread1,
+    challenge:
+      "Für einen Artikel des Bühler-Magazins galt es, die modernste Hafermühle Finnlands in stimmungsvollen Bildern festzuhalten – ein markantes Industriegebäude im Hafen von Rauma, kombiniert mit technischen Details und Portraits der beteiligten Personen vor Ort.",
+    solution:
+      "Im Rahmen einer eigens dafür unternommenen Reise nach Rauma entstanden Aufnahmen, die das industrielle Umfeld, feine technische Details sowie die Menschen hinter dem Projekt zu einer kohärenten Bildstrecke verbinden. Die Bilder kamen in der redaktionellen und visuellen Kommunikation von Bühler zum Einsatz.",
+    gallery: [
+      { src: buhlerSpread1, alt: "Bühler Diagram Magazin – A Towering Transformation Spread" },
+      { src: buhlerSpread2, alt: "Bühler Diagram Magazin – Kiln und Team Spread" },
+      { src: buhlerSpread3, alt: "Bühler Diagram Magazin – Portrait und Anlagen Spread" },
+    ],
+    resultTitle: "Eine editoriale Bildstrecke mit",
+    resultAccent: "industrieller Tiefe.",
+    resultBullets: [
+      "Reportage-Shooting vor Ort in Rauma, Finnland",
+      "Industriearchitektur, technische Details und Portraits",
+      "Veröffentlichung im Bühler-Magazin »Diagram« #190",
+      "Einsatz in redaktioneller und visueller Unternehmenskommunikation",
+    ],
+    resultImage: buhlerSpread4,
+    quote:
+      "Die Bühler Group ist ein multinationaler Schweizer Maschinen- und Anlagenbauer, bekannt für Anlagen und Dienstleistungen rund um die Verarbeitung von Lebensmitteln und die Herstellung fortschrittlicher Materialien.",
+    quoteAuthor: "Bühler Group – buhlergroup.com",
+    bts: [
+      { src: buhlerSpread2, alt: "Magazin-Spread mit Kiln-Aufnahme und Team" },
+      { src: buhlerSpread3, alt: "Magazin-Spread mit Portrait und Bühler-Huller" },
+      { src: buhlerSpread4, alt: "Magazin-Spread mit Schlussportrait und Bühler-Anzeige" },
+    ],
+    links: [
+      {
+        label: "Link zum Artikel",
+        href: "https://www.buhlergroup.com/global/en/stories/oat-mill-finland.html",
+      },
+      { label: "www.buhlergroup.com", href: "https://www.buhlergroup.com" },
+      { label: "www.oatmillfinland.fi", href: "https://www.oatmillfinland.fi" },
     ],
   },
 ];
