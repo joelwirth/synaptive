@@ -111,6 +111,7 @@
   box-shadow:
     0 0 22px 4px rgba(215, 255, 63, 0.55),
     0 0 52px 14px rgba(215, 255, 63, 0.3);
+}
 .custom-cursor[data-hidden="true"] {
   opacity: 0 !important;
   transform: translate3d(-9999px, -9999px, 0) !important;
