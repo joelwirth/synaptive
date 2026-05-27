@@ -1,5 +1,5 @@
 import { Link } from "@tanstack/react-router";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, Menu, X } from "lucide-react";
 import { useEffect, useState } from "react";
 import logo from "@/assets/logo-synaptive.svg";
 
@@ -66,51 +66,34 @@ export function Header({ activeCase = false }: { activeCase?: boolean }) {
           </span>
         </a>
 
-        {/* Mobile hamburger */}
+        {/* Mobile hamburger - icon only, lime */}
         <button
           type="button"
           aria-label={open ? "Menü schliessen" : "Menü öffnen"}
           aria-expanded={open}
           onClick={() => setOpen((o) => !o)}
-          className="md:hidden relative z-[60] grid place-items-center w-11 h-11 rounded-full bg-primary text-primary-foreground hover:scale-105 active:scale-95 transition-transform"
+          className="md:hidden relative z-[60] -mr-2 p-2 text-primary hover:opacity-80 transition-opacity"
         >
-          <span className="relative block w-5 h-[14px]">
-            <span
-              className={`absolute left-0 top-0 h-[2px] w-full bg-current rounded-full transition-all duration-300 ${
-                open ? "translate-y-[6px] rotate-45" : ""
-              }`}
-            />
-            <span
-              className={`absolute left-0 top-1/2 -translate-y-1/2 h-[2px] w-full bg-current rounded-full transition-all duration-200 ${
-                open ? "opacity-0" : "opacity-100"
-              }`}
-            />
-            <span
-              className={`absolute left-0 bottom-0 h-[2px] w-full bg-current rounded-full transition-all duration-300 ${
-                open ? "-translate-y-[6px] -rotate-45" : ""
-              }`}
-            />
-          </span>
+          {open ? <X className="w-7 h-7" strokeWidth={2} /> : <Menu className="w-7 h-7" strokeWidth={2} />}
         </button>
       </div>
 
       {/* Mobile menu overlay */}
       <div
-        className={`md:hidden fixed inset-0 top-0 z-40 transition-all duration-500 ${
+        className={`md:hidden fixed inset-0 z-40 transition-opacity duration-300 ${
           open ? "opacity-100 pointer-events-auto" : "opacity-0 pointer-events-none"
         }`}
       >
         <div className="absolute inset-0 bg-background/95 backdrop-blur-2xl" />
-        <nav className="relative h-full flex flex-col justify-center px-8 gap-2">
-          {nav.map((n, i) => (
+        <nav className="relative h-full flex flex-col justify-center px-8 gap-6">
+          {nav.map((n) => (
             <a
               key={n.label}
               href={n.to}
               onClick={() => setOpen(false)}
-              style={{ transitionDelay: open ? `${100 + i * 60}ms` : "0ms" }}
-              className={`text-4xl font-semibold tracking-tight transition-all duration-500 ${
-                open ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4"
-              } ${activeCase && n.label === "Case Studies" ? "text-primary" : "text-foreground hover:text-primary"}`}
+              className={`text-4xl font-light tracking-tight ${
+                activeCase && n.label === "Case Studies" ? "text-primary" : "text-foreground hover:text-primary transition-colors"
+              }`}
             >
               {n.label}
             </a>
@@ -118,10 +101,7 @@ export function Header({ activeCase = false }: { activeCase?: boolean }) {
           <a
             href="/#contact"
             onClick={() => setOpen(false)}
-            style={{ transitionDelay: open ? `${100 + nav.length * 60}ms` : "0ms" }}
-            className={`mt-8 inline-flex items-center gap-3 self-start rounded-full bg-primary text-primary-foreground px-6 py-3 text-base font-medium transition-all duration-500 ${
-              open ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4"
-            }`}
+            className="mt-6 inline-flex items-center gap-3 self-start rounded-full bg-primary text-primary-foreground px-6 py-3 text-base font-medium"
           >
             Let's create
             <ArrowRight className="w-4 h-4" />
