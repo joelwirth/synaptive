@@ -220,17 +220,17 @@ function Landing() {
           <div>
             <p className="text-primary text-xs tracking-[0.25em] uppercase mb-6">The Studio</p>
             <h2 className="text-4xl md:text-5xl font-semibold tracking-tight leading-tight">
-              Two minds.<br />One vision.
+              Zwei Köpfe.<br />Eine Vision.
             </h2>
             <p className="mt-6 text-muted-foreground max-w-md">
-              Synaptive stands for creative excellence, honest collaboration and visuals that make a
-              difference.
+              Synaptive steht für kreative Exzellenz, ehrliche Zusammenarbeit und Visuals, die einen
+              Unterschied machen.
             </p>
             <a
               href="#contact"
               className="mt-8 inline-flex items-center gap-2 text-sm text-primary"
             >
-              More about us <ArrowRight className="w-3.5 h-3.5" />
+              Mehr über uns <ArrowRight className="w-3.5 h-3.5" />
             </a>
           </div>
           <div className="grid grid-cols-2 gap-4">
