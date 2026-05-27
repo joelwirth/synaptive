@@ -131,7 +131,7 @@ function CasePage() {
       </section>
 
       {/* Galerie */}
-      <section className="pb-24">
+      <section className="pb-16">
         <div className="mx-auto max-w-7xl px-6 lg:px-10">
           <p className="text-primary text-xs tracking-[0.25em] uppercase mb-6">Galerie</p>
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
@@ -143,6 +143,31 @@ function CasePage() {
           </div>
         </div>
       </section>
+
+      {/* Videos */}
+      {c.videos && c.videos.length > 0 && (
+        <section className="pb-24">
+          <div className="mx-auto max-w-7xl px-6 lg:px-10">
+            <p className="text-primary text-xs tracking-[0.25em] uppercase mb-6">In Motion</p>
+            <div className="grid md:grid-cols-3 gap-6">
+              {c.videos.map((v, i) => (
+                <div key={i} className="aspect-[9/16] overflow-hidden rounded-xl bg-card">
+                  <video
+                    src={v.src}
+                    aria-label={v.alt}
+                    autoPlay
+                    loop
+                    muted
+                    playsInline
+                    preload="metadata"
+                    className="w-full h-full object-cover"
+                  />
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
 
       {/* CTA */}
       <section className="pb-24">
