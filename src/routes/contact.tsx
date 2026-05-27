@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { Mail, Phone, MapPin } from "lucide-react";
+import { Phone, MapPin } from "lucide-react";
 import { Header } from "@/components/site/Header";
 import { Footer } from "@/components/site/Footer";
 import { ContactForm } from "@/components/site/ContactForm";
@@ -48,25 +48,14 @@ function ContactPage() {
             <div>
               <p className="text-xs uppercase tracking-[0.25em] text-muted-foreground mb-4">Direkt erreichbar</p>
               <div className="space-y-5">
-                <a href="mailto:hello@synaptive.studio" className="flex items-start gap-4 group">
-                  <span className="grid place-items-center w-10 h-10 rounded-full border border-border group-hover:border-primary group-hover:text-primary transition-colors">
-                    <Mail className="w-4 h-4" />
-                  </span>
-                  <div>
-                    <p className="text-xs uppercase tracking-widest text-muted-foreground">E-Mail</p>
-                    <p className="text-base text-foreground group-hover:text-primary transition-colors">
-                      hello@synaptive.studio
-                    </p>
-                  </div>
-                </a>
-                <a href="tel:+41791234567" className="flex items-start gap-4 group">
+                <a href="tel:+41712323710" className="flex items-start gap-4 group">
                   <span className="grid place-items-center w-10 h-10 rounded-full border border-border group-hover:border-primary group-hover:text-primary transition-colors">
                     <Phone className="w-4 h-4" />
                   </span>
                   <div>
                     <p className="text-xs uppercase tracking-widest text-muted-foreground">Telefon</p>
                     <p className="text-base text-foreground group-hover:text-primary transition-colors">
-                      +41 79 123 45 67
+                      +41 71 232 37 10
                     </p>
                   </div>
                 </a>
@@ -76,11 +65,13 @@ function ContactPage() {
                   </span>
                   <div>
                     <p className="text-xs uppercase tracking-widest text-muted-foreground">Studio</p>
-                    <p className="text-base text-foreground">St. Gallen, Schweiz</p>
+                    <p className="text-base text-foreground">Schweizergasse 19</p>
+                    <p className="text-base text-foreground">CH-9244 Niederuzwil</p>
                   </div>
                 </div>
               </div>
             </div>
+
 
             <div className="border-t border-border pt-8">
               <p className="text-xs uppercase tracking-[0.25em] text-muted-foreground mb-3">Antwortzeit</p>

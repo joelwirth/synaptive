@@ -17,12 +17,13 @@ export function Footer() {
             <img src={logo} alt="Synaptive" className="h-6 w-auto" />
           </Link>
           <div>
-            <p className="text-foreground">Studio in St. Gallen</p>
-            <p>Schweiz</p>
+            <p className="text-foreground">Synaptive Studio</p>
+            <p>Schweizergasse 19</p>
+            <p>CH-9244 Niederuzwil</p>
           </div>
           <div>
-            <p className="text-foreground">hello@synaptive.studio</p>
-            <p>+41 79 123 45 67</p>
+            <p className="text-foreground">+41 71 232 37 10</p>
+            <Link to="/contact" className="hover:text-primary transition-colors">Kontaktformular</Link>
           </div>
           <div>
             <p className="text-foreground">Instagram</p>

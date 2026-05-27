@@ -170,10 +170,10 @@ function CasePage() {
                   <ArrowRight className="w-4 h-4" />
                 </Link>
                 <a
-                  href="mailto:hello@synaptive.studio"
+                  href="tel:+41712323710"
                   className="text-sm text-muted-foreground hover:text-primary transition-colors"
                 >
-                  oder schreib uns direkt: <span className="text-foreground">hello@synaptive.studio</span>
+                  oder ruf uns an: <span className="text-foreground">+41 71 232 37 10</span>
                 </a>
               </div>
             </div>
