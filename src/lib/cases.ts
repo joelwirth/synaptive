@@ -16,6 +16,9 @@ import dfbConductorTicket from "@/assets/dfb-conductor-ticket.webp";
 import dfbWindowNight from "@/assets/dfb-window-night.webp";
 import dfbPortraitWoman from "@/assets/dfb-portrait-woman.webp";
 import dfbMountainPass from "@/assets/dfb-mountain-pass.webp";
+import dfbConductorHat from "@/assets/dfb-conductor-hat.webp";
+import dfbValleyTrain from "@/assets/dfb-valley-train.webp";
+import dfbWomanDoorway from "@/assets/dfb-woman-doorway.webp";
 
 export type CreditGroup = {
   title: string;
@@ -126,6 +129,9 @@ export const cases: CaseStudy[] = [
       { src: dfbWindowNight, alt: "Blick aus dem Wagenfenster bei Nacht" },
       { src: dfbPortraitWoman, alt: "Portrait einer Passagierin im Wagen" },
       { src: dfbMountainPass, alt: "Dampfzug auf der Furka-Bergstrecke" },
+      { src: dfbConductorHat, alt: "Schaffner grüsst mit Mütze im historischen Wagen" },
+      { src: dfbValleyTrain, alt: "Dampfzug im Furkatal mit Viadukt" },
+      { src: dfbWomanDoorway, alt: "Passagierin im Türrahmen des historischen Wagens" },
     ],
     website: { label: "www.dfb.ch", href: "https://www.dfb.ch" },
     credits: [
