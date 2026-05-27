@@ -182,7 +182,7 @@ function Landing() {
         <div className="mx-auto max-w-7xl px-6 lg:px-10">
           <p className="text-primary text-xs tracking-[0.25em] uppercase mb-6">Case Studies</p>
           <h2 className="text-4xl md:text-5xl font-semibold tracking-tight mb-12">
-            Recent work.
+            Aktuelle Arbeiten.
           </h2>
           <div className="grid md:grid-cols-2 gap-6">
             {cases.map((c) => (
