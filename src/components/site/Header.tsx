@@ -38,9 +38,9 @@ export function Header({ activeCase = false }: { activeCase?: boolean }) {
             : "bg-transparent"
         }`}
       >
-        <div className="mx-auto max-w-7xl px-6 lg:px-10 py-6 flex items-center justify-between">
-          <Link to="/" aria-label="Synaptive home" className="block relative z-[60]" onClick={() => setOpen(false)}>
-            <img src={logo} alt="Synaptive" className="h-7 w-auto" />
+        <div className="mx-auto max-w-7xl px-6 lg:px-10 py-3 md:py-6 flex items-center justify-between">
+          <Link to="/" aria-label="Synaptive home" className="flex items-center relative z-[60]" onClick={() => setOpen(false)}>
+            <img src={logo} alt="Synaptive" className="h-5 md:h-7 w-auto" />
           </Link>
           <nav className="hidden md:flex items-center gap-8 text-sm">
             {nav.map((n) => (
@@ -73,9 +73,9 @@ export function Header({ activeCase = false }: { activeCase?: boolean }) {
             aria-label={open ? "Menü schliessen" : "Menü öffnen"}
             aria-expanded={open}
             onClick={() => setOpen((o) => !o)}
-            className="md:hidden relative z-[70] -mr-2 p-2 text-primary hover:opacity-80 transition-opacity"
+            className="md:hidden relative z-[70] -mr-1.5 p-1.5 text-primary hover:opacity-80 transition-opacity flex items-center"
           >
-            {open ? <X className="w-7 h-7" strokeWidth={2} /> : <Menu className="w-7 h-7" strokeWidth={2} />}
+            {open ? <X className="w-6 h-6" strokeWidth={2} /> : <Menu className="w-6 h-6" strokeWidth={2} />}
           </button>
         </div>
       </header>
