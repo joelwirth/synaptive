@@ -7,7 +7,7 @@ const nav = [
   { label: "Work", to: "/#work" },
   { label: "Services", to: "/#services" },
   { label: "Studio", to: "/#studio" },
-  { label: "Case Studies", to: "/case-studies/moehl" },
+  { label: "Case Studies", to: "/case-studies/laderach" },
   { label: "Contact", to: "/#contact" },
 ];
 
