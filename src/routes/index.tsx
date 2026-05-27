@@ -28,7 +28,7 @@ export const Route = createFileRoute("/")({
   component: Landing,
 });
 
-const clients = ["ARNOLD", "MÖHL", "Clientis", "Zwicky", "ELEVATE", "SCHELL"];
+const clients = ["LÄDERACH", "ARNOLD", "Clientis", "Zwicky", "ELEVATE", "SCHELL"];
 
 const services = [
   {
@@ -152,7 +152,7 @@ function Landing() {
               </p>
               <Link
                 to="/case-studies/$slug"
-                params={{ slug: "moehl" }}
+                params={{ slug: "laderach" }}
                 className="mt-8 inline-flex items-center gap-3 rounded-full border border-border px-6 py-3 text-sm hover:border-primary hover:text-primary transition-colors"
               >
                 Unsere Arbeiten ansehen
