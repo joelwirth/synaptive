@@ -85,13 +85,13 @@ export function Header({ activeCase = false }: { activeCase?: boolean }) {
         }`}
       >
         <div className="absolute inset-0 bg-background/95 backdrop-blur-2xl" />
-        <nav className="relative h-full flex flex-col justify-center px-8 gap-6">
+        <nav className="relative h-full overflow-y-auto flex flex-col px-8 pt-28 pb-12 gap-5">
           {nav.map((n) => (
             <a
               key={n.label}
               href={n.to}
               onClick={() => setOpen(false)}
-              className={`text-4xl font-light tracking-tight ${
+              className={`text-3xl font-light tracking-tight ${
                 activeCase && n.label === "Case Studies" ? "text-primary" : "text-foreground hover:text-primary transition-colors"
               }`}
             >
@@ -101,13 +101,14 @@ export function Header({ activeCase = false }: { activeCase?: boolean }) {
           <a
             href="/#contact"
             onClick={() => setOpen(false)}
-            className="mt-6 inline-flex items-center gap-3 self-start rounded-full bg-primary text-primary-foreground px-6 py-3 text-base font-medium"
+            className="mt-8 inline-flex items-center gap-3 self-start rounded-full bg-primary text-primary-foreground px-6 py-3 text-base font-medium"
           >
             Let's create
             <ArrowRight className="w-4 h-4" />
           </a>
         </nav>
       </div>
+
     </header>
   );
 }
