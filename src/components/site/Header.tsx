@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import logo from "@/assets/logo-synaptive.svg";
 
 const nav = [
-  { label: "Work", to: "/#work" },
+  { label: "Work", to: "/work" },
   { label: "Services", to: "/#services" },
   { label: "Über uns", to: "/#studio" },
   { label: "Contact", to: "/contact" },
