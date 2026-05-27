@@ -34,7 +34,7 @@ function CasePage() {
             to="/"
             className="inline-flex items-center gap-2 text-sm text-muted-foreground hover:text-primary mb-12"
           >
-            <ArrowLeft className="w-4 h-4" /> Back to Case Studies
+            <ArrowLeft className="w-4 h-4" /> Zurück zu Case Studies
           </Link>
 
           <div className="grid md:grid-cols-2 gap-12 items-center">
@@ -47,15 +47,15 @@ function CasePage() {
 
               <div className="mt-12 grid grid-cols-3 gap-6 text-xs">
                 <div>
-                  <p className="text-muted-foreground uppercase tracking-widest mb-2">Client</p>
+                  <p className="text-muted-foreground uppercase tracking-widest mb-2">Kunde</p>
                   <p className="text-sm">{c.client}</p>
                 </div>
                 <div>
-                  <p className="text-muted-foreground uppercase tracking-widest mb-2">Services</p>
+                  <p className="text-muted-foreground uppercase tracking-widest mb-2">Leistungen</p>
                   <p className="text-sm">{c.services}</p>
                 </div>
                 <div>
-                  <p className="text-muted-foreground uppercase tracking-widest mb-2">Year</p>
+                  <p className="text-muted-foreground uppercase tracking-widest mb-2">Jahr</p>
                   <p className="text-sm">{c.year}</p>
                 </div>
               </div>
@@ -146,7 +146,7 @@ function CasePage() {
               to="/"
               className="inline-flex items-center gap-3 rounded-full border border-border px-6 py-3 text-sm hover:border-primary hover:text-primary transition-colors"
             >
-              Start your project
+              Projekt starten
               <span className="grid place-items-center w-5 h-5 rounded-full bg-primary text-primary-foreground">
                 <ArrowRight className="w-3 h-3" />
               </span>

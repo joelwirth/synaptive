@@ -34,25 +34,25 @@ const services = [
   {
     icon: Camera,
     title: "Photo & Video Production",
-    body: "High-end production for brands, products and people.",
+    body: "High-End Produktion für Marken, Produkte und Menschen.",
   },
   {
     icon: Megaphone,
     title: "Communication & Branding",
-    body: "Strong brands need clear messages and consistent visuals.",
+    body: "Starke Marken brauchen klare Botschaften und konsistente Visuals.",
   },
   {
     icon: Sparkles,
-    title: "Strategy & Concept",
-    body: "From idea to execution – we build concepts that make an impact.",
+    title: "Strategie & Konzept",
+    body: "Von der Idee bis zur Umsetzung – wir bauen Konzepte mit Wirkung.",
   },
 ];
 
 const stats = [
-  { n: "100+", l: "Projects completed" },
-  { n: "50+", l: "Happy clients" },
-  { n: "8+", l: "Years of experience" },
-  { n: "2", l: "Creative minds" },
+  { n: "100+", l: "Projekte umgesetzt" },
+  { n: "50+", l: "Zufriedene Kunden" },
+  { n: "8+", l: "Jahre Erfahrung" },
+  { n: "2", l: "Kreative Köpfe" },
 ];
 
 function Landing() {
@@ -75,16 +75,16 @@ function Landing() {
             Visual Communication Studio
           </p>
           <h1 className="text-5xl md:text-7xl lg:text-8xl font-semibold tracking-tight leading-[1.05] max-w-4xl">
-            We create visuals that <span className="text-primary">connect.</span>
+            Wir gestalten Visuals, die <span className="text-primary">verbinden.</span>
           </h1>
           <p className="mt-8 text-muted-foreground max-w-md text-base">
-            Photo, Video & Communication for brands that want to be seen and remembered.
+            Foto, Video & Kommunikation für Marken, die gesehen und erinnert werden wollen.
           </p>
           <a
             href="#work"
             className="mt-10 inline-flex items-center gap-3 rounded-full border border-border px-6 py-3 text-sm hover:border-primary hover:text-primary transition-colors"
           >
-            View our work
+            Unsere Arbeiten ansehen
             <span className="grid place-items-center w-5 h-5 rounded-full bg-primary text-primary-foreground">
               <ArrowRight className="w-3 h-3" />
             </span>
@@ -99,11 +99,11 @@ function Landing() {
           <p className="text-primary text-xs tracking-[0.25em] uppercase mb-6">What we do</p>
           <div className="grid md:grid-cols-2 gap-10 items-start">
             <h2 className="text-4xl md:text-5xl font-semibold tracking-tight leading-tight">
-              Ideas. Strategy.<br />Visuals. Impact.
+              Ideen. Strategie.<br />Visuals. Wirkung.
             </h2>
             <p className="text-muted-foreground max-w-md">
-              We combine strategic thinking with high-end visual production to create content that
-              inspires, informs and moves your audience.
+              Wir verbinden strategisches Denken mit High-End-Produktion und schaffen Inhalte, die
+              dein Publikum inspirieren, informieren und bewegen.
             </p>
           </div>
           <div className="mt-14 grid md:grid-cols-3 gap-6">
@@ -118,7 +118,7 @@ function Landing() {
                 <h3 className="text-lg font-semibold mb-3">{s.title}</h3>
                 <p className="text-sm text-muted-foreground mb-8">{s.body}</p>
                 <a className="inline-flex items-center gap-2 text-sm text-primary" href="#work">
-                  Learn more <ArrowRight className="w-3.5 h-3.5" />
+                  Mehr erfahren <ArrowRight className="w-3.5 h-3.5" />
                 </a>
               </div>
             ))}
@@ -144,17 +144,18 @@ function Landing() {
                 Visuals that work
               </p>
               <h3 className="text-3xl md:text-5xl font-semibold tracking-tight leading-tight">
-                We don't just create content. We create <span className="text-primary">results.</span>
+                Wir erschaffen nicht nur Content. Wir liefern <span className="text-primary">Ergebnisse.</span>
               </h3>
               <p className="mt-6 text-muted-foreground max-w-sm">
-                Every project is built on strategy, crafted with passion and delivered with precision.
+                Jedes Projekt basiert auf Strategie, ist mit Leidenschaft umgesetzt und mit Präzision
+                geliefert.
               </p>
               <Link
                 to="/case-studies/$slug"
                 params={{ slug: "moehl" }}
                 className="mt-8 inline-flex items-center gap-3 rounded-full border border-border px-6 py-3 text-sm hover:border-primary hover:text-primary transition-colors"
               >
-                View our work
+                Unsere Arbeiten ansehen
                 <span className="grid place-items-center w-5 h-5 rounded-full bg-primary text-primary-foreground">
                   <ArrowRight className="w-3 h-3" />
                 </span>
@@ -181,7 +182,7 @@ function Landing() {
         <div className="mx-auto max-w-7xl px-6 lg:px-10">
           <p className="text-primary text-xs tracking-[0.25em] uppercase mb-6">Case Studies</p>
           <h2 className="text-4xl md:text-5xl font-semibold tracking-tight mb-12">
-            Recent work.
+            Aktuelle Arbeiten.
           </h2>
           <div className="grid md:grid-cols-2 gap-6">
             {cases.map((c) => (
@@ -219,17 +220,17 @@ function Landing() {
           <div>
             <p className="text-primary text-xs tracking-[0.25em] uppercase mb-6">The Studio</p>
             <h2 className="text-4xl md:text-5xl font-semibold tracking-tight leading-tight">
-              Two minds.<br />One vision.
+              Zwei Köpfe.<br />Eine Vision.
             </h2>
             <p className="mt-6 text-muted-foreground max-w-md">
-              Synaptive stands for creative excellence, honest collaboration and visuals that make a
-              difference.
+              Synaptive steht für kreative Exzellenz, ehrliche Zusammenarbeit und Visuals, die einen
+              Unterschied machen.
             </p>
             <a
               href="#contact"
               className="mt-8 inline-flex items-center gap-2 text-sm text-primary"
             >
-              More about us <ArrowRight className="w-3.5 h-3.5" />
+              Mehr über uns <ArrowRight className="w-3.5 h-3.5" />
             </a>
           </div>
           <div className="grid grid-cols-2 gap-4">
