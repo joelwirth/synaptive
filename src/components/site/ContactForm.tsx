@@ -31,6 +31,7 @@ export function ContactForm() {
   const [data, setData] = useState<FormState>(initial);
   const [errors, setErrors] = useState<Partial<Record<keyof FormState, string>>>({});
   const [loading, setLoading] = useState(false);
+  const [sent, setSent] = useState(false);
   const send = useServerFn(sendContactEmail);
 
   function update<K extends keyof FormState>(key: K, value: FormState[K]) {
@@ -55,6 +56,7 @@ export function ContactForm() {
       await send({ data: parsed.data });
       toast.success("Nachricht gesendet — wir melden uns bald.");
       setData(initial);
+      setSent(true);
     } catch (err) {
       console.error(err);
       toast.error("Senden fehlgeschlagen. Bitte später nochmals versuchen.");
@@ -66,6 +68,26 @@ export function ContactForm() {
   const inputCls =
     "w-full bg-transparent border border-border px-4 py-3 text-sm text-foreground placeholder:text-muted-foreground/60 focus:outline-none focus:border-primary transition-colors";
   const labelCls = "text-xs uppercase tracking-[0.2em] text-muted-foreground mb-2 block";
+
+  if (sent) {
+    return (
+      <div className="w-full max-w-2xl border border-primary/40 bg-primary/5 p-8 md:p-10">
+        <div className="text-xs uppercase tracking-[0.25em] text-primary mb-3">Nachricht gesendet</div>
+        <h3 className="text-2xl md:text-3xl font-light text-foreground mb-3">Danke — wir haben deine Anfrage erhalten.</h3>
+        <p className="text-sm text-muted-foreground mb-6">
+          Wir melden uns innerhalb von 24 Stunden bei dir zurück.
+        </p>
+        <button
+          type="button"
+          onClick={() => setSent(false)}
+          className="inline-flex items-center gap-3 border border-border px-6 py-3 text-sm hover:border-primary hover:text-primary transition-colors"
+        >
+          Weitere Nachricht senden
+          <ArrowRight className="w-3 h-3" />
+        </button>
+      </div>
+    );
+  }
 
   return (
     <form onSubmit={onSubmit} className="w-full max-w-2xl space-y-5">
