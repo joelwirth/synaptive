@@ -240,6 +240,43 @@ function Landing() {
         </div>
       </section>
 
+      {/* CTA */}
+      <section className="pb-24">
+        <div className="mx-auto max-w-7xl px-6 lg:px-10">
+          <div className="relative overflow-hidden rounded-2xl border border-border bg-card p-10 md:p-20">
+            <div className="absolute -top-32 -right-32 w-96 h-96 rounded-full bg-primary/10 blur-3xl pointer-events-none" />
+            <div className="absolute -bottom-32 -left-32 w-96 h-96 rounded-full bg-primary/5 blur-3xl pointer-events-none" />
+            <div className="relative grid lg:grid-cols-[1.3fr_1fr] gap-10 lg:gap-16 items-center">
+              <div>
+                <p className="text-primary text-xs tracking-[0.25em] uppercase mb-6">Let's talk</p>
+                <h2 className="text-4xl md:text-6xl font-semibold tracking-tight leading-[1.05]">
+                  Lass uns über dein <span className="text-primary">Projekt</span> sprechen.
+                </h2>
+                <p className="mt-6 text-muted-foreground max-w-lg">
+                  Erzähl uns von deiner Idee, deiner Marke oder deiner Vision – wir entwickeln daraus
+                  Visuals, die verbinden und im Gedächtnis bleiben.
+                </p>
+              </div>
+              <div className="flex flex-col gap-4 lg:items-end">
+                <Link
+                  to="/contact"
+                  className="inline-flex items-center gap-3 rounded-full bg-primary text-primary-foreground px-7 py-4 text-sm font-medium hover:opacity-90 transition-opacity"
+                >
+                  Let's create
+                  <ArrowRight className="w-4 h-4" />
+                </Link>
+                <a
+                  href="tel:+41712323710"
+                  className="text-sm text-muted-foreground hover:text-primary transition-colors"
+                >
+                  oder ruf uns an: <span className="text-foreground">+41 71 232 37 10</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <Footer />
     </div>
   );
