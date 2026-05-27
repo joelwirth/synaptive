@@ -1,5 +1,5 @@
 import { Link } from "@tanstack/react-router";
-import { ArrowRight, Menu, X } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { useEffect, useState } from "react";
 import logo from "@/assets/logo-synaptive.svg";
 
@@ -67,15 +67,31 @@ export function Header({ activeCase = false }: { activeCase?: boolean }) {
             </span>
           </a>
 
-          {/* Mobile hamburger - icon only, lime */}
+          {/* Mobile hamburger - animates to X */}
           <button
             type="button"
             aria-label={open ? "Menü schliessen" : "Menü öffnen"}
             aria-expanded={open}
             onClick={() => setOpen((o) => !o)}
-            className="md:hidden relative z-[70] -mr-1.5 p-1.5 text-primary hover:opacity-80 transition-opacity flex items-center"
+            className="md:hidden relative z-[70] -mr-1.5 p-1.5 text-primary hover:opacity-80 transition-opacity flex items-center justify-center"
           >
-            {open ? <X className="w-6 h-6" strokeWidth={2} /> : <Menu className="w-6 h-6" strokeWidth={2} />}
+            <span className="relative block w-6 h-5">
+              <span
+                className={`absolute left-0 top-0 block h-0.5 w-6 bg-current transition-transform duration-300 ease-out ${
+                  open ? "translate-y-2 rotate-45" : ""
+                }`}
+              />
+              <span
+                className={`absolute left-0 top-2 block h-0.5 w-6 bg-current transition-opacity duration-200 ease-out ${
+                  open ? "opacity-0" : "opacity-100"
+                }`}
+              />
+              <span
+                className={`absolute left-0 top-4 block h-0.5 w-6 bg-current transition-transform duration-300 ease-out ${
+                  open ? "-translate-y-2 -rotate-45" : ""
+                }`}
+              />
+            </span>
           </button>
         </div>
       </header>
