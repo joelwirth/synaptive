@@ -60,6 +60,8 @@ export const cases: CaseStudy[] = [
       "Seit jeher steht Läderach für handwerkliche Perfektion, hochwertige Zutaten und Schweizer Chocolatierskunst auf höchstem Niveau.",
     quoteAuthor: "Läderach – laderach.com",
     bts: [
+      { src: laderachHalfmoonFlat, alt: "Läderach Halfmoon Box – Pralinen Selection" },
+      { src: laderachOctagonFlat, alt: "Läderach Velvet Octagon Box" },
       { src: laderachSticksHands, alt: "Frisch Schoggi Sticks Selection" },
       { src: laderachOctagonHands, alt: "Velvet Octagon Box wird geöffnet" },
       { src: laderachHalfmoonHands, alt: "Halfmoon Box wird übergeben" },
