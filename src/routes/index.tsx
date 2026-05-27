@@ -92,19 +92,6 @@ function Landing() {
         </div>
       </section>
 
-      {/* CLIENTS */}
-      <section className="border-t border-border">
-        <div className="mx-auto max-w-7xl px-6 lg:px-10 py-10">
-          <p className="text-xs text-muted-foreground mb-6">Trusted by forward-thinking brands</p>
-          <div className="flex flex-wrap items-center gap-x-12 gap-y-4 opacity-80">
-            {clients.map((c) => (
-              <span key={c} className="text-xl font-semibold tracking-tight">
-                {c}
-              </span>
-            ))}
-          </div>
-        </div>
-      </section>
 
       {/* SERVICES */}
       <section id="services" className="py-24">
