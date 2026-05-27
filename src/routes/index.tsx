@@ -144,17 +144,18 @@ function Landing() {
                 Visuals that work
               </p>
               <h3 className="text-3xl md:text-5xl font-semibold tracking-tight leading-tight">
-                We don't just create content. We create <span className="text-primary">results.</span>
+                Wir erschaffen nicht nur Content. Wir liefern <span className="text-primary">Ergebnisse.</span>
               </h3>
               <p className="mt-6 text-muted-foreground max-w-sm">
-                Every project is built on strategy, crafted with passion and delivered with precision.
+                Jedes Projekt basiert auf Strategie, ist mit Leidenschaft umgesetzt und mit Präzision
+                geliefert.
               </p>
               <Link
                 to="/case-studies/$slug"
                 params={{ slug: "moehl" }}
                 className="mt-8 inline-flex items-center gap-3 rounded-full border border-border px-6 py-3 text-sm hover:border-primary hover:text-primary transition-colors"
               >
-                View our work
+                Unsere Arbeiten ansehen
                 <span className="grid place-items-center w-5 h-5 rounded-full bg-primary text-primary-foreground">
                   <ArrowRight className="w-3 h-3" />
                 </span>
