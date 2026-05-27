@@ -48,12 +48,6 @@ const services = [
   },
 ];
 
-const stats = [
-  { n: "100+", l: "Projekte umgesetzt" },
-  { n: "50+", l: "Zufriedene Kunden" },
-  { n: "8+", l: "Jahre Erfahrung" },
-  { n: "2", l: "Kreative Köpfe" },
-];
 
 function Landing() {
   return (
@@ -165,17 +159,6 @@ function Landing() {
         </div>
       </section>
 
-      {/* STATS */}
-      <section className="py-12">
-        <div className="mx-auto max-w-7xl px-6 lg:px-10 grid grid-cols-2 md:grid-cols-4 gap-8">
-          {stats.map((s) => (
-            <div key={s.l}>
-              <p className="text-5xl font-semibold text-primary">{s.n}</p>
-              <p className="mt-2 text-sm text-muted-foreground">{s.l}</p>
-            </div>
-          ))}
-        </div>
-      </section>
 
       {/* CASE STUDIES PREVIEW */}
       <section className="py-24">
