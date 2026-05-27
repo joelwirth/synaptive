@@ -198,7 +198,7 @@ export const cases: CaseStudy[] = [
       "Stimmungsvolle Fotoaufnahmen der modernsten Hafermühle Finnlands für das Bühler-Magazin – entstanden auf einer eigens unternommenen Reise nach Rauma.",
     services: "Fotografie, Reportage, Editorial",
     year: "2024",
-    heroImage: buhlerSpread1,
+    heroImage: buhlerHero,
     challenge:
       "Für einen Artikel des Bühler-Magazins galt es, die modernste Hafermühle Finnlands in stimmungsvollen Bildern festzuhalten – ein markantes Industriegebäude im Hafen von Rauma, kombiniert mit technischen Details und Portraits der beteiligten Personen vor Ort.",
     solution:
