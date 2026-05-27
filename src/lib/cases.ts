@@ -104,7 +104,7 @@ export const cases: CaseStudy[] = [
     challenge:
       "Im Rahmen einer schweizweiten Kampagne für die Dampfbahn Furka-Bergstrecke galt es, die historische Bahn nicht nur als Eisenbahn, sondern als zeitloses Erlebnis voller Atmosphäre, Begegnungen und Geschichten zu inszenieren – mit einer modernen Bildsprache, die die Faszination der Dampftechnik ehrt.",
     solution:
-      "Entstanden ist ein cineastischer Kurzfilm sowie ein umfangreiches Asset-Paket für TV- und Radiospots, Social Media und die Passenger Screens der SOB. Ruhige, filmische Aufnahmen treffen auf authentische Momente, eindrucksvolle Landschaften und die besondere Stimmung der Furka-Bergstrecke.",
+      "Entstanden ist ein cineastischer Kurzfilm sowie ein umfangreiches Asset-Paket für TV- und Radiospots, Social Media und die Passenger Screens der Schweizerischen Südostbahn (SOB). Ruhige, filmische Aufnahmen treffen auf authentische Momente, eindrucksvolle Landschaften und die besondere Stimmung der Furka-Bergstrecke.",
     gallery: [
       { src: dfbConductorPortrait, alt: "DFB Schaffner am Wagen" },
       { src: dfbEngineerCabin, alt: "Lokführer im Führerstand" },
@@ -114,7 +114,7 @@ export const cases: CaseStudy[] = [
     resultAccent: "Landschaft und Technik.",
     resultBullets: [
       "Schweizweite Kampagne mit Kurzfilm als Herzstück",
-      "Assets für TV, Radio, Social Media und SOB Passenger Screens",
+      "Assets für TV, Radio, Social Media und Passenger Screens der Schweizerischen Südostbahn (SOB)",
       "Cineastische Bildsprache trifft historische Dampftechnik",
       "Eigens komponierter Original Score »Furka«",
     ],
