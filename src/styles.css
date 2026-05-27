@@ -4,13 +4,16 @@
 
 @custom-variant dark (&:is(.dark *));
 
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Manrope:wght@300;400;500;600;700&display=swap');
 
 @theme inline {
-  --radius-sm: calc(var(--radius) - 4px);
-  --radius-md: calc(var(--radius) - 2px);
-  --radius-lg: var(--radius);
-  --radius-xl: calc(var(--radius) + 4px);
+  --radius-sm: 0px;
+  --radius-md: 0px;
+  --radius-lg: 0px;
+  --radius-xl: 0px;
+  --radius-2xl: 0px;
+  --radius-3xl: 0px;
+  --radius-full: 0px;
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-card: var(--card);
@@ -30,37 +33,54 @@
   --color-border: var(--border);
   --color-input: var(--input);
   --color-ring: var(--ring);
+  --font-display: 'Sora', system-ui, sans-serif;
+  --font-sans: 'Manrope', system-ui, sans-serif;
 }
 
 :root {
-  --radius: 0.5rem;
-  --background: oklch(0.08 0 0);
-  --foreground: oklch(0.98 0 0);
-  --card: oklch(0.11 0 0);
-  --card-foreground: oklch(0.98 0 0);
-  --popover: oklch(0.11 0 0);
-  --popover-foreground: oklch(0.98 0 0);
-  --primary: oklch(0.92 0.21 122);
-  --primary-foreground: oklch(0.08 0 0);
-  --secondary: oklch(0.16 0 0);
-  --secondary-foreground: oklch(0.98 0 0);
-  --muted: oklch(0.16 0 0);
+  --radius: 0px;
+  /* Brand palette
+     Primary Black #050505 — background
+     Secondary Black #0D0D0D — cards/surfaces
+     Accent Lime #D7FF3F — primary accent
+     White #F5F5F3 — foreground
+  */
+  --background: oklch(0.03 0 0);          /* #050505 */
+  --foreground: oklch(0.965 0.003 95);    /* #F5F5F3 */
+  --card: oklch(0.07 0 0);                /* #0D0D0D */
+  --card-foreground: oklch(0.965 0.003 95);
+  --popover: oklch(0.07 0 0);
+  --popover-foreground: oklch(0.965 0.003 95);
+  --primary: oklch(0.96 0.21 122);        /* #D7FF3F */
+  --primary-foreground: oklch(0.03 0 0);
+  --secondary: oklch(0.12 0 0);
+  --secondary-foreground: oklch(0.965 0.003 95);
+  --muted: oklch(0.12 0 0);
   --muted-foreground: oklch(0.65 0 0);
-  --accent: oklch(0.92 0.21 122);
-  --accent-foreground: oklch(0.08 0 0);
+  --accent: oklch(0.96 0.21 122);
+  --accent-foreground: oklch(0.03 0 0);
   --destructive: oklch(0.65 0.24 27);
-  --destructive-foreground: oklch(0.98 0 0);
-  --border: oklch(0.2 0 0);
-  --input: oklch(0.2 0 0);
-  --ring: oklch(0.92 0.21 122);
+  --destructive-foreground: oklch(0.965 0.003 95);
+  --border: oklch(0.18 0 0);
+  --input: oklch(0.18 0 0);
+  --ring: oklch(0.96 0.21 122);
 }
 
 @layer base {
-  * { border-color: var(--color-border); }
+  * {
+    border-color: var(--color-border);
+    border-radius: 0 !important;
+  }
   html, body {
     background-color: var(--color-background);
     color: var(--color-foreground);
-    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    font-family: 'Manrope', system-ui, -apple-system, sans-serif;
+    font-weight: 400;
     -webkit-font-smoothing: antialiased;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Sora', system-ui, -apple-system, sans-serif;
+    font-weight: 700;
+    letter-spacing: -0.02em;
   }
 }
