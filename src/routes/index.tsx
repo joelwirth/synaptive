@@ -198,7 +198,7 @@ function Landing() {
       </section>
 
       {/* STUDIO */}
-      <section id="studio" className="py-24 border-t border-border">
+      <section id="studio" className="py-24">
         <div className="mx-auto max-w-7xl px-6 lg:px-10 grid md:grid-cols-2 gap-12 items-start">
           <div>
             <p className="text-primary text-xs tracking-[0.25em] uppercase mb-6">Über uns</p>
