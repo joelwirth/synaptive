@@ -30,61 +30,63 @@ export function Header({ activeCase = false }: { activeCase?: boolean }) {
   }, [open]);
 
   return (
-    <header
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        scrolled || open
-          ? "bg-background/40 backdrop-blur-xl border-b border-white/10 shadow-[0_8px_32px_rgba(0,0,0,0.35)]"
-          : "bg-transparent"
-      }`}
-    >
-      <div className="mx-auto max-w-7xl px-6 lg:px-10 py-6 flex items-center justify-between">
-        <Link to="/" aria-label="Synaptive home" className="block relative z-[60]" onClick={() => setOpen(false)}>
-          <img src={logo} alt="Synaptive" className="h-7 w-auto" />
-        </Link>
-        <nav className="hidden md:flex items-center gap-8 text-sm">
-          {nav.map((n) => (
-            <a
-              key={n.label}
-              href={n.to}
-              data-cursor="hide"
-              data-text={n.label}
-              className={`nav-link relative inline-block py-1 transition-colors duration-200 ${
-                activeCase && n.label === "Case Studies" ? "text-primary" : "text-foreground/80 hover:text-foreground"
-              }`}
-            >
-              {n.label}
-            </a>
-          ))}
-        </nav>
-        <a
-          href="/#contact"
-          className="hidden md:inline-flex items-center gap-2 rounded-full border border-border px-4 py-2 text-sm hover:border-primary hover:text-primary transition-colors"
-        >
-          Let's create
-          <span className="grid place-items-center w-5 h-5 rounded-full bg-primary text-primary-foreground">
-            <ArrowRight className="w-3 h-3" />
-          </span>
-        </a>
+    <>
+      <header
+        className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
+          scrolled || open
+            ? "bg-background/40 backdrop-blur-xl border-b border-white/10 shadow-[0_8px_32px_rgba(0,0,0,0.35)]"
+            : "bg-transparent"
+        }`}
+      >
+        <div className="mx-auto max-w-7xl px-6 lg:px-10 py-6 flex items-center justify-between">
+          <Link to="/" aria-label="Synaptive home" className="block relative z-[60]" onClick={() => setOpen(false)}>
+            <img src={logo} alt="Synaptive" className="h-7 w-auto" />
+          </Link>
+          <nav className="hidden md:flex items-center gap-8 text-sm">
+            {nav.map((n) => (
+              <a
+                key={n.label}
+                href={n.to}
+                data-cursor="hide"
+                data-text={n.label}
+                className={`nav-link relative inline-block py-1 transition-colors duration-200 ${
+                  activeCase && n.label === "Case Studies" ? "text-primary" : "text-foreground/80 hover:text-foreground"
+                }`}
+              >
+                {n.label}
+              </a>
+            ))}
+          </nav>
+          <a
+            href="/#contact"
+            className="hidden md:inline-flex items-center gap-2 rounded-full border border-border px-4 py-2 text-sm hover:border-primary hover:text-primary transition-colors"
+          >
+            Let's create
+            <span className="grid place-items-center w-5 h-5 rounded-full bg-primary text-primary-foreground">
+              <ArrowRight className="w-3 h-3" />
+            </span>
+          </a>
 
-        {/* Mobile hamburger - icon only, lime */}
-        <button
-          type="button"
-          aria-label={open ? "Menü schliessen" : "Menü öffnen"}
-          aria-expanded={open}
-          onClick={() => setOpen((o) => !o)}
-          className="md:hidden relative z-[60] -mr-2 p-2 text-primary hover:opacity-80 transition-opacity"
-        >
-          {open ? <X className="w-7 h-7" strokeWidth={2} /> : <Menu className="w-7 h-7" strokeWidth={2} />}
-        </button>
-      </div>
+          {/* Mobile hamburger - icon only, lime */}
+          <button
+            type="button"
+            aria-label={open ? "Menü schliessen" : "Menü öffnen"}
+            aria-expanded={open}
+            onClick={() => setOpen((o) => !o)}
+            className="md:hidden relative z-[70] -mr-2 p-2 text-primary hover:opacity-80 transition-opacity"
+          >
+            {open ? <X className="w-7 h-7" strokeWidth={2} /> : <Menu className="w-7 h-7" strokeWidth={2} />}
+          </button>
+        </div>
+      </header>
 
-      {/* Mobile menu overlay */}
+      {/* Mobile menu overlay - outside header to avoid backdrop-filter containing block */}
       <div
-        className={`md:hidden fixed inset-0 z-40 transition-opacity duration-300 ${
+        className={`md:hidden fixed inset-0 z-[55] transition-opacity duration-300 ${
           open ? "opacity-100 pointer-events-auto" : "opacity-0 pointer-events-none"
         }`}
       >
-        <div className="absolute inset-0 bg-background/95 backdrop-blur-2xl" />
+        <div className="absolute inset-0 bg-background" />
         <nav className="relative h-full overflow-y-auto flex flex-col px-8 pt-28 pb-12 gap-5">
           {nav.map((n) => (
             <a
@@ -108,7 +110,7 @@ export function Header({ activeCase = false }: { activeCase?: boolean }) {
           </a>
         </nav>
       </div>
-
-    </header>
+    </>
   );
 }
+
