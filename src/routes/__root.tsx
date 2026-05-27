@@ -9,7 +9,6 @@ import {
 } from "@tanstack/react-router";
 
 import appCss from "../styles.css?url";
-import { CustomCursor } from "@/components/site/CustomCursor";
 import { FloatingContact } from "@/components/site/FloatingContact";
 
 function NotFoundComponent() {
