@@ -23,7 +23,8 @@ export function Header({ activeCase = false }: { activeCase?: boolean }) {
               key={n.label}
               href={n.to}
               data-cursor="hide"
-              className={`nav-link relative inline-block py-1 transition-all duration-200 hover:font-bold ${
+              data-text={n.label}
+              className={`nav-link relative inline-block py-1 transition-colors duration-200 ${
                 activeCase && n.label === "Case Studies" ? "text-primary" : "text-foreground/80 hover:text-foreground"
               }`}
             >
