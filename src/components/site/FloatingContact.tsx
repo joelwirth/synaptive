@@ -1,13 +1,15 @@
 import { useEffect, useState } from "react";
 import { MessageCircle, Phone, Mail, X } from "lucide-react";
+import { useNavigate } from "@tanstack/react-router";
 
-const PHONE = "+41 79 123 45 67";
-const PHONE_HREF = "tel:+41791234567";
+const PHONE = "+41 71 232 37 10";
+const PHONE_HREF = "tel:+41712323710";
 
 export function FloatingContact() {
   const [open, setOpen] = useState(false);
   const [showTip, setShowTip] = useState(false);
   const [tipDismissed, setTipDismissed] = useState(false);
+  const navigate = useNavigate();
 
   useEffect(() => {
     const t = setTimeout(() => {
@@ -20,10 +22,9 @@ export function FloatingContact() {
     setOpen(false);
     setShowTip(false);
     setTipDismissed(true);
-    if (typeof window !== "undefined") {
-      window.location.hash = "#contact";
-    }
+    navigate({ to: "/contact" });
   };
+
 
   return (
     <div className="fixed bottom-5 right-5 z-[60] flex flex-col items-end gap-3 print:hidden">
