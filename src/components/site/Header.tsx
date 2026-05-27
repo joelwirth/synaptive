@@ -7,7 +7,7 @@ const nav = [
   { label: "Work", to: "/#work" },
   { label: "Services", to: "/#services" },
   { label: "Über uns", to: "/#studio" },
-  { label: "Contact", to: "/#contact" },
+  { label: "Contact", to: "/contact" },
 ];
 
 
@@ -58,7 +58,7 @@ export function Header({ activeCase = false }: { activeCase?: boolean }) {
             ))}
           </nav>
           <a
-            href="/#contact"
+            href="/contact"
             className="hidden md:inline-flex items-center gap-2 rounded-full border border-border px-4 py-2 text-sm hover:border-primary hover:text-primary transition-colors"
           >
             Let's create
@@ -101,7 +101,7 @@ export function Header({ activeCase = false }: { activeCase?: boolean }) {
             </a>
           ))}
           <a
-            href="/#contact"
+            href="/contact"
             onClick={() => setOpen(false)}
             className="mt-8 inline-flex items-center gap-3 self-start rounded-full bg-primary text-primary-foreground px-6 py-3 text-base font-medium"
           >

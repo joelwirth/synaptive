@@ -130,7 +130,7 @@ function CasePage() {
         </div>
       </section>
 
-      {/* BTS */}
+      {/* Galerie */}
       <section className="pb-24">
         <div className="mx-auto max-w-7xl px-6 lg:px-10">
           <p className="text-primary text-xs tracking-[0.25em] uppercase mb-6">Galerie</p>
@@ -141,19 +141,46 @@ function CasePage() {
               </div>
             ))}
           </div>
-          <div className="mt-12 flex justify-end">
-            <Link
-              to="/"
-              className="inline-flex items-center gap-3 rounded-full border border-border px-6 py-3 text-sm hover:border-primary hover:text-primary transition-colors"
-            >
-              Projekt starten
-              <span className="grid place-items-center w-5 h-5 rounded-full bg-primary text-primary-foreground">
-                <ArrowRight className="w-3 h-3" />
-              </span>
-            </Link>
+        </div>
+      </section>
+
+      {/* CTA */}
+      <section className="pb-24">
+        <div className="mx-auto max-w-7xl px-6 lg:px-10">
+          <div className="relative overflow-hidden rounded-2xl border border-border bg-card p-10 md:p-20">
+            <div className="absolute -top-32 -right-32 w-96 h-96 rounded-full bg-primary/10 blur-3xl pointer-events-none" />
+            <div className="absolute -bottom-32 -left-32 w-96 h-96 rounded-full bg-primary/5 blur-3xl pointer-events-none" />
+            <div className="relative grid lg:grid-cols-[1.3fr_1fr] gap-10 lg:gap-16 items-center">
+              <div>
+                <p className="text-primary text-xs tracking-[0.25em] uppercase mb-6">Dein nächstes Projekt</p>
+                <h2 className="text-4xl md:text-6xl font-semibold tracking-tight leading-[1.05]">
+                  Lass uns gemeinsam etwas <span className="text-primary">Grossartiges</span> erschaffen.
+                </h2>
+                <p className="mt-6 text-muted-foreground max-w-lg">
+                  Von der ersten Idee bis zur fertigen Kampagne – wir entwickeln Visuals, die deine
+                  Marke verbinden, begeistern und im Gedächtnis bleiben.
+                </p>
+              </div>
+              <div className="flex flex-col gap-4 lg:items-end">
+                <Link
+                  to="/contact"
+                  className="inline-flex items-center gap-3 rounded-full bg-primary text-primary-foreground px-7 py-4 text-sm font-medium hover:opacity-90 transition-opacity"
+                >
+                  Projekt starten
+                  <ArrowRight className="w-4 h-4" />
+                </Link>
+                <a
+                  href="mailto:hello@synaptive.studio"
+                  className="text-sm text-muted-foreground hover:text-primary transition-colors"
+                >
+                  oder schreib uns direkt: <span className="text-foreground">hello@synaptive.studio</span>
+                </a>
+              </div>
+            </div>
           </div>
         </div>
       </section>
+
 
       <Footer />
     </div>

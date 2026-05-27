@@ -210,7 +210,7 @@ function Landing() {
               Unterschied machen.
             </p>
             <a
-              href="#contact"
+              href="/contact"
               className="mt-8 inline-flex items-center gap-2 text-sm text-primary"
             >
               Mehr über uns <ArrowRight className="w-3.5 h-3.5" />
