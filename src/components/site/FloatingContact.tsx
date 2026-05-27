@@ -51,37 +51,36 @@ export function FloatingContact() {
         </div>
       )}
 
-      {/* Tooltip + button row */}
-      <div className="flex items-end gap-2">
-        {showTip && !open && (
-          <div className="relative animate-fade-in rounded-full bg-foreground text-background pl-4 pr-8 py-2 text-sm font-medium shadow-lg">
-            Kontakt aufnehmen
-            <button
-              aria-label="Schliessen"
-              onClick={(e) => {
-                e.stopPropagation();
-                setShowTip(false);
-                setTipDismissed(true);
-              }}
-              className="absolute top-1/2 -translate-y-1/2 right-2 w-5 h-5 grid place-items-center rounded-full hover:bg-background/20"
-            >
-              <X className="w-3 h-3" />
-            </button>
-          </div>
-        )}
+      {/* Tooltip above button */}
+      {showTip && !open && (
+        <div className="relative animate-fade-in rounded-full bg-foreground text-background pl-4 pr-8 py-2 text-sm font-medium shadow-lg">
+          Kontakt aufnehmen
+          <button
+            aria-label="Schliessen"
+            onClick={(e) => {
+              e.stopPropagation();
+              setShowTip(false);
+              setTipDismissed(true);
+            }}
+            className="absolute top-1/2 -translate-y-1/2 right-2 w-5 h-5 grid place-items-center rounded-full hover:bg-background/20"
+          >
+            <X className="w-3 h-3" />
+          </button>
+        </div>
+      )}
 
-        <button
-          aria-label={open ? "Kontakt schliessen" : "Kontakt öffnen"}
-          onClick={() => {
-            setOpen((v) => !v);
-            setShowTip(false);
-            setTipDismissed(true);
-          }}
-          className="relative grid place-items-center w-14 h-14 rounded-full bg-primary text-primary-foreground shadow-[0_10px_30px_-5px_rgba(215,255,63,0.5)] hover:scale-105 transition-transform"
-        >
-          {open ? <X className="w-6 h-6" /> : <MessageCircle className="w-6 h-6" />}
-        </button>
-      </div>
+      <button
+        aria-label={open ? "Kontakt schliessen" : "Kontakt öffnen"}
+        onClick={() => {
+          setOpen((v) => !v);
+          setShowTip(false);
+          setTipDismissed(true);
+        }}
+        className="relative grid place-items-center w-14 h-14 rounded-full bg-primary text-primary-foreground shadow-[0_10px_30px_-5px_rgba(215,255,63,0.5)] hover:scale-105 transition-transform"
+      >
+        {open ? <X className="w-6 h-6" /> : <MessageCircle className="w-6 h-6" />}
+      </button>
+
     </div>
   );
 }
