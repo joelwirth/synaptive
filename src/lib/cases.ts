@@ -24,6 +24,7 @@ import buhlerSpread1 from "@/assets/buhler-spread-1.webp";
 import buhlerSpread2 from "@/assets/buhler-spread-2.webp";
 import buhlerSpread3 from "@/assets/buhler-spread-3.webp";
 import buhlerSpread4 from "@/assets/buhler-spread-4.webp";
+import buhlerHero from "@/assets/buhler-hero.webp";
 
 export type CreditGroup = {
   title: string;
