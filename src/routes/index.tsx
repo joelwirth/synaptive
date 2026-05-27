@@ -163,7 +163,7 @@ function Landing() {
       {/* CASE STUDIES PREVIEW */}
       <section className="py-24">
         <div className="mx-auto max-w-7xl px-6 lg:px-10">
-          <p className="text-primary text-xs tracking-[0.25em] uppercase mb-6">Case Studies</p>
+          <p className="text-primary text-xs tracking-[0.25em] uppercase mb-6">Work</p>
           <h2 className="text-4xl md:text-5xl font-semibold tracking-tight mb-12">
             Aktuelle Arbeiten.
           </h2>

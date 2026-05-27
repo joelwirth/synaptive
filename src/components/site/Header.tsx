@@ -7,9 +7,9 @@ const nav = [
   { label: "Work", to: "/#work" },
   { label: "Services", to: "/#services" },
   { label: "Studio", to: "/#studio" },
-  { label: "Case Studies", to: "/case-studies/laderach" },
   { label: "Contact", to: "/#contact" },
 ];
+
 
 export function Header({ activeCase = false }: { activeCase?: boolean }) {
   const [scrolled, setScrolled] = useState(false);
@@ -50,7 +50,7 @@ export function Header({ activeCase = false }: { activeCase?: boolean }) {
                 data-cursor="hide"
                 data-text={n.label}
                 className={`nav-link relative inline-block py-1 transition-colors duration-200 ${
-                  activeCase && n.label === "Case Studies" ? "text-primary" : "text-foreground/80 hover:text-foreground"
+                  activeCase && n.label === "Work" ? "text-primary" : "text-foreground/80 hover:text-foreground"
                 }`}
               >
                 {n.label}
@@ -94,7 +94,7 @@ export function Header({ activeCase = false }: { activeCase?: boolean }) {
               href={n.to}
               onClick={() => setOpen(false)}
               className={`text-3xl font-light tracking-tight ${
-                activeCase && n.label === "Case Studies" ? "text-primary" : "text-foreground hover:text-primary transition-colors"
+                activeCase && n.label === "Work" ? "text-primary" : "text-foreground hover:text-primary transition-colors"
               }`}
             >
               {n.label}

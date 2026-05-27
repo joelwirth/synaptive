@@ -34,7 +34,7 @@ function CasePage() {
             to="/"
             className="inline-flex items-center gap-2 text-sm text-muted-foreground hover:text-primary mb-12"
           >
-            <ArrowLeft className="w-4 h-4" /> Zurück zu Case Studies
+            <ArrowLeft className="w-4 h-4" /> Zurück zu Work
           </Link>
 
           <div className="grid md:grid-cols-2 gap-12 items-center">
