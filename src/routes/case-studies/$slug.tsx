@@ -133,7 +133,7 @@ function CasePage() {
       {/* BTS */}
       <section className="pb-24">
         <div className="mx-auto max-w-7xl px-6 lg:px-10">
-          <p className="text-primary text-xs tracking-[0.25em] uppercase mb-6">Behind the Scenes</p>
+          <p className="text-primary text-xs tracking-[0.25em] uppercase mb-6">Galerie</p>
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
             {c.bts.map((b, i) => (
               <div key={i} className="aspect-square overflow-hidden rounded-lg bg-card">
