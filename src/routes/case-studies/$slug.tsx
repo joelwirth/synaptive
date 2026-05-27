@@ -152,13 +152,13 @@ function CasePage() {
             <div className="absolute -bottom-32 -left-32 w-96 h-96 rounded-full bg-primary/5 blur-3xl pointer-events-none" />
             <div className="relative grid lg:grid-cols-[1.3fr_1fr] gap-10 lg:gap-16 items-center">
               <div>
-                <p className="text-primary text-xs tracking-[0.25em] uppercase mb-6">Dein nächstes Projekt</p>
+                <p className="text-primary text-xs tracking-[0.25em] uppercase mb-6">Let's talk</p>
                 <h2 className="text-4xl md:text-6xl font-semibold tracking-tight leading-[1.05]">
-                  Lass uns gemeinsam etwas <span className="text-primary">Grossartiges</span> erschaffen.
+                  Lass uns über dein <span className="text-primary">Projekt</span> sprechen.
                 </h2>
                 <p className="mt-6 text-muted-foreground max-w-lg">
-                  Von der ersten Idee bis zur fertigen Kampagne – wir entwickeln Visuals, die deine
-                  Marke verbinden, begeistern und im Gedächtnis bleiben.
+                  Erzähl uns von deiner Idee, deiner Marke oder deiner Vision – wir entwickeln daraus
+                  Visuals, die verbinden und im Gedächtnis bleiben.
                 </p>
               </div>
               <div className="flex flex-col gap-4 lg:items-end">
@@ -166,7 +166,7 @@ function CasePage() {
                   to="/contact"
                   className="inline-flex items-center gap-3 rounded-full bg-primary text-primary-foreground px-7 py-4 text-sm font-medium hover:opacity-90 transition-opacity"
                 >
-                  Projekt starten
+                  Let's create
                   <ArrowRight className="w-4 h-4" />
                 </Link>
                 <a
