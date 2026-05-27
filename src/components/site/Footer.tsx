@@ -8,7 +8,7 @@ export function Footer() {
       <div className="mx-auto max-w-7xl px-6 lg:px-10 py-20">
         <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 pb-16 items-start">
           <h2 className="text-4xl md:text-6xl font-semibold tracking-tight max-w-xl">
-            Let's create something amazing <span className="text-primary">together.</span>
+            Lass uns gemeinsam etwas Grossartiges <span className="text-primary">erschaffen.</span>
           </h2>
           <ContactForm />
         </div>
@@ -18,7 +18,7 @@ export function Footer() {
           </Link>
           <div>
             <p className="text-foreground">Studio in St. Gallen</p>
-            <p>Switzerland</p>
+            <p>Schweiz</p>
           </div>
           <div>
             <p className="text-foreground">hello@synaptive.studio</p>
@@ -30,7 +30,7 @@ export function Footer() {
           </div>
           <div className="text-right md:text-left">
             <p>© 2026 Synaptive Studio</p>
-            <p>Imprint · Privacy</p>
+            <p>Impressum · Datenschutz</p>
           </div>
         </div>
       </div>
