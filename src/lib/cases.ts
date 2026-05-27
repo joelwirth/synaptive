@@ -1,4 +1,10 @@
-import caseHero from "@/assets/case-hero.jpg";
+import laderachHero from "@/assets/laderach-hero.webp";
+import laderachSticksHands from "@/assets/laderach-sticks-hands.webp";
+import laderachPralineMoon from "@/assets/laderach-praline-moon.webp";
+import laderachHalfmoonFlat from "@/assets/laderach-halfmoon-flat.webp";
+import laderachHalfmoonHands from "@/assets/laderach-halfmoon-hands.webp";
+import laderachOctagonFlat from "@/assets/laderach-octagon-flat.webp";
+import laderachOctagonHands from "@/assets/laderach-octagon-hands.webp";
 
 export type CaseStudy = {
   slug: string;
@@ -23,41 +29,41 @@ export type CaseStudy = {
 
 export const cases: CaseStudy[] = [
   {
-    slug: "moehl",
-    client: "MÖHL",
-    title: "MÖHL – Eine Marke mit Tradition und",
-    titleAccent: "Vision.",
+    slug: "laderach",
+    client: "LÄDERACH",
+    title: "LÄDERACH – Ramadan",
+    titleAccent: "Mubarak.",
     intro:
-      "Eine visuelle Identität und Kampagne, die das Erbe würdigt und gleichzeitig selbstbewusst in die Zukunft blickt.",
-    services: "Foto, Video, Branding-Kampagne",
-    year: "2024",
-    heroImage: caseHero,
+      "Internationale Ramadan-Kampagne für Läderach – hochwertige Foto- und Video-Assets für Franchise-Partner in den Emiraten, der Türkei, Indonesien, UK und Nordamerika.",
+    services: "Foto, Video, Kampagne",
+    year: "2025",
+    heroImage: laderachHero,
     challenge:
-      "Möhl ist ein Schweizer Unternehmen mit über 125 Jahren Geschichte. Unsere Aufgabe war es, den Markenauftritt zu modernisieren und gleichzeitig die Wurzeln und Authentizität zu bewahren.",
+      "Im Rahmen der internationalen Ramadan-Kampagne von Läderach galt es, hochwertige Foto- und Video-Assets für Franchise-Partner in den Regionen Emirate, Türkei, Indonesien, United Kingdom sowie Nordamerika zu realisieren – konsequent ausgerichtet auf die Premium-Positionierung der Marke.",
     solution:
-      "Wir haben ein visuelles Konzept entwickelt, das natürliche Elemente, authentische Momente und eine moderne Bildsprache verbindet – um die Relevanz der Marke zu stärken.",
+      "Wir führten die bestehende Bildsprache präzise weiter und stärkten sie in Qualität und zeitgemässer Ausrichtung. Produktaufnahmen wurden mit subtilen, menschlichen Elementen ergänzt, die das Teilen und Schenken während Ramadan atmosphärisch aufgreifen – in einer warmen, intimen Lichtstimmung nach Sonnenuntergang.",
     gallery: [
-      { src: "https://images.unsplash.com/photo-1568702846914-96b305d2aaeb?w=800&q=80", alt: "Äpfel Nahaufnahme" },
-      { src: "https://images.unsplash.com/photo-1570913149827-d2ac84ab3f9a?w=800&q=80", alt: "Hände mit Äpfeln" },
-      { src: "https://images.unsplash.com/photo-1444858291040-58f756a3bdd6?w=800&q=80", alt: "Obstgarten im Sonnenuntergang" },
+      { src: laderachHalfmoonFlat, alt: "Läderach Halfmoon Box – Pralinen Selection" },
+      { src: laderachOctagonFlat, alt: "Läderach Velvet Octagon Box – 49pc Pralinen" },
+      { src: laderachPralineMoon, alt: "Läderach Praline mit Ramadan-Mond-Motiv" },
     ],
-    resultTitle: "Ein starker Markenauftritt über",
-    resultAccent: "alle Kanäle.",
+    resultTitle: "Eine Bildwelt mit ruhiger Eleganz und",
+    resultAccent: "zeitloser Tiefe.",
     resultBullets: [
-      "Konsistente visuelle Identität",
-      "Emotionales Storytelling",
-      "Stärkere Markenbindung",
-      "Höhere Markenbekanntheit",
+      "Konsequente Weiterführung der Premium-Bildsprache",
+      "Foto- und Video-Assets für 5 internationale Regionen",
+      "Warme, intime Lichtstimmung nach Sonnenuntergang",
+      "Atmosphärisches Storytelling rund um Teilen und Schenken",
     ],
-    resultImage: caseHero,
+    resultImage: laderachHalfmoonHands,
     quote:
-      "Synaptive hat unsere Geschichte verstanden und in Visuals übersetzt, die unsere Marke wirklich repräsentieren.",
-    quoteAuthor: "Sandro Möhl, CEO Möhl",
+      "Seit jeher steht Läderach für handwerkliche Perfektion, hochwertige Zutaten und Schweizer Chocolatierskunst auf höchstem Niveau.",
+    quoteAuthor: "Läderach – laderach.com",
     bts: [
-      { src: "https://images.unsplash.com/photo-1518930259200-3e5b8f0d9514?w=600&q=80", alt: "BTS Kamera" },
-      { src: "https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?w=600&q=80", alt: "BTS Team" },
-      { src: "https://images.unsplash.com/photo-1517603516294-4b289d12d49a?w=600&q=80", alt: "BTS Shoot" },
-      { src: "https://images.unsplash.com/photo-1610397962076-02407a169a82?w=600&q=80", alt: "BTS Äpfel" },
+      { src: laderachSticksHands, alt: "Frisch Schoggi Sticks Selection" },
+      { src: laderachOctagonHands, alt: "Velvet Octagon Box wird geöffnet" },
+      { src: laderachHalfmoonHands, alt: "Halfmoon Box wird übergeben" },
+      { src: laderachPralineMoon, alt: "Praline mit Mond-Motiv in der Hand" },
     ],
   },
 ];
