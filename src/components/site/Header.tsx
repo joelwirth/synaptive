@@ -7,9 +7,9 @@ const nav = [
   { label: "Work", to: "/#work" },
   { label: "Services", to: "/#services" },
   { label: "Studio", to: "/#studio" },
-  { label: "Case Studies", to: "/case-studies/laderach" },
   { label: "Contact", to: "/#contact" },
 ];
+
 
 export function Header({ activeCase = false }: { activeCase?: boolean }) {
   const [scrolled, setScrolled] = useState(false);
