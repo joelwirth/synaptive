@@ -146,7 +146,7 @@ function CasePage() {
               to="/"
               className="inline-flex items-center gap-3 rounded-full border border-border px-6 py-3 text-sm hover:border-primary hover:text-primary transition-colors"
             >
-              Start your project
+              Projekt starten
               <span className="grid place-items-center w-5 h-5 rounded-full bg-primary text-primary-foreground">
                 <ArrowRight className="w-3 h-3" />
               </span>
