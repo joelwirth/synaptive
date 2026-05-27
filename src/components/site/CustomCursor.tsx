@@ -3,6 +3,7 @@ import { useEffect, useRef, useState } from "react";
 export function CustomCursor() {
   const dotRef = useRef<HTMLDivElement>(null);
   const [hovering, setHovering] = useState(false);
+  const [hidden, setHidden] = useState(false);
   const [visible, setVisible] = useState(false);
 
   useEffect(() => {
@@ -16,7 +17,12 @@ export function CustomCursor() {
     };
     const onOver = (e: MouseEvent) => {
       const el = e.target as HTMLElement;
-      setHovering(!!el.closest('a, button, [role="button"], input, textarea, select, label'));
+      const hideTarget = el.closest('[data-cursor="hide"]');
+      setHidden(!!hideTarget);
+      setHovering(
+        !hideTarget &&
+          !!el.closest('a, button, [role="button"], input, textarea, select, label'),
+      );
     };
     const onLeave = () => setVisible(false);
     const onEnter = () => setVisible(true);
@@ -43,7 +49,8 @@ export function CustomCursor() {
       aria-hidden
       className="custom-cursor"
       data-hover={hovering ? "true" : "false"}
-      style={{ opacity: visible ? 1 : 0 }}
+      data-hidden={hidden ? "true" : "false"}
+      style={{ opacity: visible && !hidden ? 1 : 0 }}
     />
   );
 }

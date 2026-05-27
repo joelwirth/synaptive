@@ -111,6 +111,26 @@
   box-shadow:
     0 0 22px 4px rgba(215, 255, 63, 0.55),
     0 0 52px 14px rgba(215, 255, 63, 0.3);
+.custom-cursor[data-hidden="true"] {
+  opacity: 0 !important;
+  transform: translate3d(-9999px, -9999px, 0) !important;
+}
+
+/* Animated nav underline (lime, left → right) */
+.nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  height: 2px;
+  width: 100%;
+  background: #D7FF3F;
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 0.35s cubic-bezier(0.65, 0, 0.35, 1);
+}
+.nav-link:hover::after {
+  transform: scaleX(1);
 }
 @media (hover: hover) and (pointer: fine) {
   html.has-custom-cursor,
