@@ -73,9 +73,9 @@ export function Header({ activeCase = false }: { activeCase?: boolean }) {
             aria-label={open ? "Menü schliessen" : "Menü öffnen"}
             aria-expanded={open}
             onClick={() => setOpen((o) => !o)}
-            className="md:hidden relative z-[70] -mr-2 p-2 text-primary hover:opacity-80 transition-opacity"
+            className="md:hidden relative z-[70] -mr-1.5 p-1.5 text-primary hover:opacity-80 transition-opacity flex items-center"
           >
-            {open ? <X className="w-7 h-7" strokeWidth={2} /> : <Menu className="w-7 h-7" strokeWidth={2} />}
+            {open ? <X className="w-6 h-6" strokeWidth={2} /> : <Menu className="w-6 h-6" strokeWidth={2} />}
           </button>
         </div>
       </header>
