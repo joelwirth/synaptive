@@ -48,12 +48,6 @@ const services = [
   },
 ];
 
-const stats = [
-  { n: "100+", l: "Projekte umgesetzt" },
-  { n: "50+", l: "Zufriedene Kunden" },
-  { n: "8+", l: "Jahre Erfahrung" },
-  { n: "2", l: "Kreative Köpfe" },
-];
 
 function Landing() {
   return (
