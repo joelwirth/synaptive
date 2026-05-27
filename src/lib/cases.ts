@@ -6,6 +6,22 @@ import laderachHalfmoonHands from "@/assets/laderach-halfmoon-hands.webp";
 import laderachOctagonFlat from "@/assets/laderach-octagon-flat.webp";
 import laderachOctagonHands from "@/assets/laderach-octagon-hands.webp";
 
+import dfbViaduct from "@/assets/dfb-viaduct.webp";
+import dfbConductorPortrait from "@/assets/dfb-conductor-portrait.webp";
+import dfbPlatform from "@/assets/dfb-platform.webp";
+import dfbPressureGauges from "@/assets/dfb-pressure-gauges.webp";
+import dfbEngineerCabin from "@/assets/dfb-engineer-cabin.webp";
+import dfbDining from "@/assets/dfb-dining.webp";
+import dfbConductorTicket from "@/assets/dfb-conductor-ticket.webp";
+import dfbWindowNight from "@/assets/dfb-window-night.webp";
+import dfbPortraitWoman from "@/assets/dfb-portrait-woman.webp";
+import dfbMountainPass from "@/assets/dfb-mountain-pass.webp";
+
+export type CreditGroup = {
+  title: string;
+  entries: { role?: string; name: string }[];
+};
+
 export type CaseStudy = {
   slug: string;
   client: string;
@@ -26,6 +42,8 @@ export type CaseStudy = {
   quoteAuthor: string;
   bts: { src: string; alt: string }[];
   videos?: { src: string; alt: string }[];
+  website?: { label: string; href: string };
+  credits?: CreditGroup[];
 };
 
 export const cases: CaseStudy[] = [
@@ -68,6 +86,94 @@ export const cases: CaseStudy[] = [
       { src: "/videos/laderach-octagon.mp4", alt: "Velvet Octagon Box – 49pc Pralinen" },
       { src: "/videos/laderach-halfmoon.mp4", alt: "Halfmoon Box – 26pc Pralinen" },
       { src: "/videos/laderach-sticks.mp4", alt: "Frisch Schoggi Sticks Selection" },
+    ],
+  },
+  {
+    slug: "dfb",
+    client: "DFB",
+    title: "DFB – Kampagnen",
+    titleAccent: "Film.",
+    intro:
+      "Cineastischer Kurzfilm für die Dampfbahn Furka-Bergstrecke – eine emotionale Reise durch die Schweizer Alpen, die Nostalgie, Landschaft und Technik zu einem zeitlosen Erlebnis verbindet.",
+    services: "Director, DoP, Edit, Kampagne",
+    year: "2026",
+    heroImage: dfbViaduct,
+    challenge:
+      "Im Rahmen einer schweizweiten Kampagne für die Dampfbahn Furka-Bergstrecke galt es, die historische Bahn nicht nur als Eisenbahn, sondern als zeitloses Erlebnis voller Atmosphäre, Begegnungen und Geschichten zu inszenieren – mit einer modernen Bildsprache, die die Faszination der Dampftechnik ehrt.",
+    solution:
+      "Entstanden ist ein cineastischer Kurzfilm sowie ein umfangreiches Asset-Paket für TV- und Radiospots, Social Media und die Passenger Screens der SOB. Ruhige, filmische Aufnahmen treffen auf authentische Momente, eindrucksvolle Landschaften und die besondere Stimmung der Furka-Bergstrecke.",
+    gallery: [
+      { src: dfbConductorPortrait, alt: "DFB Schaffner am Wagen" },
+      { src: dfbEngineerCabin, alt: "Lokführer im Führerstand" },
+      { src: dfbPlatform, alt: "Dampflok im Bahnhof an der Furka" },
+    ],
+    resultTitle: "Eine cineastische Reise durch Nostalgie,",
+    resultAccent: "Landschaft und Technik.",
+    resultBullets: [
+      "Schweizweite Kampagne mit Kurzfilm als Herzstück",
+      "Assets für TV, Radio, Social Media und SOB Passenger Screens",
+      "Cineastische Bildsprache trifft historische Dampftechnik",
+      "Eigens komponierter Original Score »Furka«",
+    ],
+    resultImage: dfbMountainPass,
+    quote:
+      "Seit Jahrzehnten steht die Dampfbahn Furka-Bergstrecke für gelebte Eisenbahngeschichte, Freiwilligenarbeit und eines der eindrucksvollsten Bahnerlebnisse der Schweizer Alpen.",
+    quoteAuthor: "Dampfbahn Furka-Bergstrecke – dfb.ch",
+    bts: [
+      { src: dfbPressureGauges, alt: "Manometer im Führerstand der Dampflok" },
+      { src: dfbDining, alt: "Passagiere beim Dinner im historischen Wagen" },
+      { src: dfbConductorTicket, alt: "Schaffner kontrolliert ein Ticket" },
+      { src: dfbWindowNight, alt: "Blick aus dem Wagenfenster bei Nacht" },
+      { src: dfbPortraitWoman, alt: "Portrait einer Passagierin im Wagen" },
+      { src: dfbMountainPass, alt: "Dampfzug auf der Furka-Bergstrecke" },
+    ],
+    website: { label: "www.dfb.ch", href: "https://www.dfb.ch" },
+    credits: [
+      {
+        title: "Crew",
+        entries: [
+          { role: "Director / DoP / Editor", name: "Fabio Reichmuth" },
+          { role: "1st Assistant Camera", name: "Oliver Pailer" },
+          { role: "Drone Unit / Gaffer", name: "Marcel Binder" },
+          { role: "Drone Unit / Assistant Director", name: "Joel Wirth" },
+          { role: "B-Camera Operator", name: "Elias Bamert" },
+          { role: "C-Camera Operator", name: "Livio Karrer" },
+          { role: "Set Assistant", name: "Sandro Habicher" },
+          { role: "Production Assistants", name: "Adrian Reichmuth, Maria Reichmuth" },
+        ],
+      },
+      {
+        title: "Cast",
+        entries: [
+          { name: "Yasemin Arifoska" },
+          { name: "Andreas Daratos" },
+          { name: "Ezra Pirk" },
+          { name: "Laura Erne" },
+          { name: "Jaqueline Blume" },
+          { name: "Jennice Wirth" },
+          { name: "Lilly Erne" },
+          { name: "Carlo Fuso" },
+          { name: "Addissa Teresa Locher" },
+          { name: "Daniel Scheidegger" },
+          { name: "Martin Allemann" },
+        ],
+      },
+      {
+        title: "Original Score »Furka«",
+        entries: [
+          { name: "Michele D'Amore" },
+          { name: "D'AMORE FILM MUSIC PRODUCTIONS" },
+        ],
+      },
+      {
+        title: "Equipment & Support",
+        entries: [
+          { name: "OCTAMAS rental" },
+          { name: "Cinelight GmbH" },
+          { name: "LSTS Light & Sound Technik GmbH" },
+          { name: "Blickwerk GmbH" },
+        ],
+      },
     ],
   },
 ];

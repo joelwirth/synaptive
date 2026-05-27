@@ -169,6 +169,44 @@ function CasePage() {
         </section>
       )}
 
+      {/* Credits */}
+      {c.credits && c.credits.length > 0 && (
+        <section className="pb-24">
+          <div className="mx-auto max-w-7xl px-6 lg:px-10">
+            <p className="text-primary text-xs tracking-[0.25em] uppercase mb-10">Credits</p>
+            <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-10">
+              {c.credits.map((group) => (
+                <div key={group.title}>
+                  <h3 className="text-sm font-semibold mb-5 text-foreground">{group.title}</h3>
+                  <ul className="space-y-3 text-sm">
+                    {group.entries.map((e, i) => (
+                      <li key={i} className="text-muted-foreground">
+                        {e.role && (
+                          <span className="block text-[10px] uppercase tracking-widest text-muted-foreground/70">
+                            {e.role}
+                          </span>
+                        )}
+                        <span className="text-foreground/90">{e.name}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              ))}
+            </div>
+            {c.website && (
+              <a
+                href={c.website.href}
+                target="_blank"
+                rel="noreferrer"
+                className="mt-12 inline-flex items-center gap-2 text-sm text-primary hover:opacity-80 transition-opacity"
+              >
+                {c.website.label}
+              </a>
+            )}
+          </div>
+        </section>
+      )}
+
       {/* CTA */}
       <section className="pb-24">
         <div className="mx-auto max-w-7xl px-6 lg:px-10">
