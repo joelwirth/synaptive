@@ -66,31 +66,15 @@ export function Header({ activeCase = false }: { activeCase?: boolean }) {
           </span>
         </a>
 
-        {/* Mobile hamburger */}
+        {/* Mobile hamburger - icon only, lime */}
         <button
           type="button"
           aria-label={open ? "Menü schliessen" : "Menü öffnen"}
           aria-expanded={open}
           onClick={() => setOpen((o) => !o)}
-          className="md:hidden relative z-[60] grid place-items-center w-11 h-11 rounded-full bg-primary text-primary-foreground hover:scale-105 active:scale-95 transition-transform"
+          className="md:hidden relative z-[60] -mr-2 p-2 text-primary hover:opacity-80 transition-opacity"
         >
-          <span className="relative block w-5 h-[14px]">
-            <span
-              className={`absolute left-0 top-0 h-[2px] w-full bg-current rounded-full transition-all duration-300 ${
-                open ? "translate-y-[6px] rotate-45" : ""
-              }`}
-            />
-            <span
-              className={`absolute left-0 top-1/2 -translate-y-1/2 h-[2px] w-full bg-current rounded-full transition-all duration-200 ${
-                open ? "opacity-0" : "opacity-100"
-              }`}
-            />
-            <span
-              className={`absolute left-0 bottom-0 h-[2px] w-full bg-current rounded-full transition-all duration-300 ${
-                open ? "-translate-y-[6px] -rotate-45" : ""
-              }`}
-            />
-          </span>
+          {open ? <X className="w-7 h-7" strokeWidth={2} /> : <Menu className="w-7 h-7" strokeWidth={2} />}
         </button>
       </div>
 
