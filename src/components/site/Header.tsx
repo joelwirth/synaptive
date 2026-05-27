@@ -1,5 +1,6 @@
 import { Link } from "@tanstack/react-router";
 import { ArrowRight } from "lucide-react";
+import logo from "@/assets/logo-synaptive.svg";
 
 const nav = [
   { label: "Work", to: "/#work" },
@@ -13,8 +14,8 @@ export function Header({ activeCase = false }: { activeCase?: boolean }) {
   return (
     <header className="absolute top-0 left-0 right-0 z-50">
       <div className="mx-auto max-w-7xl px-6 lg:px-10 py-6 flex items-center justify-between">
-        <Link to="/" className="text-2xl font-bold tracking-tight">
-          SYN<span className="text-primary">.</span>
+        <Link to="/" aria-label="Synaptive home" className="block">
+          <img src={logo} alt="Synaptive" className="h-7 w-auto" />
         </Link>
         <nav className="hidden md:flex items-center gap-8 text-sm">
           {nav.map((n) => (

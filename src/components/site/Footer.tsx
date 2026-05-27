@@ -1,5 +1,6 @@
 import { ArrowRight } from "lucide-react";
 import { Link } from "@tanstack/react-router";
+import logo from "@/assets/logo-synaptive.svg";
 
 export function Footer() {
   return (
@@ -20,8 +21,8 @@ export function Footer() {
           </a>
         </div>
         <div className="grid grid-cols-2 md:grid-cols-5 gap-8 pt-10 border-t border-border text-sm text-muted-foreground">
-          <Link to="/" className="text-2xl font-bold text-foreground col-span-2 md:col-span-1">
-            SYN<span className="text-primary">.</span>
+          <Link to="/" aria-label="Synaptive home" className="col-span-2 md:col-span-1">
+            <img src={logo} alt="Synaptive" className="h-6 w-auto" />
           </Link>
           <div>
             <p className="text-foreground">Studio in St. Gallen</p>
