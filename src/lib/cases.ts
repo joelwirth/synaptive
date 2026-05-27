@@ -25,6 +25,7 @@ export type CaseStudy = {
   quote: string;
   quoteAuthor: string;
   bts: { src: string; alt: string }[];
+  videos?: { src: string; alt: string }[];
 };
 
 export const cases: CaseStudy[] = [
@@ -60,12 +61,13 @@ export const cases: CaseStudy[] = [
       "Seit jeher steht Läderach für handwerkliche Perfektion, hochwertige Zutaten und Schweizer Chocolatierskunst auf höchstem Niveau.",
     quoteAuthor: "Läderach – laderach.com",
     bts: [
-      { src: laderachHalfmoonFlat, alt: "Läderach Halfmoon Box – Pralinen Selection" },
-      { src: laderachOctagonFlat, alt: "Läderach Velvet Octagon Box" },
       { src: laderachSticksHands, alt: "Frisch Schoggi Sticks Selection" },
       { src: laderachOctagonHands, alt: "Velvet Octagon Box wird geöffnet" },
-      { src: laderachHalfmoonHands, alt: "Halfmoon Box wird übergeben" },
-      { src: laderachPralineMoon, alt: "Praline mit Mond-Motiv in der Hand" },
+    ],
+    videos: [
+      { src: "/videos/laderach-octagon.mp4", alt: "Velvet Octagon Box – 49pc Pralinen" },
+      { src: "/videos/laderach-halfmoon.mp4", alt: "Halfmoon Box – 26pc Pralinen" },
+      { src: "/videos/laderach-sticks.mp4", alt: "Frisch Schoggi Sticks Selection" },
     ],
   },
 ];
