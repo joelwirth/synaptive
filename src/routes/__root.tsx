@@ -9,8 +9,6 @@ import {
 } from "@tanstack/react-router";
 
 import appCss from "../styles.css?url";
-import { CustomCursor } from "@/components/site/CustomCursor";
-import { Toaster } from "@/components/ui/sonner";
 
 function NotFoundComponent() {
   return (
@@ -74,22 +72,24 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Lovable App" },
-      { name: "description", content: "Lovable Generated Project" },
+      { title: "Synaptive – Visual Communication Studio" },
+      { name: "description", content: "Foto, Video, Web und Kommunikation für Unternehmen, Marken und Produkte – individuell angepasst an Ziele, Anforderungen und Budget." },
       { name: "author", content: "Lovable" },
-      { property: "og:title", content: "Lovable App" },
-      { property: "og:description", content: "Lovable Generated Project" },
+      { property: "og:title", content: "Synaptive – Visual Communication Studio" },
+      { property: "og:description", content: "Foto, Video, Web und Kommunikation für Unternehmen, Marken und Produkte – individuell angepasst an Ziele, Anforderungen und Budget." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
       { name: "twitter:site", content: "@Lovable" },
+      { name: "twitter:title", content: "Synaptive – Visual Communication Studio" },
+      { name: "twitter:description", content: "Foto, Video, Web und Kommunikation für Unternehmen, Marken und Produkte – individuell angepasst an Ziele, Anforderungen und Budget." },
+      { property: "og:image", content: "https://storage.googleapis.com/gpt-engineer-file-uploads/qu3Gz0Yo43fh3oIjPbKV9F8ANMN2/social-images/social-1779919310385-favicon_synaptive.webp" },
+      { name: "twitter:image", content: "https://storage.googleapis.com/gpt-engineer-file-uploads/qu3Gz0Yo43fh3oIjPbKV9F8ANMN2/social-images/social-1779919310385-favicon_synaptive.webp" },
     ],
     links: [
       {
         rel: "stylesheet",
         href: appCss,
       },
-      { rel: "icon", type: "image/png", href: "/favicon.png" },
-      { rel: "apple-touch-icon", href: "/favicon.png" },
     ],
   }),
   shellComponent: RootShell,
@@ -117,8 +117,6 @@ function RootComponent() {
 
   return (
     <QueryClientProvider client={queryClient}>
-      <CustomCursor />
-      <Toaster />
       {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
       <Outlet />
     </QueryClientProvider>
