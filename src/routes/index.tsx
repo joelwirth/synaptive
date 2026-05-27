@@ -34,25 +34,25 @@ const services = [
   {
     icon: Camera,
     title: "Photo & Video Production",
-    body: "High-end production for brands, products and people.",
+    body: "High-End Produktion für Marken, Produkte und Menschen.",
   },
   {
     icon: Megaphone,
     title: "Communication & Branding",
-    body: "Strong brands need clear messages and consistent visuals.",
+    body: "Starke Marken brauchen klare Botschaften und konsistente Visuals.",
   },
   {
     icon: Sparkles,
-    title: "Strategy & Concept",
-    body: "From idea to execution – we build concepts that make an impact.",
+    title: "Strategie & Konzept",
+    body: "Von der Idee bis zur Umsetzung – wir bauen Konzepte mit Wirkung.",
   },
 ];
 
 const stats = [
-  { n: "100+", l: "Projects completed" },
-  { n: "50+", l: "Happy clients" },
-  { n: "8+", l: "Years of experience" },
-  { n: "2", l: "Creative minds" },
+  { n: "100+", l: "Projekte umgesetzt" },
+  { n: "50+", l: "Zufriedene Kunden" },
+  { n: "8+", l: "Jahre Erfahrung" },
+  { n: "2", l: "Kreative Köpfe" },
 ];
 
 function Landing() {
