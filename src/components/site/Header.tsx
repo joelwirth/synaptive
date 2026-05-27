@@ -1,5 +1,6 @@
 import { Link } from "@tanstack/react-router";
 import { ArrowRight } from "lucide-react";
+import { useEffect, useState } from "react";
 import logo from "@/assets/logo-synaptive.svg";
 
 const nav = [
@@ -11,8 +12,24 @@ const nav = [
 ];
 
 export function Header({ activeCase = false }: { activeCase?: boolean }) {
+  const [scrolled, setScrolled] = useState(false);
+
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 20);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
+
   return (
-    <header className="absolute top-0 left-0 right-0 z-50">
+    <header
+      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
+        scrolled
+          ? "bg-background/40 backdrop-blur-xl border-b border-white/10 shadow-[0_8px_32px_rgba(0,0,0,0.35)]"
+          : "bg-transparent"
+      }`}
+    >
+
       <div className="mx-auto max-w-7xl px-6 lg:px-10 py-6 flex items-center justify-between">
         <Link to="/" aria-label="Synaptive home" className="block">
           <img src={logo} alt="Synaptive" className="h-7 w-auto" />
