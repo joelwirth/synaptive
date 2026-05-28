@@ -1,12 +1,21 @@
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
-import { ArrowLeft, ArrowRight, Check, Quote } from "lucide-react";
-import { useRef, useState, useEffect } from "react";
+import { ArrowLeft, ArrowRight, Check, Quote, ZoomIn } from "lucide-react";
+import { useRef, useState, useEffect, useMemo } from "react";
 import { useScroll, useTransform, motion } from "framer-motion";
 import { Header } from "@/components/site/Header";
 import { Footer } from "@/components/site/Footer";
+import { Lightbox, type LightboxImage } from "@/components/site/Lightbox";
 import { getCase, type CaseStudy } from "@/lib/cases";
 
-function BuhlerHorizontalScroll({ items }: { items: { src: string; alt: string }[] }) {
+function BuhlerHorizontalScroll({
+  items,
+  onImageClick,
+  startIndex,
+}: {
+  items: { src: string; alt: string }[];
+  onImageClick: (i: number) => void;
+  startIndex: number;
+}) {
   const ref = useRef<HTMLDivElement>(null);
   const trackRef = useRef<HTMLDivElement>(null);
   const stickyRef = useRef<HTMLDivElement>(null);
@@ -36,12 +45,19 @@ function BuhlerHorizontalScroll({ items }: { items: { src: string; alt: string }
       <div ref={stickyRef} className="sticky top-16 md:top-20 h-[calc(100vh-4rem)] md:h-[calc(100vh-5rem)] w-full overflow-hidden flex items-center bg-background">
         <motion.div ref={trackRef} style={{ x }} className="flex h-full items-center gap-4 sm:gap-8 px-4 sm:px-8 lg:px-16 py-3 sm:py-8">
           {items.map((b, i) => (
-            <img
+            <button
               key={i}
-              src={b.src}
-              alt={b.alt}
-              className="h-full w-auto max-w-none object-contain rounded-xl shrink-0"
-            />
+              type="button"
+              onClick={() => onImageClick(startIndex + i)}
+              className="h-full shrink-0 cursor-zoom-in group relative"
+              aria-label={`${b.alt} – vergrössern`}
+            >
+              <img
+                src={b.src}
+                alt={b.alt}
+                className="h-full w-auto max-w-none object-contain rounded-xl pointer-events-none"
+              />
+            </button>
           ))}
         </motion.div>
       </div>
@@ -98,6 +114,28 @@ export const Route = createFileRoute("/work/$slug")({
 
 function CasePage() {
   const c = Route.useLoaderData() as CaseStudy;
+  const [lightboxIndex, setLightboxIndex] = useState<number | null>(null);
+
+  const lightboxImages = useMemo<LightboxImage[]>(() => {
+    const heroAlt = `${c.client} – ${c.title} ${c.titleAccent}`;
+    const resultAlt = `${c.client} – ${c.resultTitle} ${c.resultAccent}`;
+    const gallery = c.slug === "buhler" ? [] : (c.gallery ?? []);
+    return [
+      { src: c.heroImage, alt: heroAlt },
+      ...gallery.map((g) => ({ src: g.src, alt: g.alt })),
+      { src: c.resultImage, alt: resultAlt },
+      ...(c.bts ?? []).map((b) => ({ src: b.src, alt: b.alt })),
+    ];
+  }, [c]);
+
+  const heroIndex = 0;
+  const galleryStart = 1;
+  const galleryLen = c.slug === "buhler" ? 0 : (c.gallery?.length ?? 0);
+  const resultIndex = galleryStart + galleryLen;
+  const btsStart = resultIndex + 1;
+
+  const open = (i: number) => setLightboxIndex(i);
+
 
   return (
     <div className="min-h-screen bg-background text-foreground overflow-x-clip">
@@ -161,9 +199,17 @@ function CasePage() {
                 </div>
               )}
             </div>
-            <div className="aspect-[4/5] overflow-hidden rounded-xl bg-card">
-              <img src={c.heroImage} alt={`${c.client} – ${c.title} ${c.titleAccent}`} className="w-full h-full object-cover" />
-            </div>
+            <button
+              type="button"
+              onClick={() => open(heroIndex)}
+              className="aspect-[4/5] overflow-hidden rounded-xl bg-card group relative cursor-zoom-in"
+              aria-label="Hero-Bild vergrössern"
+            >
+              <img src={c.heroImage} alt={`${c.client} – ${c.title} ${c.titleAccent}`} className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.02]" />
+              <span className="absolute top-3 right-3 grid place-items-center w-9 h-9 rounded-full bg-background/70 backdrop-blur text-foreground opacity-0 group-hover:opacity-100 transition-opacity">
+                <ZoomIn className="w-4 h-4" />
+              </span>
+            </button>
           </div>
         </div>
       </section>
@@ -187,9 +233,18 @@ function CasePage() {
         <section className="py-12">
           <div className="mx-auto max-w-7xl px-6 lg:px-10 grid md:grid-cols-3 gap-4">
             {c.gallery.map((g, i) => (
-              <div key={i} className="aspect-square overflow-hidden rounded-lg bg-card">
-                <img src={g.src} alt={g.alt} loading="lazy" className="w-full h-full object-cover" />
-              </div>
+              <button
+                key={i}
+                type="button"
+                onClick={() => open(galleryStart + i)}
+                aria-label={`${g.alt} – vergrössern`}
+                className="aspect-square overflow-hidden rounded-lg bg-card group relative cursor-zoom-in"
+              >
+                <img src={g.src} alt={g.alt} loading="lazy" className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.04]" />
+                <span className="absolute top-3 right-3 grid place-items-center w-9 h-9 rounded-full bg-background/70 backdrop-blur text-foreground opacity-0 group-hover:opacity-100 transition-opacity">
+                  <ZoomIn className="w-4 h-4" />
+                </span>
+              </button>
             ))}
           </div>
         </section>
@@ -214,9 +269,17 @@ function CasePage() {
               ))}
             </ul>
           </div>
-          <div className="aspect-video overflow-hidden rounded-xl bg-card">
-            <img src={c.resultImage} alt={`${c.client} – ${c.resultTitle} ${c.resultAccent}`} loading="lazy" className="w-full h-full object-cover" />
-          </div>
+          <button
+            type="button"
+            onClick={() => open(resultIndex)}
+            aria-label="Result-Bild vergrössern"
+            className="aspect-video overflow-hidden rounded-xl bg-card group relative cursor-zoom-in"
+          >
+            <img src={c.resultImage} alt={`${c.client} – ${c.resultTitle} ${c.resultAccent}`} loading="lazy" className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.03]" />
+            <span className="absolute top-3 right-3 grid place-items-center w-9 h-9 rounded-full bg-background/70 backdrop-blur text-foreground opacity-0 group-hover:opacity-100 transition-opacity">
+              <ZoomIn className="w-4 h-4" />
+            </span>
+          </button>
         </div>
       </section>
 
@@ -241,7 +304,7 @@ function CasePage() {
               Magazin-Spreads
             </p>
           </div>
-          <BuhlerHorizontalScroll items={c.bts} />
+          <BuhlerHorizontalScroll items={c.bts} onImageClick={open} startIndex={btsStart} />
         </>
       ) : (
         <section className="pb-16">
@@ -249,9 +312,18 @@ function CasePage() {
             <p className="text-primary text-xs tracking-[0.25em] uppercase mb-6">Galerie</p>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
               {c.bts.map((b, i) => (
-                <div key={i} className="aspect-square overflow-hidden rounded-lg bg-card">
-                  <img src={b.src} alt={b.alt} loading="lazy" className="w-full h-full object-cover" />
-                </div>
+                <button
+                  key={i}
+                  type="button"
+                  onClick={() => open(btsStart + i)}
+                  aria-label={`${b.alt} – vergrössern`}
+                  className="aspect-square overflow-hidden rounded-lg bg-card group relative cursor-zoom-in"
+                >
+                  <img src={b.src} alt={b.alt} loading="lazy" className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.04]" />
+                  <span className="absolute top-2 right-2 grid place-items-center w-8 h-8 rounded-full bg-background/70 backdrop-blur text-foreground opacity-0 group-hover:opacity-100 transition-opacity">
+                    <ZoomIn className="w-3.5 h-3.5" />
+                  </span>
+                </button>
               ))}
             </div>
           </div>
@@ -344,6 +416,13 @@ function CasePage() {
 
 
       <Footer />
+
+      <Lightbox
+        images={lightboxImages}
+        index={lightboxIndex}
+        onClose={() => setLightboxIndex(null)}
+        onIndexChange={setLightboxIndex}
+      />
     </div>
   );
 }
