@@ -294,6 +294,9 @@ function Landing() {
         </div>
       </section>
 
+      <BrandSection />
+
+
       {/* CTA */}
       <section className="pb-24">
         <div className="mx-auto max-w-7xl px-6 lg:px-10">
