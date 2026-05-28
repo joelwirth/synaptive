@@ -147,7 +147,7 @@ function CasePage() {
               )}
             </div>
             <div className="aspect-[4/5] overflow-hidden rounded-xl bg-card">
-              <img src={c.heroImage} alt={c.client} className="w-full h-full object-cover" />
+              <img src={c.heroImage} alt={`${c.client} – ${c.title} ${c.titleAccent}`} className="w-full h-full object-cover" />
             </div>
           </div>
         </div>
