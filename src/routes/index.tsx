@@ -183,8 +183,7 @@ function Landing() {
                 geliefert.
               </p>
               <Link
-                to="/work/$slug"
-                params={{ slug: "laderach" }}
+                to="/work"
                 className="mt-8 inline-flex items-center gap-3 rounded-full border border-border px-6 py-3 text-sm hover:border-primary hover:text-primary transition-colors"
               >
                 Unsere Arbeiten ansehen
