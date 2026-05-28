@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import logo from "@/assets/logo-synaptive.svg";
 
-const DURATION = 3000;
+const DURATION = 2000;
 
 export function SplashScreen() {
   const [mounted, setMounted] = useState(false);
