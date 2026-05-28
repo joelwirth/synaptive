@@ -34,7 +34,7 @@ function BuhlerHorizontalScroll({ items }: { items: { src: string; alt: string }
   );
 }
 
-export const Route = createFileRoute("/case-studies/$slug")({
+export const Route = createFileRoute("/work/$slug")({
   loader: ({ params }) => {
     const c = getCase(params.slug);
     if (!c) throw notFound();
