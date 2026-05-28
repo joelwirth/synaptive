@@ -112,15 +112,15 @@ function Landing() {
           <p className="mt-8 text-muted-foreground max-w-md text-base">
             Foto, Video & Kommunikation für Marken, die gesehen und erinnert werden wollen.
           </p>
-          <a
-            href="#work"
+          <Link
+            to="/work"
             className="mt-10 inline-flex items-center gap-3 rounded-full border border-border px-6 py-3 text-sm hover:border-primary hover:text-primary transition-colors"
           >
             Unsere Arbeiten ansehen
             <span className="grid place-items-center w-5 h-5 rounded-full bg-primary text-primary-foreground">
               <ArrowRight className="w-3 h-3" />
             </span>
-          </a>
+          </Link>
         </div>
       </section>
 
