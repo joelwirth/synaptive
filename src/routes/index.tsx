@@ -3,10 +3,10 @@ import { useEffect, useState } from "react";
 import { ArrowRight, Camera, Megaphone, Sparkles } from "lucide-react";
 
 const ROTATING_PHRASES = [
-  { noun: "Visuals", verb: "verbinden" },
-  { noun: "Fotos", verb: "berühren" },
-  { noun: "Videos", verb: "bewegen" },
-  { noun: "Strategien", verb: "wirken" },
+  { action: "gestalten", noun: "Visuals", verb: "verbinden" },
+  { action: "inszenieren", noun: "Fotos", verb: "berühren" },
+  { action: "produzieren", noun: "Videos", verb: "bewegen" },
+  { action: "entwickeln", noun: "Strategien", verb: "wirken" },
 ];
 
 function RotatingPhrase() {
@@ -20,11 +20,11 @@ function RotatingPhrase() {
         setIndex((i) => (i + 1) % ROTATING_PHRASES.length);
         setVisible(true);
       }, 400);
-    }, 3000);
+    }, 5000);
     return () => clearInterval(interval);
   }, []);
 
-  const { noun, verb } = ROTATING_PHRASES[index];
+  const { action, noun, verb } = ROTATING_PHRASES[index];
 
   return (
     <span
@@ -32,7 +32,7 @@ function RotatingPhrase() {
         visible ? "opacity-100" : "opacity-0"
       }`}
     >
-      {noun}, die <span className="text-primary">{verb}.</span>
+      Wir {action} {noun}, die <span className="text-primary">{verb}.</span>
     </span>
   );
 }
@@ -105,7 +105,7 @@ function Landing() {
             Visual Communication Studio
           </p>
           <h1 className="text-5xl md:text-7xl lg:text-8xl font-semibold tracking-tight leading-[1.05] max-w-4xl">
-            Wir gestalten <RotatingPhrase />
+            <RotatingPhrase />
           </h1>
           <p className="mt-8 text-muted-foreground max-w-md text-base">
             Foto, Video & Kommunikation für Marken, die gesehen und erinnert werden wollen.
