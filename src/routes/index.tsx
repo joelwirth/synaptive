@@ -120,7 +120,7 @@ function Landing() {
             <span className="grid place-items-center w-5 h-5 rounded-full bg-primary text-primary-foreground">
               <ArrowRight className="w-3 h-3" />
             </span>
-          </a>
+          </Link>
         </div>
       </section>
 
