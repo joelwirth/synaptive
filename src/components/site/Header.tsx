@@ -117,7 +117,7 @@ export function Header({ activeCase = false }: { activeCase?: boolean }) {
             </a>
           ))}
           <a
-            href="/contact"
+            href="/okr"
             onClick={() => setOpen(false)}
             className="mt-8 inline-flex items-center gap-3 self-start rounded-full bg-primary text-primary-foreground px-6 py-3 text-base font-medium"
           >
