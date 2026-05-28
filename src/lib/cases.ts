@@ -64,7 +64,7 @@ export const cases: CaseStudy[] = [
     title: "LÄDERACH – Ramadan",
     titleAccent: "Mubarak.",
     intro:
-      "Internationale Ramadan-Kampagne für Läderach – hochwertige Foto- und Video-Assets für Franchise-Partner in den Emiraten, der Türkei, Indonesien, UK und Nordamerika.",
+      "Internationale Ramadan-Kampagne für Läderach mit Foto- und Video-Assets für Franchise-Partner in fünf Regionen weltweit.",
     services: "Foto, Video, Kampagne",
     year: "2025",
     heroImage: laderachHero,
@@ -105,7 +105,7 @@ export const cases: CaseStudy[] = [
     title: "DFB – Kampagnen",
     titleAccent: "Film.",
     intro:
-      "Cineastischer Kurzfilm für die Dampfbahn Furka-Bergstrecke – eine emotionale Reise durch die Schweizer Alpen, die Nostalgie, Landschaft und Technik zu einem zeitlosen Erlebnis verbindet.",
+      "Cineastischer Kurzfilm für die Dampfbahn Furka-Bergstrecke – eine emotionale Reise durch die Schweizer Alpen voller Nostalgie und Technik.",
     services: "Director, DoP, Edit, Kampagne",
     year: "2026",
     heroImage: dfbViaduct,
