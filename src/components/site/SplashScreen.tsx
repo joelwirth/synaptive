@@ -4,12 +4,17 @@ import logo from "@/assets/logo-synaptive.svg";
 const DURATION = 3000;
 
 export function SplashScreen() {
-  const [show, setShow] = useState(() => {
-    if (typeof window === "undefined") return true;
-    return !sessionStorage.getItem("synaptive_splash_shown");
-  });
+  // Render nothing on server to avoid hydration mismatch
+  const [mounted, setMounted] = useState(false);
+  const [show, setShow] = useState(false);
   const [fadeOut, setFadeOut] = useState(false);
   const [progress, setProgress] = useState(0);
+
+  useEffect(() => {
+    setMounted(true);
+    if (sessionStorage.getItem("synaptive_splash_shown")) return;
+    setShow(true);
+  }, []);
 
   useEffect(() => {
     if (!show) return;
@@ -18,9 +23,11 @@ export function SplashScreen() {
     const start = performance.now();
     let raf = 0;
     const tick = (now: number) => {
-      const p = Math.min(1, (now - start) / DURATION);
-      setProgress(p);
-      if (p < 1) raf = requestAnimationFrame(tick);
+      const t = Math.min(1, (now - start) / DURATION);
+      // ease-out cubic: schnell starten, im letzten Stück deutlich langsamer
+      const eased = 1 - Math.pow(1 - t, 3);
+      setProgress(eased);
+      if (t < 1) raf = requestAnimationFrame(tick);
     };
     raf = requestAnimationFrame(tick);
 
@@ -39,7 +46,7 @@ export function SplashScreen() {
     };
   }, [show]);
 
-  if (!show) return null;
+  if (!mounted || !show) return null;
 
   return (
     <div
@@ -51,7 +58,7 @@ export function SplashScreen() {
       <img src={logo} alt="" className="w-48 md:w-64" />
       <div className="mt-8 h-[2px] w-48 md:w-64 overflow-hidden rounded-full bg-border/40">
         <div
-          className="h-full bg-primary transition-[width] duration-100 ease-linear"
+          className="h-full bg-primary"
           style={{ width: `${progress * 100}%` }}
         />
       </div>
