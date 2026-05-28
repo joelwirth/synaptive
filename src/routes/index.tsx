@@ -281,12 +281,6 @@ function Landing() {
                   Let's create
                   <ArrowRight className="w-4 h-4" />
                 </Link>
-                <a
-                  href="tel:+41712323710"
-                  className="text-sm text-muted-foreground hover:text-primary transition-colors"
-                >
-                  oder ruf uns an: <span className="text-foreground">+41 71 232 37 10</span>
-                </a>
               </div>
             </div>
           </div>
