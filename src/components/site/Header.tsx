@@ -40,7 +40,7 @@ export function Header({ activeCase = false }: { activeCase?: boolean }) {
       >
         <div className="mx-auto max-w-7xl px-6 lg:px-10 py-3 md:py-6 flex items-center justify-between">
           <Link to="/" aria-label="Synaptive home" className="flex items-center relative z-[60]" onClick={() => setOpen(false)}>
-            <img src={logo} alt="Synaptive" className="h-5 md:h-7 w-auto" />
+            <img src={logo} alt="Synaptive" className="h-7 md:h-7 w-auto" />
           </Link>
           <nav className="hidden md:flex items-center gap-8 text-sm">
             {nav.map((n) => (
