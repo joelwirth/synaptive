@@ -69,7 +69,7 @@ function Landing() {
             Visual Communication Studio
           </p>
           <h1 className="text-5xl md:text-7xl lg:text-8xl font-semibold tracking-tight leading-[1.05] max-w-4xl">
-            Wir gestalten Visuals, die <span className="text-primary">verbinden.</span>
+            Wir gestalten <RotatingPhrase />
           </h1>
           <p className="mt-8 text-muted-foreground max-w-md text-base">
             Foto, Video & Kommunikation für Marken, die gesehen und erinnert werden wollen.
