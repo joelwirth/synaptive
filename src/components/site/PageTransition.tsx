@@ -52,6 +52,7 @@ export function PageTransition() {
         return;
 
       e.preventDefault();
+      e.stopPropagation();
 
       const dest = url.pathname + url.search + url.hash;
 
