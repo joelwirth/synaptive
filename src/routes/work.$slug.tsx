@@ -9,8 +9,8 @@ import { getCase, type CaseStudy } from "@/lib/cases";
 function BuhlerHorizontalScroll({ items }: { items: { src: string; alt: string }[] }) {
   const ref = useRef<HTMLDivElement>(null);
   const { scrollYProgress } = useScroll({ target: ref, offset: ["start start", "end end"] });
-  // Move from 0% to -75% so all 4 panels (each 100vw) pass through
-  const x = useTransform(scrollYProgress, [0, 1], ["0%", `-${(items.length - 1) * 100}%`]);
+  // Translate by N-1 panel widths so the last panel ends right-aligned (fully in viewport)
+  const x = useTransform(scrollYProgress, [0, 1], ["0vw", `-${(items.length - 1) * 100}vw`]);
 
   return (
     <section ref={ref} className="relative" style={{ height: `${items.length * 100}vh` }}>
