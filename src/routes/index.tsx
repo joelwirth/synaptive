@@ -1,6 +1,8 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
 import { ArrowRight, Camera, Megaphone, Sparkles } from "lucide-react";
+import { BrandSection } from "@/components/site/BrandSection";
+
 
 const ROTATING_PHRASES = [
   { action: "gestalten", noun: "Visuals", verb: "verbinden" },
@@ -291,6 +293,9 @@ function Landing() {
           </div>
         </div>
       </section>
+
+      <BrandSection />
+
 
       {/* CTA */}
       <section className="pb-24">
