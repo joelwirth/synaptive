@@ -72,7 +72,40 @@ function WorkPage() {
                 </div>
               </Link>
             ))}
+
+            <a
+              href="https://www.fabioreichmuth.ch/#work"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group block rounded-xl overflow-hidden border border-dashed border-primary/40 bg-card hover:border-primary transition-colors"
+            >
+              <div className="aspect-[4/3] flex items-center justify-center bg-gradient-to-br from-primary/10 to-transparent">
+                <div className="text-center px-6">
+                  <p className="text-xs text-primary uppercase tracking-[0.25em] mb-3">
+                    Mehr sehen
+                  </p>
+                  <p className="text-3xl md:text-4xl font-semibold leading-tight">
+                    Weitere <span className="text-primary">Projekte →</span>
+                  </p>
+                </div>
+              </div>
+              <div className="p-6">
+                <p className="text-xs text-muted-foreground uppercase tracking-widest">
+                  External · Portfolio
+                </p>
+                <h2 className="mt-2 text-2xl font-semibold">
+                  fabioreichmuth<span className="text-primary">.ch</span>
+                </h2>
+                <p className="mt-3 text-sm text-muted-foreground">
+                  Weitere ausgewählte Arbeiten und Projekte im persönlichen Portfolio.
+                </p>
+                <p className="mt-4 text-xs uppercase tracking-widest text-primary">
+                  Zum Portfolio
+                </p>
+              </div>
+            </a>
           </div>
+
         </div>
       </section>
 
