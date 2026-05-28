@@ -24,8 +24,9 @@ function BuhlerHorizontalScroll({ items }: { items: { src: string; alt: string }
               <img
                 src={b.src}
                 alt={b.alt}
-                className="h-[calc(100svh-6.75rem)] max-h-full w-auto max-w-none object-contain rounded-xl sm:h-auto sm:max-h-full sm:max-w-full"
+                className="max-h-full max-w-full w-auto h-auto object-contain rounded-xl"
               />
+
             </div>
           ))}
         </motion.div>
