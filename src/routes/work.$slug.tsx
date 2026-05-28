@@ -14,7 +14,7 @@ function BuhlerHorizontalScroll({ items }: { items: { src: string; alt: string }
 
   return (
     <section ref={ref} className="relative" style={{ height: `${items.length * 100}vh` }}>
-      <div className="sticky top-0 h-screen w-full overflow-hidden flex items-center bg-background">
+      <div className="sticky top-16 md:top-20 h-[calc(100vh-4rem)] md:h-[calc(100vh-5rem)] w-full overflow-hidden flex items-center bg-background">
         <motion.div style={{ x }} className="flex h-full items-center">
           {items.map((b, i) => (
             <div
