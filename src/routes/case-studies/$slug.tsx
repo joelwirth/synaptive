@@ -164,31 +164,14 @@ function CasePage() {
 
       {/* Galerie */}
       {c.slug === "buhler" ? (
-        <section className="pb-16">
-          <p className="text-primary text-xs tracking-[0.25em] uppercase mb-6 mx-auto max-w-7xl px-6 lg:px-10">
-            Magazin-Spreads
-          </p>
-          <div className="w-full overflow-x-auto snap-x snap-mandatory scrollbar-hide">
-            <div className="flex gap-6 px-6 lg:px-10 pb-4">
-              {c.bts.map((b, i) => (
-                <div
-                  key={i}
-                  className="snap-center shrink-0 w-[92vw] md:w-[85vw] lg:w-[80vw] aspect-[3/2] overflow-hidden rounded-xl bg-card"
-                >
-                  <img
-                    src={b.src}
-                    alt={b.alt}
-                    loading="lazy"
-                    className="w-full h-full object-contain bg-background"
-                  />
-                </div>
-              ))}
-            </div>
+        <>
+          <div className="mx-auto max-w-7xl px-6 lg:px-10 pb-6">
+            <p className="text-primary text-xs tracking-[0.25em] uppercase">
+              Magazin-Spreads
+            </p>
           </div>
-          <p className="text-xs text-muted-foreground text-center mt-4">
-            ← Zum Blättern seitlich wischen →
-          </p>
-        </section>
+          <BuhlerHorizontalScroll items={c.bts} />
+        </>
       ) : (
         <section className="pb-16">
           <div className="mx-auto max-w-7xl px-6 lg:px-10">
