@@ -43,29 +43,32 @@ export function Header({ activeCase = false }: { activeCase?: boolean }) {
             <img src={logo} alt="Synaptive" className="h-7 md:h-7 w-auto" />
           </Link>
           <nav className="hidden md:flex items-center gap-8 text-sm">
-            {nav.map((n) => (
-              <a
-                key={n.label}
-                href={n.to}
-                data-cursor="hide"
-                data-text={n.label}
-                className={`nav-link relative inline-block py-1 transition-colors duration-200 ${
-                  activeCase && n.label === "Work" ? "text-primary" : "text-foreground/80 hover:text-foreground"
-                }`}
-              >
-                {n.label}
-              </a>
-            ))}
+            {nav.map((n) => {
+              const isHash = n.to.includes("#");
+              const className = `nav-link relative inline-block py-1 transition-colors duration-200 ${
+                activeCase && n.label === "Work" ? "text-primary" : "text-foreground/80 hover:text-foreground"
+              }`;
+              return isHash ? (
+                <a key={n.label} href={n.to} data-cursor="hide" data-text={n.label} className={className}>
+                  {n.label}
+                </a>
+              ) : (
+                <Link key={n.label} to={n.to} data-cursor="hide" data-text={n.label} className={className}>
+                  {n.label}
+                </Link>
+              );
+            })}
           </nav>
-          <a
-            href="/contact"
+          <Link
+            to="/contact"
             className="hidden md:inline-flex items-center gap-2 rounded-full border border-border px-4 py-2 text-sm hover:border-primary hover:text-primary transition-colors"
           >
             Let's create
             <span className="grid place-items-center w-5 h-5 rounded-full bg-primary text-primary-foreground">
               <ArrowRight className="w-3 h-3" />
             </span>
-          </a>
+          </Link>
+
 
           {/* Mobile hamburger - animates to X */}
           <button
