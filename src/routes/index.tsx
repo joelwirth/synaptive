@@ -140,19 +140,20 @@ function Landing() {
           </div>
           <div className="mt-14 grid md:grid-cols-3 gap-6">
             {services.map((s) => (
-              <div
+              <Link
                 key={s.title}
-                className="group rounded-xl border border-border bg-card p-8 hover:border-primary/60 transition-colors"
+                to="/contact"
+                className="group rounded-xl border border-border bg-card p-8 hover:border-primary/60 transition-colors block"
               >
                 <div className="text-primary mb-8">
                   <s.icon className="w-12 h-12" strokeWidth={1.5} />
                 </div>
                 <h3 className="text-lg font-semibold mb-3">{s.title}</h3>
                 <p className="text-sm text-muted-foreground mb-8">{s.body}</p>
-                <a className="inline-flex items-center gap-2 text-sm text-primary" href="#work">
+                <span className="inline-flex items-center gap-2 text-sm text-primary">
                   Mehr erfahren <ArrowRight className="w-3.5 h-3.5" />
-                </a>
-              </div>
+                </span>
+              </Link>
             ))}
           </div>
         </div>
