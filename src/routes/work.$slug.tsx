@@ -233,9 +233,18 @@ function CasePage() {
         <section className="py-12">
           <div className="mx-auto max-w-7xl px-6 lg:px-10 grid md:grid-cols-3 gap-4">
             {c.gallery.map((g, i) => (
-              <div key={i} className="aspect-square overflow-hidden rounded-lg bg-card">
-                <img src={g.src} alt={g.alt} loading="lazy" className="w-full h-full object-cover" />
-              </div>
+              <button
+                key={i}
+                type="button"
+                onClick={() => open(galleryStart + i)}
+                aria-label={`${g.alt} – vergrössern`}
+                className="aspect-square overflow-hidden rounded-lg bg-card group relative cursor-zoom-in"
+              >
+                <img src={g.src} alt={g.alt} loading="lazy" className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.04]" />
+                <span className="absolute top-3 right-3 grid place-items-center w-9 h-9 rounded-full bg-background/70 backdrop-blur text-foreground opacity-0 group-hover:opacity-100 transition-opacity">
+                  <ZoomIn className="w-4 h-4" />
+                </span>
+              </button>
             ))}
           </div>
         </section>
