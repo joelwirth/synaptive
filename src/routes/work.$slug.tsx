@@ -312,9 +312,18 @@ function CasePage() {
             <p className="text-primary text-xs tracking-[0.25em] uppercase mb-6">Galerie</p>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
               {c.bts.map((b, i) => (
-                <div key={i} className="aspect-square overflow-hidden rounded-lg bg-card">
-                  <img src={b.src} alt={b.alt} loading="lazy" className="w-full h-full object-cover" />
-                </div>
+                <button
+                  key={i}
+                  type="button"
+                  onClick={() => open(btsStart + i)}
+                  aria-label={`${b.alt} – vergrössern`}
+                  className="aspect-square overflow-hidden rounded-lg bg-card group relative cursor-zoom-in"
+                >
+                  <img src={b.src} alt={b.alt} loading="lazy" className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.04]" />
+                  <span className="absolute top-2 right-2 grid place-items-center w-8 h-8 rounded-full bg-background/70 backdrop-blur text-foreground opacity-0 group-hover:opacity-100 transition-opacity">
+                    <ZoomIn className="w-3.5 h-3.5" />
+                  </span>
+                </button>
               ))}
             </div>
           </div>
