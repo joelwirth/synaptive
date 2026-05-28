@@ -221,9 +221,10 @@ export const cases: CaseStudy[] = [
       "Die Bühler Group ist ein multinationaler Schweizer Maschinen- und Anlagenbauer, bekannt für Anlagen und Dienstleistungen rund um die Verarbeitung von Lebensmitteln und die Herstellung fortschrittlicher Materialien.",
     quoteAuthor: "Bühler Group – buhlergroup.com",
     bts: [
-      { src: buhlerSpread2, alt: "Magazin-Spread mit Kiln-Aufnahme und Team" },
-      { src: buhlerSpread3, alt: "Magazin-Spread mit Portrait und Bühler-Huller" },
-      { src: buhlerSpread4, alt: "Magazin-Spread mit Schlussportrait und Bühler-Anzeige" },
+      { src: buhlerSpread1, alt: "Magazin-Spread 1 – A Towering Transformation" },
+      { src: buhlerSpread2, alt: "Magazin-Spread 2 – Kiln und Team" },
+      { src: buhlerSpread3, alt: "Magazin-Spread 3 – Portrait und Bühler-Huller" },
+      { src: buhlerSpread4, alt: "Magazin-Spread 4 – Schlussportrait und Bühler-Anzeige" },
     ],
     links: [
       {
