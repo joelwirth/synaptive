@@ -58,7 +58,7 @@ export function Header({ activeCase = false }: { activeCase?: boolean }) {
             ))}
           </nav>
           <a
-            href="/contact"
+            href="/okr"
             className="hidden md:inline-flex items-center gap-2 rounded-full border border-border px-4 py-2 text-sm hover:border-primary hover:text-primary transition-colors"
           >
             Let's create
