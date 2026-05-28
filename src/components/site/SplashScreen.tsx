@@ -11,6 +11,9 @@ export function SplashScreen() {
 
   useEffect(() => {
     setMounted(true);
+    if (typeof window === "undefined") return;
+    if (sessionStorage.getItem("splash-shown") === "1") return;
+    sessionStorage.setItem("splash-shown", "1");
     setShow(true);
   }, []);
 
