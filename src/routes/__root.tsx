@@ -12,6 +12,7 @@ import appCss from "../styles.css?url";
 import { CustomCursor } from "@/components/site/CustomCursor";
 import { FloatingContact } from "@/components/site/FloatingContact";
 import { SplashScreen } from "@/components/site/SplashScreen";
+import { PageTransition } from "@/components/site/PageTransition";
 
 function NotFoundComponent() {
   return (
