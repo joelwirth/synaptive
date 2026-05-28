@@ -230,7 +230,7 @@ export const cases: CaseStudy[] = [
     links: [
       {
         label: "Link zum Artikel",
-        href: "https://www.buhlergroup.com/global/en/stories/oat-mill-finland.html",
+        href: "https://www.buhlergroup.com/global/en/stories/inspiration-hub/oat-mill-finland.html",
       },
       { label: "www.buhlergroup.com", href: "https://www.buhlergroup.com" },
       { label: "www.oatmillfinland.fi", href: "https://www.oatmillfinland.fi" },
