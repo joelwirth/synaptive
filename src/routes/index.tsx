@@ -163,12 +163,17 @@ function Landing() {
       {/* CASE STUDIES PREVIEW */}
       <section className="py-24">
         <div className="mx-auto max-w-7xl px-6 lg:px-10">
-          <p className="text-primary text-xs tracking-[0.25em] uppercase mb-6">Work</p>
-          <h2 className="text-4xl md:text-5xl font-semibold tracking-tight mb-12">
-            Aktuelle Arbeiten.
-          </h2>
-          <div className="grid md:grid-cols-2 gap-6">
-            {cases.map((c) => (
+          <p className="text-primary text-xs tracking-[0.25em] uppercase mb-6">Unsere Arbeiten</p>
+          <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-12">
+            <h2 className="text-4xl md:text-5xl font-semibold tracking-tight">
+              Ausgewählte Projekte.
+            </h2>
+            <p className="text-muted-foreground max-w-sm">
+              Ein Auszug unserer jüngsten Arbeiten – von Kampagne bis Editorial.
+            </p>
+          </div>
+          <div className="grid md:grid-cols-3 gap-6">
+            {cases.slice(0, 3).map((c) => (
               <Link
                 key={c.slug}
                 to="/case-studies/$slug"
@@ -193,6 +198,17 @@ function Landing() {
                 </div>
               </Link>
             ))}
+          </div>
+          <div className="mt-12 flex justify-center">
+            <Link
+              to="/work"
+              className="inline-flex items-center gap-3 rounded-full border border-border px-6 py-3 text-sm hover:border-primary hover:text-primary transition-colors"
+            >
+              Weitere entdecken
+              <span className="grid place-items-center w-5 h-5 rounded-full bg-primary text-primary-foreground">
+                <ArrowRight className="w-3 h-3" />
+              </span>
+            </Link>
           </div>
         </div>
       </section>
