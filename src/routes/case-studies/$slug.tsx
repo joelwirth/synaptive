@@ -55,7 +55,7 @@ function CasePage() {
   const c = Route.useLoaderData() as CaseStudy;
 
   return (
-    <div className="min-h-screen bg-background text-foreground overflow-x-hidden">
+    <div className="min-h-screen bg-background text-foreground overflow-x-clip">
       <Header activeCase />
 
       <section className="pt-32 pb-16">
