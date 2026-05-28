@@ -7,7 +7,15 @@ import { Footer } from "@/components/site/Footer";
 import { Lightbox, type LightboxImage } from "@/components/site/Lightbox";
 import { getCase, type CaseStudy } from "@/lib/cases";
 
-function BuhlerHorizontalScroll({ items }: { items: { src: string; alt: string }[] }) {
+function BuhlerHorizontalScroll({
+  items,
+  onImageClick,
+  startIndex,
+}: {
+  items: { src: string; alt: string }[];
+  onImageClick: (i: number) => void;
+  startIndex: number;
+}) {
   const ref = useRef<HTMLDivElement>(null);
   const trackRef = useRef<HTMLDivElement>(null);
   const stickyRef = useRef<HTMLDivElement>(null);
@@ -37,12 +45,19 @@ function BuhlerHorizontalScroll({ items }: { items: { src: string; alt: string }
       <div ref={stickyRef} className="sticky top-16 md:top-20 h-[calc(100vh-4rem)] md:h-[calc(100vh-5rem)] w-full overflow-hidden flex items-center bg-background">
         <motion.div ref={trackRef} style={{ x }} className="flex h-full items-center gap-4 sm:gap-8 px-4 sm:px-8 lg:px-16 py-3 sm:py-8">
           {items.map((b, i) => (
-            <img
+            <button
               key={i}
-              src={b.src}
-              alt={b.alt}
-              className="h-full w-auto max-w-none object-contain rounded-xl shrink-0"
-            />
+              type="button"
+              onClick={() => onImageClick(startIndex + i)}
+              className="h-full shrink-0 cursor-zoom-in group relative"
+              aria-label={`${b.alt} – vergrössern`}
+            >
+              <img
+                src={b.src}
+                alt={b.alt}
+                className="h-full w-auto max-w-none object-contain rounded-xl pointer-events-none"
+              />
+            </button>
           ))}
         </motion.div>
       </div>
