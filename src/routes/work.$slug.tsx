@@ -40,14 +40,44 @@ export const Route = createFileRoute("/work/$slug")({
     if (!c) throw notFound();
     return c;
   },
-  head: ({ loaderData }) => ({
-    meta: loaderData
-      ? [
-          { title: `${loaderData.client} — Case Study | Synaptive` },
-          { name: "description", content: loaderData.intro },
-        ]
-      : [],
-  }),
+  head: ({ params, loaderData }) => {
+    if (!loaderData) return { meta: [] };
+    const title = `${loaderData.client} — ${loaderData.title} ${loaderData.titleAccent} | Synaptive`;
+    const url = `https://synaptive.studio/work/${params.slug}`;
+    const image = `https://synaptive.studio${loaderData.heroImage}`;
+    return {
+      meta: [
+        { title },
+        { name: "description", content: loaderData.intro },
+        { property: "og:title", content: title },
+        { property: "og:description", content: loaderData.intro },
+        { property: "og:url", content: url },
+        { property: "og:type", content: "article" },
+        { property: "og:image", content: image },
+        { name: "twitter:card", content: "summary_large_image" },
+        { name: "twitter:title", content: title },
+        { name: "twitter:description", content: loaderData.intro },
+        { name: "twitter:image", content: image },
+      ],
+      links: [{ rel: "canonical", href: url }],
+      scripts: [
+        {
+          type: "application/ld+json",
+          children: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "CreativeWork",
+            name: `${loaderData.title} ${loaderData.titleAccent}`.trim(),
+            creator: { "@type": "Organization", name: "Synaptive" },
+            about: loaderData.client,
+            description: loaderData.intro,
+            image,
+            url,
+            dateCreated: loaderData.year,
+          }),
+        },
+      ],
+    };
+  },
   component: CasePage,
 });
 
