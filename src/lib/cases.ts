@@ -66,7 +66,7 @@ export const cases: CaseStudy[] = [
     intro:
       "Internationale Ramadan-Kampagne für Läderach mit Foto- und Video-Assets für Franchise-Partner in fünf Regionen weltweit.",
     services: "Foto, Video, Kampagne",
-    year: "2025",
+    year: "2026",
     heroImage: laderachHero,
     challenge:
       "Im Rahmen der internationalen Ramadan-Kampagne von Läderach galt es, hochwertige Foto- und Video-Assets für Franchise-Partner in den Regionen Emirate, Türkei, Indonesien, United Kingdom sowie Nordamerika zu realisieren – konsequent ausgerichtet auf die Premium-Positionierung der Marke.",
