@@ -1,9 +1,10 @@
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
-import { ArrowLeft, ArrowRight, Check, Quote } from "lucide-react";
-import { useRef, useState, useEffect } from "react";
+import { ArrowLeft, ArrowRight, Check, Quote, ZoomIn } from "lucide-react";
+import { useRef, useState, useEffect, useMemo } from "react";
 import { useScroll, useTransform, motion } from "framer-motion";
 import { Header } from "@/components/site/Header";
 import { Footer } from "@/components/site/Footer";
+import { Lightbox, type LightboxImage } from "@/components/site/Lightbox";
 import { getCase, type CaseStudy } from "@/lib/cases";
 
 function BuhlerHorizontalScroll({ items }: { items: { src: string; alt: string }[] }) {
