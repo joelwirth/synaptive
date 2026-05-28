@@ -12,6 +12,7 @@ import appCss from "../styles.css?url";
 import { CustomCursor } from "@/components/site/CustomCursor";
 import { FloatingContact } from "@/components/site/FloatingContact";
 import { SplashScreen } from "@/components/site/SplashScreen";
+import { PageTransition } from "@/components/site/PageTransition";
 
 function NotFoundComponent() {
   return (
@@ -135,6 +136,7 @@ function RootComponent() {
   return (
     <QueryClientProvider client={queryClient}>
       <SplashScreen />
+      <PageTransition />
       <CustomCursor />
       <FloatingContact />
       {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}

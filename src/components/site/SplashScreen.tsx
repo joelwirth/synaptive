@@ -1,23 +1,38 @@
 import { useEffect, useState } from "react";
 import logo from "@/assets/logo-synaptive.svg";
 
+const DURATION = 3000;
+
 export function SplashScreen() {
   const [show, setShow] = useState(() => {
     if (typeof window === "undefined") return true;
     return !sessionStorage.getItem("synaptive_splash_shown");
   });
   const [fadeOut, setFadeOut] = useState(false);
+  const [progress, setProgress] = useState(0);
 
   useEffect(() => {
     if (!show) return;
     document.body.style.overflow = "hidden";
-    const fadeTimer = setTimeout(() => setFadeOut(true), 2600);
+
+    const start = performance.now();
+    let raf = 0;
+    const tick = (now: number) => {
+      const p = Math.min(1, (now - start) / DURATION);
+      setProgress(p);
+      if (p < 1) raf = requestAnimationFrame(tick);
+    };
+    raf = requestAnimationFrame(tick);
+
+    const fadeTimer = setTimeout(() => setFadeOut(true), DURATION - 400);
     const hideTimer = setTimeout(() => {
       setShow(false);
       sessionStorage.setItem("synaptive_splash_shown", "1");
       document.body.style.overflow = "";
-    }, 3000);
+    }, DURATION);
+
     return () => {
+      cancelAnimationFrame(raf);
       clearTimeout(fadeTimer);
       clearTimeout(hideTimer);
       document.body.style.overflow = "";
@@ -28,22 +43,18 @@ export function SplashScreen() {
 
   return (
     <div
-      className={`fixed inset-0 z-[9999] flex items-center justify-center bg-background transition-opacity duration-500 ${
+      className={`fixed inset-0 z-[9999] flex flex-col items-center justify-center bg-background transition-opacity duration-500 ${
         fadeOut ? "opacity-0" : "opacity-100"
       }`}
       aria-hidden="true"
     >
-      <img
-        src={logo}
-        alt=""
-        className="w-48 md:w-64 animate-[splash-pulse_2.4s_ease-in-out_infinite]"
-      />
-      <style>{`
-        @keyframes splash-pulse {
-          0%, 100% { opacity: 0.4; transform: scale(0.96); }
-          50% { opacity: 1; transform: scale(1); }
-        }
-      `}</style>
+      <img src={logo} alt="" className="w-48 md:w-64" />
+      <div className="mt-8 h-[2px] w-48 md:w-64 overflow-hidden rounded-full bg-border/40">
+        <div
+          className="h-full bg-primary transition-[width] duration-100 ease-linear"
+          style={{ width: `${progress * 100}%` }}
+        />
+      </div>
     </div>
   );
 }
