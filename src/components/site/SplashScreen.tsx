@@ -4,7 +4,6 @@ import logo from "@/assets/logo-synaptive.svg";
 const DURATION = 3000;
 
 export function SplashScreen() {
-  // Render nothing on server to avoid hydration mismatch
   const [mounted, setMounted] = useState(false);
   const [show, setShow] = useState(false);
   const [fadeOut, setFadeOut] = useState(false);
@@ -12,7 +11,6 @@ export function SplashScreen() {
 
   useEffect(() => {
     setMounted(true);
-    if (sessionStorage.getItem("synaptive_splash_shown")) return;
     setShow(true);
   }, []);
 
@@ -24,7 +22,6 @@ export function SplashScreen() {
     let raf = 0;
     const tick = (now: number) => {
       const t = Math.min(1, (now - start) / DURATION);
-      // ease-out cubic: schnell starten, im letzten Stück deutlich langsamer
       const eased = 1 - Math.pow(1 - t, 3);
       setProgress(eased);
       if (t < 1) raf = requestAnimationFrame(tick);
@@ -34,7 +31,6 @@ export function SplashScreen() {
     const fadeTimer = setTimeout(() => setFadeOut(true), DURATION - 400);
     const hideTimer = setTimeout(() => {
       setShow(false);
-      sessionStorage.setItem("synaptive_splash_shown", "1");
       document.body.style.overflow = "";
     }, DURATION);
 
