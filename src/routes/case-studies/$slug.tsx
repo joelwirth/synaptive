@@ -1,8 +1,38 @@
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { ArrowLeft, ArrowRight, Check, Quote } from "lucide-react";
+import { useRef } from "react";
+import { useScroll, useTransform, motion } from "framer-motion";
 import { Header } from "@/components/site/Header";
 import { Footer } from "@/components/site/Footer";
 import { getCase, type CaseStudy } from "@/lib/cases";
+
+function BuhlerHorizontalScroll({ items }: { items: { src: string; alt: string }[] }) {
+  const ref = useRef<HTMLDivElement>(null);
+  const { scrollYProgress } = useScroll({ target: ref, offset: ["start start", "end end"] });
+  // Move from 0% to -75% so all 4 panels (each 100vw) pass through
+  const x = useTransform(scrollYProgress, [0, 1], ["0%", `-${(items.length - 1) * 100}%`]);
+
+  return (
+    <section ref={ref} className="relative" style={{ height: `${items.length * 100}vh` }}>
+      <div className="sticky top-0 h-screen w-full overflow-hidden flex items-center bg-background">
+        <motion.div style={{ x }} className="flex h-full items-center">
+          {items.map((b, i) => (
+            <div
+              key={i}
+              className="shrink-0 w-screen h-screen flex items-center justify-center px-6 lg:px-16 py-16"
+            >
+              <img
+                src={b.src}
+                alt={b.alt}
+                className="max-w-full max-h-full object-contain rounded-xl"
+              />
+            </div>
+          ))}
+        </motion.div>
+      </div>
+    </section>
+  );
+}
 
 export const Route = createFileRoute("/case-studies/$slug")({
   loader: ({ params }) => {
