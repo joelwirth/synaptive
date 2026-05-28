@@ -1,7 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
 import { ArrowRight, Camera, Megaphone, Sparkles } from "lucide-react";
-import { BrandSection } from "@/components/site/BrandSection";
+
 
 
 const ROTATING_PHRASES = [
@@ -263,12 +263,12 @@ function Landing() {
               Synaptive steht für kreative Exzellenz, ehrliche Zusammenarbeit und Visuals, die einen
               Unterschied machen.
             </p>
-            <a
-              href="/contact"
+            <Link
+              to="/about"
               className="mt-8 inline-flex items-center gap-2 text-sm text-primary"
             >
               Mehr über uns <ArrowRight className="w-3.5 h-3.5" />
-            </a>
+            </Link>
           </div>
           <div className="grid grid-cols-2 gap-4">
             {[
@@ -294,7 +294,7 @@ function Landing() {
         </div>
       </section>
 
-      <BrandSection />
+
 
 
       {/* CTA */}
