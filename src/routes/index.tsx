@@ -183,7 +183,7 @@ function Landing() {
                 <div className="aspect-[4/3] overflow-hidden">
                   <img
                     src={c.heroImage}
-                    alt={c.client}
+                    alt={`${c.client} – ${c.title} ${c.titleAccent}`}
                     loading="lazy"
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                   />
