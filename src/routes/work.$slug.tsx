@@ -89,6 +89,32 @@ function CasePage() {
                   <p className="text-sm">{c.year}</p>
                 </div>
               </div>
+
+              {(c.website || (c.links && c.links.length > 0)) && (
+                <div className="mt-8 flex flex-wrap gap-x-6 gap-y-3">
+                  {c.website && (
+                    <a
+                      href={c.website.href}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="inline-flex items-center gap-2 rounded-full border border-primary/40 px-4 py-2 text-xs text-primary hover:border-primary hover:bg-primary/10 transition-colors"
+                    >
+                      {c.website.label}
+                    </a>
+                  )}
+                  {c.links?.map((l) => (
+                    <a
+                      key={l.href}
+                      href={l.href}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="inline-flex items-center gap-2 rounded-full border border-primary/40 px-4 py-2 text-xs text-primary hover:border-primary hover:bg-primary/10 transition-colors"
+                    >
+                      {l.label}
+                    </a>
+                  ))}
+                </div>
+              )}
             </div>
             <div className="aspect-[4/5] overflow-hidden rounded-xl bg-card">
               <img src={c.heroImage} alt={c.client} className="w-full h-full object-cover" />
