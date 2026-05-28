@@ -24,6 +24,7 @@ import buhlerSpread1 from "@/assets/buhler-spread-1.webp";
 import buhlerSpread2 from "@/assets/buhler-spread-2.webp";
 import buhlerSpread3 from "@/assets/buhler-spread-3.webp";
 import buhlerSpread4 from "@/assets/buhler-spread-4.webp";
+import buhlerHero from "@/assets/buhler-hero.webp";
 
 export type CreditGroup = {
   title: string;
@@ -197,7 +198,7 @@ export const cases: CaseStudy[] = [
       "Stimmungsvolle Fotoaufnahmen der modernsten Hafermühle Finnlands für das Bühler-Magazin – entstanden auf einer eigens unternommenen Reise nach Rauma.",
     services: "Fotografie, Reportage, Editorial",
     year: "2024",
-    heroImage: buhlerSpread1,
+    heroImage: buhlerHero,
     challenge:
       "Für einen Artikel des Bühler-Magazins galt es, die modernste Hafermühle Finnlands in stimmungsvollen Bildern festzuhalten – ein markantes Industriegebäude im Hafen von Rauma, kombiniert mit technischen Details und Portraits der beteiligten Personen vor Ort.",
     solution:
