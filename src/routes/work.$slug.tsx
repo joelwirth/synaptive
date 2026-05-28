@@ -34,7 +34,7 @@ function BuhlerHorizontalScroll({ items }: { items: { src: string; alt: string }
   );
 }
 
-export const Route = createFileRoute("/case-studies/$slug")({
+export const Route = createFileRoute("/work/$slug")({
   loader: ({ params }) => {
     const c = getCase(params.slug);
     if (!c) throw notFound();
@@ -61,7 +61,7 @@ function CasePage() {
       <section className="pt-32 pb-16">
         <div className="mx-auto max-w-7xl px-6 lg:px-10">
           <Link
-            to="/"
+            to="/work"
             className="inline-flex items-center gap-2 text-sm text-muted-foreground hover:text-primary mb-12"
           >
             <ArrowLeft className="w-4 h-4" /> Zurück zu Work
