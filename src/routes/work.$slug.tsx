@@ -19,12 +19,12 @@ function BuhlerHorizontalScroll({ items }: { items: { src: string; alt: string }
           {items.map((b, i) => (
             <div
               key={i}
-              className="shrink-0 w-screen h-full flex items-center justify-center px-4 sm:px-6 lg:px-16 py-4 sm:py-8"
+              className="shrink-0 w-screen h-full flex items-center justify-center px-0 sm:px-6 lg:px-16 py-3 sm:py-8"
             >
               <img
                 src={b.src}
                 alt={b.alt}
-                className="max-h-full max-w-full w-auto h-auto object-contain rounded-xl"
+                className="h-[calc(100svh-6.75rem)] max-h-full w-auto max-w-none object-contain rounded-xl sm:h-auto sm:max-h-full sm:max-w-full"
               />
             </div>
           ))}
