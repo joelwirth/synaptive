@@ -57,6 +57,25 @@ export const sendContactEmail = createServerFn({ method: "POST" })
     const supabase = createClient(supabaseUrl, serviceKey);
     const messageId = `contact-${crypto.randomUUID()}`;
 
+    // Get or create unsubscribe token for recipient (required by email API)
+    let unsubscribeToken: string | null = null;
+    const { data: existingToken } = await supabase
+      .from("email_unsubscribe_tokens")
+      .select("token")
+      .eq("email", TO_EMAIL)
+      .maybeSingle();
+    if (existingToken?.token) {
+      unsubscribeToken = existingToken.token;
+    } else {
+      const newToken = crypto.randomUUID();
+      const { data: inserted } = await supabase
+        .from("email_unsubscribe_tokens")
+        .insert({ email: TO_EMAIL, token: newToken })
+        .select("token")
+        .single();
+      unsubscribeToken = inserted?.token ?? newToken;
+    }
+
     const payload = {
       to: TO_EMAIL,
       from: FROM_ADDRESS,
@@ -69,6 +88,7 @@ export const sendContactEmail = createServerFn({ method: "POST" })
       label: "contact-form",
       idempotency_key: messageId,
       message_id: messageId,
+      unsubscribe_token: unsubscribeToken,
       queued_at: new Date().toISOString(),
     };
 
