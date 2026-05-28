@@ -93,6 +93,20 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         href: appCss,
       },
     ],
+    scripts: [
+      {
+        type: "application/ld+json",
+        children: JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "Organization",
+          name: "Synaptive",
+          url: "https://synaptive.studio",
+          logo: "https://storage.googleapis.com/gpt-engineer-file-uploads/qu3Gz0Yo43fh3oIjPbKV9F8ANMN2/social-images/social-1779919310385-favicon_synaptive.webp",
+          description:
+            "Visual Communication Studio für Foto, Video, Web und Kommunikation.",
+        }),
+      },
+    ],
   }),
   shellComponent: RootShell,
   component: RootComponent,
