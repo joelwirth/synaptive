@@ -142,8 +142,8 @@ function Landing() {
                 key={s.title}
                 className="group rounded-xl border border-border bg-card p-8 hover:border-primary/60 transition-colors"
               >
-                <div className="w-11 h-11 grid place-items-center rounded-full border border-primary/40 text-primary mb-8">
-                  <s.icon className="w-5 h-5" />
+                <div className="text-primary mb-8">
+                  <s.icon className="w-12 h-12" strokeWidth={1.5} />
                 </div>
                 <h3 className="text-lg font-semibold mb-3">{s.title}</h3>
                 <p className="text-sm text-muted-foreground mb-8">{s.body}</p>
