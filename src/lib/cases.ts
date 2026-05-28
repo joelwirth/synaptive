@@ -217,7 +217,7 @@ export const cases: CaseStudy[] = [
       "Veröffentlichung im Bühler-Magazin »Diagram« #190",
       "Einsatz in redaktioneller und visueller Unternehmenskommunikation",
     ],
-    resultImage: buhlerSpread4,
+    resultImage: buhlerMagazineMock,
     quote:
       "Die Bühler Group ist ein multinationaler Schweizer Maschinen- und Anlagenbauer, bekannt für Anlagen und Dienstleistungen rund um die Verarbeitung von Lebensmitteln und die Herstellung fortschrittlicher Materialien.",
     quoteAuthor: "Bühler Group – buhlergroup.com",
