@@ -145,7 +145,7 @@ function Landing() {
                 geliefert.
               </p>
               <Link
-                to="/case-studies/$slug"
+                to="/work/$slug"
                 params={{ slug: "laderach" }}
                 className="mt-8 inline-flex items-center gap-3 rounded-full border border-border px-6 py-3 text-sm hover:border-primary hover:text-primary transition-colors"
               >
@@ -176,7 +176,7 @@ function Landing() {
             {cases.slice(0, 3).map((c) => (
               <Link
                 key={c.slug}
-                to="/case-studies/$slug"
+                to="/work/$slug"
                 params={{ slug: c.slug }}
                 className="group block rounded-xl overflow-hidden border border-border bg-card hover:border-primary/60 transition-colors"
               >

@@ -46,7 +46,7 @@ function WorkPage() {
             {cases.map((c) => (
               <Link
                 key={c.slug}
-                to="/case-studies/$slug"
+                to="/work/$slug"
                 params={{ slug: c.slug }}
                 className="group block rounded-xl overflow-hidden border border-border bg-card hover:border-primary/60 transition-colors"
               >
