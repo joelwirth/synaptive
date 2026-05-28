@@ -3,9 +3,9 @@ import { ArrowRight } from "lucide-react";
 import { useEffect, useState } from "react";
 import logo from "@/assets/logo-synaptive.svg";
 
-const nav = [
+const nav: Array<{ label: string; to: string; hash?: string }> = [
   { label: "Work", to: "/work" },
-  { label: "Services", to: "/#services" },
+  { label: "Services", to: "/", hash: "services" },
   { label: "Über uns", to: "/about" },
   { label: "Contact", to: "/contact" },
 ];
@@ -44,9 +44,10 @@ export function Header({ activeCase = false }: { activeCase?: boolean }) {
           </Link>
           <nav className="hidden md:flex items-center gap-8 text-sm">
             {nav.map((n) => (
-              <a
+              <Link
                 key={n.label}
-                href={n.to}
+                to={n.to}
+                hash={n.hash}
                 data-cursor="hide"
                 data-text={n.label}
                 className={`nav-link relative inline-block py-1 transition-colors duration-200 ${
@@ -54,18 +55,18 @@ export function Header({ activeCase = false }: { activeCase?: boolean }) {
                 }`}
               >
                 {n.label}
-              </a>
+              </Link>
             ))}
           </nav>
-          <a
-            href="/contact"
+          <Link
+            to="/contact"
             className="hidden md:inline-flex items-center gap-2 rounded-full border border-border px-4 py-2 text-sm hover:border-primary hover:text-primary transition-colors"
           >
             Let's create
             <span className="grid place-items-center w-5 h-5 rounded-full bg-primary text-primary-foreground">
               <ArrowRight className="w-3 h-3" />
             </span>
-          </a>
+          </Link>
 
           {/* Mobile hamburger - animates to X */}
           <button
@@ -105,25 +106,26 @@ export function Header({ activeCase = false }: { activeCase?: boolean }) {
         <div className="absolute inset-0 bg-background" />
         <nav className="relative h-full overflow-y-auto flex flex-col px-8 pt-28 pb-12 gap-5">
           {nav.map((n) => (
-            <a
+            <Link
               key={n.label}
-              href={n.to}
+              to={n.to}
+              hash={n.hash}
               onClick={() => setOpen(false)}
               className={`text-3xl font-light tracking-tight ${
                 activeCase && n.label === "Work" ? "text-primary" : "text-foreground hover:text-primary transition-colors"
               }`}
             >
               {n.label}
-            </a>
+            </Link>
           ))}
-          <a
-            href="/contact"
+          <Link
+            to="/contact"
             onClick={() => setOpen(false)}
             className="mt-8 inline-flex items-center gap-3 self-start rounded-full bg-primary text-primary-foreground px-6 py-3 text-base font-medium"
           >
             Let's create
             <ArrowRight className="w-4 h-4" />
-          </a>
+          </Link>
         </nav>
       </div>
     </>
