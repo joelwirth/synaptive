@@ -200,7 +200,7 @@ function CasePage() {
             </ul>
           </div>
           <div className="aspect-video overflow-hidden rounded-xl bg-card">
-            <img src={c.resultImage} alt="Result" loading="lazy" className="w-full h-full object-cover" />
+            <img src={c.resultImage} alt={`${c.client} – ${c.resultTitle} ${c.resultAccent}`} loading="lazy" className="w-full h-full object-cover" />
           </div>
         </div>
       </section>
