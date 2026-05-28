@@ -82,15 +82,17 @@ function CasePage() {
       </section>
 
       {/* GALLERY */}
-      <section className="py-12">
-        <div className="mx-auto max-w-7xl px-6 lg:px-10 grid md:grid-cols-3 gap-4">
-          {c.gallery.map((g, i) => (
-            <div key={i} className="aspect-square overflow-hidden rounded-lg bg-card">
-              <img src={g.src} alt={g.alt} loading="lazy" className="w-full h-full object-cover" />
-            </div>
-          ))}
-        </div>
-      </section>
+      {c.slug !== "buhler" && (
+        <section className="py-12">
+          <div className="mx-auto max-w-7xl px-6 lg:px-10 grid md:grid-cols-3 gap-4">
+            {c.gallery.map((g, i) => (
+              <div key={i} className="aspect-square overflow-hidden rounded-lg bg-card">
+                <img src={g.src} alt={g.alt} loading="lazy" className="w-full h-full object-cover" />
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
 
       {/* RESULT */}
       <section className="py-24">
