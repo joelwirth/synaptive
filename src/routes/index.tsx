@@ -20,7 +20,7 @@ function RotatingPhrase() {
         setIndex((i) => (i + 1) % ROTATING_PHRASES.length);
         setVisible(true);
       }, 400);
-    }, 5000);
+    }, 4000);
     return () => clearInterval(interval);
   }, []);
 
