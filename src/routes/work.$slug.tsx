@@ -114,6 +114,28 @@ export const Route = createFileRoute("/work/$slug")({
 
 function CasePage() {
   const c = Route.useLoaderData() as CaseStudy;
+  const [lightboxIndex, setLightboxIndex] = useState<number | null>(null);
+
+  const lightboxImages = useMemo<LightboxImage[]>(() => {
+    const heroAlt = `${c.client} – ${c.title} ${c.titleAccent}`;
+    const resultAlt = `${c.client} – ${c.resultTitle} ${c.resultAccent}`;
+    const gallery = c.slug === "buhler" ? [] : (c.gallery ?? []);
+    return [
+      { src: c.heroImage, alt: heroAlt },
+      ...gallery.map((g) => ({ src: g.src, alt: g.alt })),
+      { src: c.resultImage, alt: resultAlt },
+      ...(c.bts ?? []).map((b) => ({ src: b.src, alt: b.alt })),
+    ];
+  }, [c]);
+
+  const heroIndex = 0;
+  const galleryStart = 1;
+  const galleryLen = c.slug === "buhler" ? 0 : (c.gallery?.length ?? 0);
+  const resultIndex = galleryStart + galleryLen;
+  const btsStart = resultIndex + 1;
+
+  const open = (i: number) => setLightboxIndex(i);
+
 
   return (
     <div className="min-h-screen bg-background text-foreground overflow-x-clip">
