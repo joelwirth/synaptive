@@ -1,6 +1,6 @@
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { ArrowLeft, ArrowRight, Check, Quote } from "lucide-react";
-import { useRef } from "react";
+import { useRef, useState, useEffect } from "react";
 import { useScroll, useTransform, motion } from "framer-motion";
 import { Header } from "@/components/site/Header";
 import { Footer } from "@/components/site/Footer";
@@ -8,26 +8,40 @@ import { getCase, type CaseStudy } from "@/lib/cases";
 
 function BuhlerHorizontalScroll({ items }: { items: { src: string; alt: string }[] }) {
   const ref = useRef<HTMLDivElement>(null);
+  const trackRef = useRef<HTMLDivElement>(null);
+  const stickyRef = useRef<HTMLDivElement>(null);
+  const [travel, setTravel] = useState(0);
   const { scrollYProgress } = useScroll({ target: ref, offset: ["start start", "end end"] });
-  // Translate by N-1 panel widths so the last panel ends right-aligned (fully in viewport)
-  const x = useTransform(scrollYProgress, [0, 1], ["0vw", `-${(items.length - 1) * 100}vw`]);
+  const x = useTransform(scrollYProgress, [0, 1], [0, -travel]);
+
+  useEffect(() => {
+    const measure = () => {
+      if (!trackRef.current || !stickyRef.current) return;
+      const trackW = trackRef.current.scrollWidth;
+      const viewW = stickyRef.current.clientWidth;
+      setTravel(Math.max(0, trackW - viewW));
+    };
+    measure();
+    window.addEventListener("resize", measure);
+    const imgs = trackRef.current?.querySelectorAll("img") ?? [];
+    imgs.forEach((img) => img.addEventListener("load", measure));
+    return () => {
+      window.removeEventListener("resize", measure);
+      imgs.forEach((img) => img.removeEventListener("load", measure));
+    };
+  }, [items]);
 
   return (
     <section ref={ref} className="relative" style={{ height: `${items.length * 100}vh` }}>
-      <div className="sticky top-16 md:top-20 h-[calc(100vh-4rem)] md:h-[calc(100vh-5rem)] w-full overflow-hidden flex items-center bg-background">
-        <motion.div style={{ x }} className="flex h-full items-center">
+      <div ref={stickyRef} className="sticky top-16 md:top-20 h-[calc(100vh-4rem)] md:h-[calc(100vh-5rem)] w-full overflow-hidden flex items-center bg-background">
+        <motion.div ref={trackRef} style={{ x }} className="flex h-full items-center gap-4 sm:gap-8 px-4 sm:px-8 lg:px-16 py-3 sm:py-8">
           {items.map((b, i) => (
-            <div
+            <img
               key={i}
-              className="shrink-0 w-screen h-full flex items-center justify-center px-3 sm:px-6 lg:px-16 py-2 sm:py-8"
-            >
-              <img
-                src={b.src}
-                alt={b.alt}
-                className="w-full h-auto max-h-full sm:w-auto sm:max-w-full object-contain rounded-xl"
-              />
-
-            </div>
+              src={b.src}
+              alt={b.alt}
+              className="h-full w-auto max-w-none object-contain rounded-xl shrink-0"
+            />
           ))}
         </motion.div>
       </div>
