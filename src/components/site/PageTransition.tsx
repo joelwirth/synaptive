@@ -52,6 +52,7 @@ export function PageTransition() {
         return;
 
       e.preventDefault();
+      e.stopPropagation();
 
       const dest = url.pathname + url.search + url.hash;
 
@@ -67,8 +68,8 @@ export function PageTransition() {
       }, WIPE_IN_MS);
     };
 
-    document.addEventListener("click", onClick);
-    return () => document.removeEventListener("click", onClick);
+    document.addEventListener("click", onClick, true);
+    return () => document.removeEventListener("click", onClick, true);
   }, [router]);
 
   if (phase === "idle") return null;
