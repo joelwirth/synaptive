@@ -8,6 +8,7 @@ const nav: Array<{ label: string; to: string; hash?: string }> = [
   { label: "Services", to: "/", hash: "services" },
   { label: "Über uns", to: "/about" },
   { label: "Contact", to: "/contact" },
+  { label: "Blog", to: "/blog" },
 ];
 
 
