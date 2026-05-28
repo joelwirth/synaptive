@@ -3,9 +3,9 @@ import { ArrowRight } from "lucide-react";
 import { useEffect, useState } from "react";
 import logo from "@/assets/logo-synaptive.svg";
 
-const nav = [
+const nav: Array<{ label: string; to: string; hash?: string }> = [
   { label: "Work", to: "/work" },
-  { label: "Services", to: "/#services" },
+  { label: "Services", to: "/", hash: "services" },
   { label: "Über uns", to: "/about" },
   { label: "Contact", to: "/contact" },
 ];
