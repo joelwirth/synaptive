@@ -304,7 +304,7 @@ function CasePage() {
               Magazin-Spreads
             </p>
           </div>
-          <BuhlerHorizontalScroll items={c.bts} />
+          <BuhlerHorizontalScroll items={c.bts} onImageClick={open} startIndex={btsStart} />
         </>
       ) : (
         <section className="pb-16">
