@@ -1,0 +1,15 @@
+# Synaptive
+
+> Visual Communication Studio aus der Schweiz. Foto, Video, Web und Kommunikation für Marken, die gesehen und erinnert werden wollen.
+
+## Pages
+
+- [Home](/): Studio-Überblick, ausgewählte Arbeiten und Services.
+- [Work](/work): Übersicht aller Case Studies.
+- [Contact](/contact): Kontakt und Anfragen.
+
+## Case Studies
+
+- [LÄDERACH – Ramadan Mubarak](/work/laderach): Internationale Ramadan-Kampagne mit Foto- und Video-Assets.
+- [DFB – Kampagnen Film](/work/dfb): Cineastischer Kurzfilm für die Dampfbahn Furka-Bergstrecke.
+- [Bühler Group – Oat Mill Finland](/work/buhler): Reportage-Fotografie für das Bühler Diagram Magazin.
