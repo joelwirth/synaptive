@@ -1,5 +1,41 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { useEffect, useState } from "react";
 import { ArrowRight, Camera, Megaphone, Sparkles } from "lucide-react";
+
+const ROTATING_PHRASES = [
+  { noun: "Visuals", verb: "verbinden" },
+  { noun: "Fotos", verb: "berühren" },
+  { noun: "Videos", verb: "bewegen" },
+  { noun: "Strategien", verb: "wirken" },
+];
+
+function RotatingPhrase() {
+  const [index, setIndex] = useState(0);
+  const [visible, setVisible] = useState(true);
+
+  useEffect(() => {
+    const interval = setInterval(() => {
+      setVisible(false);
+      setTimeout(() => {
+        setIndex((i) => (i + 1) % ROTATING_PHRASES.length);
+        setVisible(true);
+      }, 400);
+    }, 3000);
+    return () => clearInterval(interval);
+  }, []);
+
+  const { noun, verb } = ROTATING_PHRASES[index];
+
+  return (
+    <span
+      className={`inline-block transition-opacity duration-400 ${
+        visible ? "opacity-100" : "opacity-0"
+      }`}
+    >
+      {noun}, die <span className="text-primary">{verb}.</span>
+    </span>
+  );
+}
 import { Header } from "@/components/site/Header";
 import { Footer } from "@/components/site/Footer";
 import heroWave from "@/assets/hero-wave.jpg";
@@ -69,7 +105,7 @@ function Landing() {
             Visual Communication Studio
           </p>
           <h1 className="text-5xl md:text-7xl lg:text-8xl font-semibold tracking-tight leading-[1.05] max-w-4xl">
-            Wir gestalten Visuals, die <span className="text-primary">verbinden.</span>
+            Wir gestalten <RotatingPhrase />
           </h1>
           <p className="mt-8 text-muted-foreground max-w-md text-base">
             Foto, Video & Kommunikation für Marken, die gesehen und erinnert werden wollen.
