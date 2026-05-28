@@ -133,18 +133,46 @@ function CasePage() {
       </section>
 
       {/* Galerie */}
-      <section className="pb-16">
-        <div className="mx-auto max-w-7xl px-6 lg:px-10">
-          <p className="text-primary text-xs tracking-[0.25em] uppercase mb-6">Galerie</p>
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
-            {c.bts.map((b, i) => (
-              <div key={i} className="aspect-square overflow-hidden rounded-lg bg-card">
-                <img src={b.src} alt={b.alt} loading="lazy" className="w-full h-full object-cover" />
-              </div>
-            ))}
+      {c.slug === "buhler" ? (
+        <section className="pb-16">
+          <p className="text-primary text-xs tracking-[0.25em] uppercase mb-6 mx-auto max-w-7xl px-6 lg:px-10">
+            Magazin-Spreads
+          </p>
+          <div className="w-full overflow-x-auto snap-x snap-mandatory scrollbar-hide">
+            <div className="flex gap-6 px-6 lg:px-10 pb-4">
+              {c.bts.map((b, i) => (
+                <div
+                  key={i}
+                  className="snap-center shrink-0 w-[92vw] md:w-[85vw] lg:w-[80vw] aspect-[3/2] overflow-hidden rounded-xl bg-card"
+                >
+                  <img
+                    src={b.src}
+                    alt={b.alt}
+                    loading="lazy"
+                    className="w-full h-full object-contain bg-background"
+                  />
+                </div>
+              ))}
+            </div>
           </div>
-        </div>
-      </section>
+          <p className="text-xs text-muted-foreground text-center mt-4">
+            ← Zum Blättern seitlich wischen →
+          </p>
+        </section>
+      ) : (
+        <section className="pb-16">
+          <div className="mx-auto max-w-7xl px-6 lg:px-10">
+            <p className="text-primary text-xs tracking-[0.25em] uppercase mb-6">Galerie</p>
+            <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
+              {c.bts.map((b, i) => (
+                <div key={i} className="aspect-square overflow-hidden rounded-lg bg-card">
+                  <img src={b.src} alt={b.alt} loading="lazy" className="w-full h-full object-cover" />
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
 
       {/* Videos */}
       {c.videos && c.videos.length > 0 && (
