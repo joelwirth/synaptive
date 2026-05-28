@@ -269,9 +269,17 @@ function CasePage() {
               ))}
             </ul>
           </div>
-          <div className="aspect-video overflow-hidden rounded-xl bg-card">
-            <img src={c.resultImage} alt={`${c.client} – ${c.resultTitle} ${c.resultAccent}`} loading="lazy" className="w-full h-full object-cover" />
-          </div>
+          <button
+            type="button"
+            onClick={() => open(resultIndex)}
+            aria-label="Result-Bild vergrössern"
+            className="aspect-video overflow-hidden rounded-xl bg-card group relative cursor-zoom-in"
+          >
+            <img src={c.resultImage} alt={`${c.client} – ${c.resultTitle} ${c.resultAccent}`} loading="lazy" className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.03]" />
+            <span className="absolute top-3 right-3 grid place-items-center w-9 h-9 rounded-full bg-background/70 backdrop-blur text-foreground opacity-0 group-hover:opacity-100 transition-opacity">
+              <ZoomIn className="w-4 h-4" />
+            </span>
+          </button>
         </div>
       </section>
 
