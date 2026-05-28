@@ -105,7 +105,7 @@ export const cases: CaseStudy[] = [
     title: "DFB – Kampagnen",
     titleAccent: "Film.",
     intro:
-      "Cineastischer Kurzfilm für die Dampfbahn Furka-Bergstrecke – eine emotionale Reise durch die Schweizer Alpen, die Nostalgie, Landschaft und Technik zu einem zeitlosen Erlebnis verbindet.",
+      "Cineastischer Kurzfilm für die Dampfbahn Furka-Bergstrecke – eine emotionale Reise durch die Schweizer Alpen voller Nostalgie und Technik.",
     services: "Director, DoP, Edit, Kampagne",
     year: "2026",
     heroImage: dfbViaduct,
