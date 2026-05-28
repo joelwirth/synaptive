@@ -6,7 +6,7 @@ import logo from "@/assets/logo-synaptive.svg";
 const nav = [
   { label: "Work", to: "/work" },
   { label: "Services", to: "/#services" },
-  { label: "Über uns", to: "/#studio" },
+  { label: "Über uns", to: "/about" },
   { label: "Contact", to: "/contact" },
 ];
 
