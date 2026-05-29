@@ -33,6 +33,7 @@ const posts = [
     date: "20. Mai 2026",
     category: "Event",
     href: "/blog/synaptive-riga26-uzwil-stand-b8-parkplatz",
+    image: rigaLogo,
   },
   {
     slug: "visual-storytelling-2026",
