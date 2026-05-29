@@ -16,7 +16,7 @@ import { Route as AboutRouteImport } from './routes/about'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as WorkIndexRouteImport } from './routes/work.index'
 import { Route as WorkSlugRouteImport } from './routes/work.$slug'
-import { Route as BlogSynaptiveRiga26UzwilStandB8ParkplatzRouteImport } from './routes/blog.synaptive-riga26-uzwil-stand-b8-parkplatz'
+import { Route as BlogRiga26RouteImport } from './routes/blog.riga26'
 import { Route as LovableEmailQueueProcessRouteImport } from './routes/lovable/email/queue/process'
 
 const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
@@ -54,12 +54,11 @@ const WorkSlugRoute = WorkSlugRouteImport.update({
   path: '/work/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
-const BlogSynaptiveRiga26UzwilStandB8ParkplatzRoute =
-  BlogSynaptiveRiga26UzwilStandB8ParkplatzRouteImport.update({
-    id: '/synaptive-riga26-uzwil-stand-b8-parkplatz',
-    path: '/synaptive-riga26-uzwil-stand-b8-parkplatz',
-    getParentRoute: () => BlogRoute,
-  } as any)
+const BlogRiga26Route = BlogRiga26RouteImport.update({
+  id: '/riga26',
+  path: '/riga26',
+  getParentRoute: () => BlogRoute,
+} as any)
 const LovableEmailQueueProcessRoute =
   LovableEmailQueueProcessRouteImport.update({
     id: '/lovable/email/queue/process',
@@ -73,7 +72,7 @@ export interface FileRoutesByFullPath {
   '/blog': typeof BlogRouteWithChildren
   '/contact': typeof ContactRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
-  '/blog/synaptive-riga26-uzwil-stand-b8-parkplatz': typeof BlogSynaptiveRiga26UzwilStandB8ParkplatzRoute
+  '/blog/riga26': typeof BlogRiga26Route
   '/work/$slug': typeof WorkSlugRoute
   '/work/': typeof WorkIndexRoute
   '/lovable/email/queue/process': typeof LovableEmailQueueProcessRoute
@@ -84,7 +83,7 @@ export interface FileRoutesByTo {
   '/blog': typeof BlogRouteWithChildren
   '/contact': typeof ContactRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
-  '/blog/synaptive-riga26-uzwil-stand-b8-parkplatz': typeof BlogSynaptiveRiga26UzwilStandB8ParkplatzRoute
+  '/blog/riga26': typeof BlogRiga26Route
   '/work/$slug': typeof WorkSlugRoute
   '/work': typeof WorkIndexRoute
   '/lovable/email/queue/process': typeof LovableEmailQueueProcessRoute
@@ -96,7 +95,7 @@ export interface FileRoutesById {
   '/blog': typeof BlogRouteWithChildren
   '/contact': typeof ContactRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
-  '/blog/synaptive-riga26-uzwil-stand-b8-parkplatz': typeof BlogSynaptiveRiga26UzwilStandB8ParkplatzRoute
+  '/blog/riga26': typeof BlogRiga26Route
   '/work/$slug': typeof WorkSlugRoute
   '/work/': typeof WorkIndexRoute
   '/lovable/email/queue/process': typeof LovableEmailQueueProcessRoute
@@ -109,7 +108,7 @@ export interface FileRouteTypes {
     | '/blog'
     | '/contact'
     | '/sitemap.xml'
-    | '/blog/synaptive-riga26-uzwil-stand-b8-parkplatz'
+    | '/blog/riga26'
     | '/work/$slug'
     | '/work/'
     | '/lovable/email/queue/process'
@@ -120,7 +119,7 @@ export interface FileRouteTypes {
     | '/blog'
     | '/contact'
     | '/sitemap.xml'
-    | '/blog/synaptive-riga26-uzwil-stand-b8-parkplatz'
+    | '/blog/riga26'
     | '/work/$slug'
     | '/work'
     | '/lovable/email/queue/process'
@@ -131,7 +130,7 @@ export interface FileRouteTypes {
     | '/blog'
     | '/contact'
     | '/sitemap.xml'
-    | '/blog/synaptive-riga26-uzwil-stand-b8-parkplatz'
+    | '/blog/riga26'
     | '/work/$slug'
     | '/work/'
     | '/lovable/email/queue/process'
@@ -199,11 +198,11 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof WorkSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/blog/synaptive-riga26-uzwil-stand-b8-parkplatz': {
-      id: '/blog/synaptive-riga26-uzwil-stand-b8-parkplatz'
-      path: '/synaptive-riga26-uzwil-stand-b8-parkplatz'
-      fullPath: '/blog/synaptive-riga26-uzwil-stand-b8-parkplatz'
-      preLoaderRoute: typeof BlogSynaptiveRiga26UzwilStandB8ParkplatzRouteImport
+    '/blog/riga26': {
+      id: '/blog/riga26'
+      path: '/riga26'
+      fullPath: '/blog/riga26'
+      preLoaderRoute: typeof BlogRiga26RouteImport
       parentRoute: typeof BlogRoute
     }
     '/lovable/email/queue/process': {
@@ -217,12 +216,11 @@ declare module '@tanstack/react-router' {
 }
 
 interface BlogRouteChildren {
-  BlogSynaptiveRiga26UzwilStandB8ParkplatzRoute: typeof BlogSynaptiveRiga26UzwilStandB8ParkplatzRoute
+  BlogRiga26Route: typeof BlogRiga26Route
 }
 
 const BlogRouteChildren: BlogRouteChildren = {
-  BlogSynaptiveRiga26UzwilStandB8ParkplatzRoute:
-    BlogSynaptiveRiga26UzwilStandB8ParkplatzRoute,
+  BlogRiga26Route: BlogRiga26Route,
 }
 
 const BlogRouteWithChildren = BlogRoute._addFileChildren(BlogRouteChildren)
@@ -240,3 +238,13 @@ const rootRouteChildren: RootRouteChildren = {
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
   ._addFileTypes<FileRouteTypes>()
+
+import type { getRouter } from './router.tsx'
+import type { startInstance } from './start.ts'
+declare module '@tanstack/react-start' {
+  interface Register {
+    ssr: true
+    router: Awaited<ReturnType<typeof getRouter>>
+    config: Awaited<ReturnType<typeof startInstance.getOptions>>
+  }
+}

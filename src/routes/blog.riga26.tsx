@@ -12,7 +12,7 @@ const URL = "https://synaptive.studio/blog/synaptive-riga26-uzwil-stand-b8-parkp
 const PARK_COORDS = "47.440789, 9.147917";
 const PARK_MAPS = "https://www.google.com/maps/search/?api=1&query=47.440789,9.147917";
 
-export const Route = createFileRoute("/blog/synaptive-riga26-uzwil-stand-b8-parkplatz")({
+export const Route = createFileRoute("/blog/riga26")({
   head: () => ({
     meta: [
       { title: TITLE },
