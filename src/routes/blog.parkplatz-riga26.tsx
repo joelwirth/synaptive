@@ -146,23 +146,43 @@ function ParkplatzPost() {
           <div className="mt-10 rounded-2xl border border-primary/40 bg-primary/5 p-6 md:p-8">
             <div className="flex items-center gap-2 text-xs uppercase tracking-[0.2em] text-primary">
               <Car className="w-4 h-4" />
-              Direkter Link zur Parkplatz-Einfahrt
+              Navigation zum Parkplatz Riga26 starten
             </div>
             <h2 className="mt-3 text-2xl md:text-3xl font-light tracking-tight">
-              Einfahrt Besucherparkplatz Riga26: {PARK_COORDS}
+              Öffnen Sie die Parkplatz-Einfahrt in Ihrer Navi-App
             </h2>
             <p className="mt-3 text-foreground/80 leading-relaxed">
-              Mit diesem Link gelangen Sie direkt zur Einfahrt des Besucherparkplatzes der Riga26 – ohne Umwege über das Dorf oder das Messegelände. Von dort sind es nur wenige Minuten zu Fuss zum Synaptive Stand B8.
+              Mit diesen Links landen Sie ohne Umwege beim Besucherparkplatz der Riga26 – von dort sind es nur wenige Minuten zu Fuss zum Synaptive Stand B8.
             </p>
-            <a
-              href={PARK_MAPS}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="mt-5 inline-flex items-center gap-2 rounded-full bg-primary text-primary-foreground px-5 py-3 text-sm font-medium hover:opacity-90 transition-opacity"
-            >
-              <Navigation className="w-4 h-4" />
-              Parkplatz Riga26 in Google Maps öffnen
-            </a>
+            <div className="mt-5 grid grid-cols-1 sm:grid-cols-3 gap-3">
+              <a
+                href={PARK_MAPS}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-center gap-2 rounded-full bg-primary text-primary-foreground px-5 py-3 text-sm font-medium hover:opacity-90 transition-opacity"
+              >
+                <Navigation className="w-4 h-4" />
+                Google Maps
+              </a>
+              <a
+                href={`https://maps.apple.com/?ll=47.440789,9.147917&q=${encodeURIComponent("Parkplatz Riga26")}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-center gap-2 rounded-full border border-border bg-card px-5 py-3 text-sm font-medium hover:border-primary transition-colors"
+              >
+                <Navigation className="w-4 h-4 text-primary" />
+                Apple Maps
+              </a>
+              <a
+                href="https://waze.com/ul?ll=47.440789,9.147917&navigate=yes"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-center gap-2 rounded-full border border-border bg-card px-5 py-3 text-sm font-medium hover:border-primary transition-colors"
+              >
+                <Navigation className="w-4 h-4 text-primary" />
+                Waze
+              </a>
+            </div>
           </div>
 
           <h2 className="mt-14 text-2xl md:text-3xl font-light tracking-tight flex items-center gap-3">
@@ -173,44 +193,8 @@ function ParkplatzPost() {
             Die <strong>Besucherparkplätze der Riga26</strong> liegen direkt beim Messegelände Schiiwise in Uzwil. Der Parkplatz befindet sich auf einer Wiese, die für die Dauer der Messe als Besucherparkplatz dient und vor Ort klar signalisiert ist. Vom Parkplatz erreichen Sie in wenigen Gehminuten den Haupteingang – und von dort den <strong>Synaptive Stand B8</strong>.
           </p>
           <p className="mt-4 text-foreground/80 leading-relaxed">
-            Damit Sie die Einfahrt zum <strong>Parkplatz Riga 2026</strong> ohne Umweg über das Dorf finden, nutzen Sie am besten den direkten Maps-Link oben. So kommen Sie zügig auf den Besucherparkplatz und in wenigen Minuten zu unserem Stand B8.
+            Damit Sie die Einfahrt zum <strong>Parkplatz Riga 2026</strong> ohne Umweg über das Dorf finden, nutzen Sie am besten einen der direkten Navi-Links oben. So kommen Sie zügig auf den Besucherparkplatz und in wenigen Minuten zu unserem Stand B8.
           </p>
-
-          <h2 className="mt-14 text-2xl md:text-3xl font-light tracking-tight">
-            Navigation zum Parkplatz Riga26 starten
-          </h2>
-          <p className="mt-4 text-foreground/80 leading-relaxed">
-            Öffnen Sie die Parkplatz-Einfahrt direkt in Ihrer Navi-App – damit landen Sie ohne Umwege beim Besucherparkplatz der Riga26:
-          </p>
-          <div className="mt-6 grid grid-cols-1 sm:grid-cols-3 gap-3">
-            <a
-              href={PARK_MAPS}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-2 rounded-full bg-primary text-primary-foreground px-5 py-3 text-sm font-medium hover:opacity-90 transition-opacity"
-            >
-              <Navigation className="w-4 h-4" />
-              Google Maps
-            </a>
-            <a
-              href={`https://maps.apple.com/?ll=47.440789,9.147917&q=${encodeURIComponent("Parkplatz Riga26")}`}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-2 rounded-full border border-border bg-card px-5 py-3 text-sm font-medium hover:border-primary transition-colors"
-            >
-              <Navigation className="w-4 h-4 text-primary" />
-              Apple Maps
-            </a>
-            <a
-              href="https://waze.com/ul?ll=47.440789,9.147917&navigate=yes"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-2 rounded-full border border-border bg-card px-5 py-3 text-sm font-medium hover:border-primary transition-colors"
-            >
-              <Navigation className="w-4 h-4 text-primary" />
-              Waze
-            </a>
-          </div>
 
           <h2 className="mt-14 text-2xl md:text-3xl font-light tracking-tight">
             So fahren Sie zum Parkplatz Riga26
