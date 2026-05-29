@@ -139,7 +139,23 @@ function RigaPost() {
             Wo ist der Parkplatz der Riga26 in Uzwil?
           </h2>
           <p className="mt-4 text-foreground/80 leading-relaxed">
-            Viele Besucherinnen und Besucher suchen nach der besten Zufahrt zur Riga26. Die <strong>Parkplätze</strong> befinden sich in der Nähe des Messegeländes und werden vor Ort signalisiert. Die Einfahrt zum Besucherparkplatz liegt bei folgenden Koordinaten:
+            Viele Besucherinnen und Besucher suchen nach der besten Zufahrt zur Riga26. Die <strong>Parkplätze</strong> befinden sich in der Nähe des Messegeländes und werden vor Ort signalisiert.
+          </p>
+
+          <figure className="mt-10">
+            <img
+              src={rigaMap}
+              alt="Lageplan Riga26 Uzwil mit Messegelände, Eingang und Einfahrt Besucherparkplatz"
+              className="w-full rounded-xl border border-border"
+              loading="lazy"
+            />
+            <figcaption className="mt-3 text-xs text-foreground/60">
+              Lageplan: Messegelände Schiiwise und Einfahrt zum Besucherparkplatz der Riga26 in Uzwil.
+            </figcaption>
+          </figure>
+
+          <p className="mt-10 text-foreground/80 leading-relaxed">
+            Dort fahren Sie auf die Wiese und parkieren auf dem ausgeschilderten Parkplatzbereich. Von dort gelangen Sie zu Fuss zum Messegelände der Riga26. Die Einfahrt zum Besucherparkplatz liegt bei folgenden Koordinaten:
           </p>
 
           <div className="mt-6 rounded-xl border border-primary/40 bg-primary/5 p-6">
@@ -155,22 +171,6 @@ function RigaPost() {
               Parkplatz Riga26 in Google Maps öffnen
             </a>
           </div>
-
-          <p className="mt-6 text-foreground/80 leading-relaxed">
-            Dort fahren Sie auf die Wiese und parkieren auf dem ausgeschilderten Parkplatzbereich. Von dort gelangen Sie zu Fuss zum Messegelände der Riga26.
-          </p>
-
-          <figure className="mt-10">
-            <img
-              src={rigaMap}
-              alt="Lageplan Riga26 Uzwil mit Messegelände, Eingang und Einfahrt Besucherparkplatz"
-              className="w-full rounded-xl border border-border"
-              loading="lazy"
-            />
-            <figcaption className="mt-3 text-xs text-foreground/60">
-              Lageplan: Messegelände Schiiwise und Einfahrt zum Besucherparkplatz der Riga26 in Uzwil.
-            </figcaption>
-          </figure>
 
           <h2 className="mt-14 text-2xl md:text-3xl font-light tracking-tight">Anreise zur Riga26</h2>
           <p className="mt-4 text-foreground/80 leading-relaxed">
