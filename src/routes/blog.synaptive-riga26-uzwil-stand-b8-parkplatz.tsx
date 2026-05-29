@@ -93,6 +93,23 @@ function RigaPost() {
             Ob Website, Design, Content, digitale Kommunikation oder ein starker visueller Auftritt für Ihr Unternehmen: Kommen Sie vorbei, sagen Sie Hallo und lernen Sie Synaptive persönlich kennen.
           </p>
 
+          <h2 className="mt-14 text-2xl md:text-3xl font-light tracking-tight">
+            Eröffnungsvideo Riga26: Imagefilm Gewerberegion Uzwil & Oberbüren
+          </h2>
+          <p className="mt-4 text-foreground/80 leading-relaxed">
+            Wir durften für die Riga26 den Imagefilm <strong>Gewerberegion Uzwil & Oberbüren</strong> produzieren – gezeigt als offizielles Eröffnungsvideo der Riga26. Der Film porträtiert die Vielfalt, Innovationskraft und Menschen der Region.
+          </p>
+          <div className="mt-6 rounded-xl overflow-hidden border border-border bg-black aspect-video">
+            <iframe
+              src="https://www.youtube.com/embed/60m3sbsfTz0"
+              title="Imagefilm Gewerberegion Uzwil & Oberbüren – Eröffnungsvideo Riga26"
+              loading="lazy"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowFullScreen
+              className="w-full h-full"
+            />
+          </div>
+
           <h2 className="mt-14 text-2xl md:text-3xl font-light tracking-tight flex items-center gap-3">
             <Clock className="w-6 h-6 text-primary" />
             Öffnungszeiten für Besucherinnen und Besucher
