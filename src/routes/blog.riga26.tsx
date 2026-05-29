@@ -8,7 +8,7 @@ import rigaLogo from "@/assets/riga26-logo.png";
 const TITLE = "Synaptive an der Riga26 in Uzwil: Besuchen Sie uns am Stand B8";
 const DESCRIPTION =
   "Synaptive ist an der Riga26 in Uzwil am Stand B8 vertreten. Hier finden Sie Öffnungszeiten, Anfahrt, Parkplätze und den direkten Google-Maps-Link zur Besucherparkplatz-Einfahrt.";
-const URL = "https://synaptive.studio/blog/synaptive-riga26-uzwil-stand-b8-parkplatz";
+const URL = "https://synaptive.studio/blog/riga26";
 const PARK_COORDS = "47.440789, 9.147917";
 const PARK_MAPS = "https://www.google.com/maps/search/?api=1&query=47.440789,9.147917";
 
