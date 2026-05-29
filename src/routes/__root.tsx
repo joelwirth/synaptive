@@ -13,6 +13,7 @@ import { CustomCursor } from "@/components/site/CustomCursor";
 import { FloatingContact } from "@/components/site/FloatingContact";
 import { SplashScreen } from "@/components/site/SplashScreen";
 import { PageTransition } from "@/components/site/PageTransition";
+import { Riga26Popup } from "@/components/site/Riga26Popup";
 
 function NotFoundComponent() {
   return (
@@ -139,6 +140,7 @@ function RootComponent() {
       <PageTransition />
       <CustomCursor />
       <FloatingContact />
+      <Riga26Popup />
       {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
       <Outlet />
     </QueryClientProvider>
