@@ -85,12 +85,20 @@ function BlogPage() {
             {posts.map((p) => {
               const inner = (
                 <>
-                  <div className="aspect-[16/10] bg-gradient-to-br from-primary/20 via-primary/5 to-background relative">
-                    <div className="absolute inset-0 grid place-items-center">
-                      <span className="text-6xl font-light text-primary/30">
-                        {p.category.charAt(0)}
-                      </span>
-                    </div>
+                  <div className="aspect-[16/10] bg-white relative overflow-hidden">
+                    {"image" in p && p.image ? (
+                      <img
+                        src={p.image as string}
+                        alt={p.title}
+                        className="absolute inset-0 w-full h-full object-contain p-6"
+                      />
+                    ) : (
+                      <div className="absolute inset-0 grid place-items-center bg-gradient-to-br from-primary/20 via-primary/5 to-background">
+                        <span className="text-6xl font-light text-primary/30">
+                          {p.category.charAt(0)}
+                        </span>
+                      </div>
+                    )}
                   </div>
                   <div className="p-6">
                     <div className="flex items-center gap-3 text-xs text-foreground/60">
