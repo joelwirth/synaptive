@@ -17,6 +17,7 @@ import { Route as WorkIndexRouteImport } from './routes/work.index'
 import { Route as BlogIndexRouteImport } from './routes/blog.index'
 import { Route as WorkSlugRouteImport } from './routes/work.$slug'
 import { Route as BlogRiga26RouteImport } from './routes/blog.riga26'
+import { Route as BlogParkplatzRiga26RouteImport } from './routes/blog.parkplatz-riga26'
 import { Route as LovableEmailQueueProcessRouteImport } from './routes/lovable/email/queue/process'
 
 const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
@@ -59,6 +60,11 @@ const BlogRiga26Route = BlogRiga26RouteImport.update({
   path: '/blog/riga26',
   getParentRoute: () => rootRouteImport,
 } as any)
+const BlogParkplatzRiga26Route = BlogParkplatzRiga26RouteImport.update({
+  id: '/blog/parkplatz-riga26',
+  path: '/blog/parkplatz-riga26',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const LovableEmailQueueProcessRoute =
   LovableEmailQueueProcessRouteImport.update({
     id: '/lovable/email/queue/process',
@@ -71,6 +77,7 @@ export interface FileRoutesByFullPath {
   '/about': typeof AboutRoute
   '/contact': typeof ContactRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
+  '/blog/parkplatz-riga26': typeof BlogParkplatzRiga26Route
   '/blog/riga26': typeof BlogRiga26Route
   '/work/$slug': typeof WorkSlugRoute
   '/blog/': typeof BlogIndexRoute
@@ -82,6 +89,7 @@ export interface FileRoutesByTo {
   '/about': typeof AboutRoute
   '/contact': typeof ContactRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
+  '/blog/parkplatz-riga26': typeof BlogParkplatzRiga26Route
   '/blog/riga26': typeof BlogRiga26Route
   '/work/$slug': typeof WorkSlugRoute
   '/blog': typeof BlogIndexRoute
@@ -94,6 +102,7 @@ export interface FileRoutesById {
   '/about': typeof AboutRoute
   '/contact': typeof ContactRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
+  '/blog/parkplatz-riga26': typeof BlogParkplatzRiga26Route
   '/blog/riga26': typeof BlogRiga26Route
   '/work/$slug': typeof WorkSlugRoute
   '/blog/': typeof BlogIndexRoute
@@ -107,6 +116,7 @@ export interface FileRouteTypes {
     | '/about'
     | '/contact'
     | '/sitemap.xml'
+    | '/blog/parkplatz-riga26'
     | '/blog/riga26'
     | '/work/$slug'
     | '/blog/'
@@ -118,6 +128,7 @@ export interface FileRouteTypes {
     | '/about'
     | '/contact'
     | '/sitemap.xml'
+    | '/blog/parkplatz-riga26'
     | '/blog/riga26'
     | '/work/$slug'
     | '/blog'
@@ -129,6 +140,7 @@ export interface FileRouteTypes {
     | '/about'
     | '/contact'
     | '/sitemap.xml'
+    | '/blog/parkplatz-riga26'
     | '/blog/riga26'
     | '/work/$slug'
     | '/blog/'
@@ -141,6 +153,7 @@ export interface RootRouteChildren {
   AboutRoute: typeof AboutRoute
   ContactRoute: typeof ContactRoute
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
+  BlogParkplatzRiga26Route: typeof BlogParkplatzRiga26Route
   BlogRiga26Route: typeof BlogRiga26Route
   WorkSlugRoute: typeof WorkSlugRoute
   BlogIndexRoute: typeof BlogIndexRoute
@@ -206,6 +219,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof BlogRiga26RouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/blog/parkplatz-riga26': {
+      id: '/blog/parkplatz-riga26'
+      path: '/blog/parkplatz-riga26'
+      fullPath: '/blog/parkplatz-riga26'
+      preLoaderRoute: typeof BlogParkplatzRiga26RouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/lovable/email/queue/process': {
       id: '/lovable/email/queue/process'
       path: '/lovable/email/queue/process'
@@ -221,6 +241,7 @@ const rootRouteChildren: RootRouteChildren = {
   AboutRoute: AboutRoute,
   ContactRoute: ContactRoute,
   SitemapDotxmlRoute: SitemapDotxmlRoute,
+  BlogParkplatzRiga26Route: BlogParkplatzRiga26Route,
   BlogRiga26Route: BlogRiga26Route,
   WorkSlugRoute: WorkSlugRoute,
   BlogIndexRoute: BlogIndexRoute,
@@ -230,3 +251,13 @@ const rootRouteChildren: RootRouteChildren = {
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
   ._addFileTypes<FileRouteTypes>()
+
+import type { getRouter } from './router.tsx'
+import type { startInstance } from './start.ts'
+declare module '@tanstack/react-start' {
+  interface Register {
+    ssr: true
+    router: Awaited<ReturnType<typeof getRouter>>
+    config: Awaited<ReturnType<typeof startInstance.getOptions>>
+  }
+}
