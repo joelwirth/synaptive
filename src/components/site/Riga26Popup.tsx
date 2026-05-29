@@ -14,7 +14,8 @@ export function Riga26Popup() {
     // Don't show on the Riga blog posts themselves
     if (
       location.pathname.startsWith("/blog/riga26") ||
-      location.pathname.startsWith("/blog/parkplatz-riga26")
+      location.pathname.startsWith("/blog/parkplatz-riga26") ||
+      location.pathname.startsWith("/work")
     ) {
       return;
     }
