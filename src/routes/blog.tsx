@@ -26,13 +26,13 @@ export const Route = createFileRoute("/blog")({
 
 const posts = [
   {
-    slug: "synaptive-riga26-uzwil-stand-b8-parkplatz",
+    slug: "riga26",
     title: "Synaptive an der Riga26 in Uzwil – Stand B8",
     excerpt:
       "Wir sind vom 28.–31. Mai 2026 an der Riga26 in Uzwil. Alle Infos zu Öffnungszeiten, Anfahrt und Parkplatz.",
     date: "20. Mai 2026",
     category: "Event",
-    href: "/blog/synaptive-riga26-uzwil-stand-b8-parkplatz",
+    href: "/blog/riga26",
     image: rigaLogo,
   },
   {
