@@ -4,9 +4,9 @@ import { Header } from "@/components/site/Header";
 import { Footer } from "@/components/site/Footer";
 import rigaMap from "@/assets/riga26-map.webp";
 
-const TITLE = "Parkplatz Riga26 Uzwil: Einfahrt, Anfahrt & Google-Maps-Link zum Besucherparkplatz";
+const TITLE = "Parkplatz Riga26 Uzwil: Wo parkieren beim Synaptive-Besuch am Stand B8?";
 const DESCRIPTION =
-  "Parkplatz Riga in Uzwil: hier finden Sie die genaue Einfahrt zum Besucherparkplatz der Riga26, Koordinaten, Lageplan, Anfahrt und einen direkten Google-Maps-Link – damit Sie ohne Suchen ankommen.";
+  "Sie besuchen Synaptive an der Riga26 in Uzwil am Stand B8? Hier finden Sie den Besucherparkplatz: Lageplan, Einfahrt, Google-Maps-Link und Fussweg zu unserem Stand – ohne Suchen ankommen.";
 const URL = "https://synaptive.studio/blog/parkplatz-riga26";
 const PARK_COORDS = "47.440789, 9.147917";
 const PARK_MAPS = "https://www.google.com/maps/search/?api=1&query=47.440789,9.147917";
@@ -19,7 +19,7 @@ export const Route = createFileRoute("/blog/parkplatz-riga26")({
       {
         name: "keywords",
         content:
-          "Parkplatz Riga, Parkplatz Riga26, Parkplatz Riga 2026, Riga parkieren, Riga Uzwil parken, Parkplatz Riga Uzwil, Besucherparkplatz Riga26, Einfahrt Parkplatz Riga, Anfahrt Riga26, Schiiwise Uzwil parken",
+          "Parkplatz Riga, Parkplatz Riga26, Parkplatz Riga 2026, Riga parkieren, Riga Uzwil parken, Parkplatz Riga Uzwil, Besucherparkplatz Riga26, Einfahrt Parkplatz Riga, Anfahrt Riga26, Schiiwise Uzwil parken, Synaptive Riga26, Stand B8 Riga, Synaptive besuchen Riga",
       },
       { property: "og:title", content: TITLE },
       { property: "og:description", content: DESCRIPTION },
@@ -123,13 +123,26 @@ function ParkplatzPost() {
             </span>
           </div>
           <h1 className="mt-4 text-4xl md:text-6xl font-light tracking-tight">
-            Parkplatz <span className="text-primary">Riga26</span> Uzwil: Einfahrt & Anfahrt
+            Parkplatz <span className="text-primary">Riga26</span> Uzwil – für Ihren Synaptive-Besuch am Stand B8
           </h1>
           <p className="mt-6 text-lg text-foreground/70">
-            Auf der Suche nach dem <strong>Parkplatz der Riga26</strong> in Uzwil? Viele Besucherinnen und Besucher googeln „Parkplatz Riga", „Riga parkieren" oder „Parkplatz Riga 2026" – und finden die genaue Einfahrt zum Besucherparkplatz trotzdem nicht. Hier sind Lageplan, Koordinaten und ein direkter Google-Maps-Link.
+            Sie möchten <strong>Synaptive an der Riga26</strong> in Uzwil am <strong>Stand B8</strong> besuchen und fragen sich, <strong>wo Sie parkieren</strong> können? Viele googeln „Parkplatz Riga", „Riga parkieren" oder „Parkplatz Riga 2026" – und finden die Einfahrt zum Besucherparkplatz trotzdem nicht. Hier sind Lageplan, direkter Maps-Link und der kurze Weg von dort zu unserem Stand.
           </p>
 
-          {/* Primärer Parking-CTA direkt unter der H1 */}
+          {/* Übersichtsplan zuerst – damit Besucher die Lage sofort einordnen können */}
+          <figure className="mt-10">
+            <img
+              src={rigaMap}
+              alt="Übersichtsplan Riga26 Uzwil: Messegelände Schiiwise, Eingang, Synaptive Stand B8 und Einfahrt zum Besucherparkplatz"
+              className="w-full rounded-xl border border-border"
+              loading="lazy"
+            />
+            <figcaption className="mt-3 text-xs text-foreground/60">
+              Übersichtsplan: Besucherparkplatz, Messegelände Schiiwise und Lage des Synaptive Stands B8 an der Riga26 in Uzwil.
+            </figcaption>
+          </figure>
+
+          {/* Primärer Parking-CTA nach dem Übersichtsplan */}
           <div className="mt-10 rounded-2xl border border-primary/40 bg-primary/5 p-6 md:p-8">
             <div className="flex items-center gap-2 text-xs uppercase tracking-[0.2em] text-primary">
               <Car className="w-4 h-4" />
@@ -139,7 +152,7 @@ function ParkplatzPost() {
               Einfahrt Besucherparkplatz Riga26: {PARK_COORDS}
             </h2>
             <p className="mt-3 text-foreground/80 leading-relaxed">
-              Mit diesem Link gelangen Sie direkt zur Einfahrt des Besucherparkplatzes der Riga26 – ohne Umwege über das Dorf oder das Messegelände.
+              Mit diesem Link gelangen Sie direkt zur Einfahrt des Besucherparkplatzes der Riga26 – ohne Umwege über das Dorf oder das Messegelände. Von dort sind es nur wenige Minuten zu Fuss zum Synaptive Stand B8.
             </p>
             <a
               href={PARK_MAPS}
@@ -154,26 +167,14 @@ function ParkplatzPost() {
 
           <h2 className="mt-14 text-2xl md:text-3xl font-light tracking-tight flex items-center gap-3">
             <MapPin className="w-6 h-6 text-primary" />
-            Wo ist der Parkplatz der Riga26 in Uzwil?
+            Wo parkieren beim Synaptive-Besuch an der Riga26?
           </h2>
           <p className="mt-4 text-foreground/80 leading-relaxed">
-            Die <strong>Besucherparkplätze der Riga26</strong> liegen direkt beim Messegelände Schiiwise in Uzwil. Der Parkplatz befindet sich auf einer Wiese, die für die Dauer der Messe als Besucherparkplatz dient. Vor Ort sind die Zufahrten und Parkflächen klar signalisiert.
+            Die <strong>Besucherparkplätze der Riga26</strong> liegen direkt beim Messegelände Schiiwise in Uzwil. Der Parkplatz befindet sich auf einer Wiese, die für die Dauer der Messe als Besucherparkplatz dient und vor Ort klar signalisiert ist. Vom Parkplatz erreichen Sie in wenigen Gehminuten den Haupteingang – und von dort den <strong>Synaptive Stand B8</strong>.
           </p>
           <p className="mt-4 text-foreground/80 leading-relaxed">
-            Das Problem: Wer in Google „Parkplatz Riga", „Riga Uzwil parken" oder „Parkplatz Riga 2026" eingibt, landet meistens nicht direkt bei der richtigen Einfahrt. Genau dafür haben wir diese Seite aufgesetzt.
+            Das Problem: Wer in Google „Parkplatz Riga", „Riga Uzwil parken" oder „Parkplatz Riga 2026" eingibt, landet meistens nicht direkt bei der richtigen Einfahrt. Damit Sie zu unserem Stand kommen, ohne im Dorf herumzufahren, haben wir diese Seite aufgesetzt.
           </p>
-
-          <figure className="mt-10">
-            <img
-              src={rigaMap}
-              alt="Lageplan Riga26 Uzwil mit Messegelände Schiiwise, Eingang und Einfahrt zum Besucherparkplatz"
-              className="w-full rounded-xl border border-border"
-              loading="lazy"
-            />
-            <figcaption className="mt-3 text-xs text-foreground/60">
-              Lageplan: Messegelände Schiiwise und Einfahrt zum Besucherparkplatz der Riga26 in Uzwil.
-            </figcaption>
-          </figure>
 
           <h2 className="mt-14 text-2xl md:text-3xl font-light tracking-tight">
             Navigation zum Parkplatz Riga26 starten
