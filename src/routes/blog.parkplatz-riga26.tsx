@@ -163,24 +163,60 @@ function ParkplatzPost() {
             Das Problem: Wer in Google „Parkplatz Riga", „Riga Uzwil parken" oder „Parkplatz Riga 2026" eingibt, landet meistens nicht direkt bei der richtigen Einfahrt. Genau dafür haben wir diese Seite aufgesetzt.
           </p>
 
-          <figure className="mt-10 relative left-1/2 right-1/2 -translate-x-1/2 w-screen max-w-[100vw] px-6 lg:px-10">
+          <figure className="mt-10">
             <img
               src={rigaMap}
               alt="Lageplan Riga26 Uzwil mit Messegelände Schiiwise, Eingang und Einfahrt zum Besucherparkplatz"
-              className="w-full max-w-7xl mx-auto rounded-xl border border-border"
+              className="w-full rounded-xl border border-border"
               loading="lazy"
             />
-            <figcaption className="mt-3 max-w-7xl mx-auto text-xs text-foreground/60">
+            <figcaption className="mt-3 text-xs text-foreground/60">
               Lageplan: Messegelände Schiiwise und Einfahrt zum Besucherparkplatz der Riga26 in Uzwil.
             </figcaption>
           </figure>
+
+          <h2 className="mt-14 text-2xl md:text-3xl font-light tracking-tight">
+            Navigation zum Parkplatz Riga26 starten
+          </h2>
+          <p className="mt-4 text-foreground/80 leading-relaxed">
+            Öffnen Sie die Parkplatz-Einfahrt direkt in Ihrer Navi-App – damit landen Sie ohne Umwege beim Besucherparkplatz der Riga26:
+          </p>
+          <div className="mt-6 grid grid-cols-1 sm:grid-cols-3 gap-3">
+            <a
+              href={PARK_MAPS}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center justify-center gap-2 rounded-full bg-primary text-primary-foreground px-5 py-3 text-sm font-medium hover:opacity-90 transition-opacity"
+            >
+              <Navigation className="w-4 h-4" />
+              Google Maps
+            </a>
+            <a
+              href={`https://maps.apple.com/?ll=47.440789,9.147917&q=${encodeURIComponent("Parkplatz Riga26")}`}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center justify-center gap-2 rounded-full border border-border bg-card px-5 py-3 text-sm font-medium hover:border-primary transition-colors"
+            >
+              <Navigation className="w-4 h-4 text-primary" />
+              Apple Maps
+            </a>
+            <a
+              href="https://waze.com/ul?ll=47.440789,9.147917&navigate=yes"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center justify-center gap-2 rounded-full border border-border bg-card px-5 py-3 text-sm font-medium hover:border-primary transition-colors"
+            >
+              <Navigation className="w-4 h-4 text-primary" />
+              Waze
+            </a>
+          </div>
 
           <h2 className="mt-14 text-2xl md:text-3xl font-light tracking-tight">
             So fahren Sie zum Parkplatz Riga26
           </h2>
           <ol className="mt-6 space-y-4 text-foreground/80 leading-relaxed list-decimal pl-5">
             <li>
-              Öffnen Sie den <a href={PARK_MAPS} target="_blank" rel="noopener noreferrer" className="text-primary underline">Google-Maps-Link zur Parkplatz-Einfahrt</a> – oder geben Sie die Koordinaten <strong>{PARK_COORDS}</strong> direkt im Navi ein.
+              Öffnen Sie die Parkplatz-Einfahrt in Ihrer bevorzugten Navi-App (Google Maps, Apple Maps oder Waze – siehe Buttons oben).
             </li>
             <li>
               Folgen Sie der Route bis zur Einfahrt auf die Wiese – diese ist während der Riga26 als Besucherparkplatz ausgeschildert.
@@ -189,20 +225,6 @@ function ParkplatzPost() {
               Parkieren Sie auf dem signalisierten Bereich und gehen Sie in wenigen Minuten zu Fuss zum Messegelände Schiiwise.
             </li>
           </ol>
-
-          <div className="mt-10 rounded-xl border border-primary/40 bg-primary/5 p-6">
-            <div className="text-xs uppercase tracking-[0.2em] text-primary">Koordinaten Parkplatz-Einfahrt Riga26</div>
-            <div className="mt-2 text-2xl font-light tracking-tight">{PARK_COORDS}</div>
-            <a
-              href={PARK_MAPS}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="mt-5 inline-flex items-center gap-2 rounded-full bg-primary text-primary-foreground px-5 py-3 text-sm font-medium hover:opacity-90 transition-opacity"
-            >
-              <Navigation className="w-4 h-4" />
-              Route zum Parkplatz Riga26 starten
-            </a>
-          </div>
 
           <h2 className="mt-14 text-2xl md:text-3xl font-light tracking-tight flex items-center gap-3">
             <Train className="w-6 h-6 text-primary" />
