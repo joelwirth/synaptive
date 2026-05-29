@@ -3,6 +3,7 @@ import { ArrowRight, Calendar } from "lucide-react";
 import { Header } from "@/components/site/Header";
 import { Footer } from "@/components/site/Footer";
 import rigaLogo from "@/assets/riga26-logo.png";
+import rigaMap from "@/assets/riga26-map.webp";
 
 export const Route = createFileRoute("/blog/")({
   head: () => ({
