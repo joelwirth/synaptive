@@ -80,42 +80,53 @@ function BlogPage() {
           </div>
 
           <div className="mt-16 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-            {posts.map((p) => (
-              <article
-                key={p.slug}
-                className="group rounded-xl border border-border bg-card overflow-hidden hover:border-primary transition-colors"
-              >
-                <div className="aspect-[16/10] bg-gradient-to-br from-primary/20 via-primary/5 to-background relative">
-                  <div className="absolute inset-0 grid place-items-center">
-                    <span className="text-6xl font-light text-primary/30">
-                      {p.category.charAt(0)}
+            {posts.map((p) => {
+              const inner = (
+                <>
+                  <div className="aspect-[16/10] bg-gradient-to-br from-primary/20 via-primary/5 to-background relative">
+                    <div className="absolute inset-0 grid place-items-center">
+                      <span className="text-6xl font-light text-primary/30">
+                        {p.category.charAt(0)}
+                      </span>
+                    </div>
+                  </div>
+                  <div className="p-6">
+                    <div className="flex items-center gap-3 text-xs text-foreground/60">
+                      <span className="uppercase tracking-wider text-primary">
+                        {p.category}
+                      </span>
+                      <span className="inline-flex items-center gap-1">
+                        <Calendar className="w-3 h-3" />
+                        {p.date}
+                      </span>
+                    </div>
+                    <h2 className="mt-4 text-xl font-medium tracking-tight group-hover:text-primary transition-colors">
+                      {p.title}
+                    </h2>
+                    <p className="mt-3 text-sm text-foreground/70 leading-relaxed">
+                      {p.excerpt}
+                    </p>
+                    <span className="mt-5 inline-flex items-center gap-2 text-sm text-primary">
+                      {"href" in p && p.href ? "Beitrag lesen" : "Bald lesbar"}
+                      <ArrowRight className="w-3.5 h-3.5" />
                     </span>
                   </div>
-                </div>
-                <div className="p-6">
-                  <div className="flex items-center gap-3 text-xs text-foreground/60">
-                    <span className="uppercase tracking-wider text-primary">
-                      {p.category}
-                    </span>
-                    <span className="inline-flex items-center gap-1">
-                      <Calendar className="w-3 h-3" />
-                      {p.date}
-                    </span>
-                  </div>
-                  <h2 className="mt-4 text-xl font-medium tracking-tight group-hover:text-primary transition-colors">
-                    {p.title}
-                  </h2>
-                  <p className="mt-3 text-sm text-foreground/70 leading-relaxed">
-                    {p.excerpt}
-                  </p>
-                  <span className="mt-5 inline-flex items-center gap-2 text-sm text-primary">
-                    Bald lesbar
-                    <ArrowRight className="w-3.5 h-3.5" />
-                  </span>
-                </div>
-              </article>
-            ))}
+                </>
+              );
+              const className =
+                "group rounded-xl border border-border bg-card overflow-hidden hover:border-primary transition-colors block";
+              return "href" in p && p.href ? (
+                <Link key={p.slug} to={p.href} className={className}>
+                  {inner}
+                </Link>
+              ) : (
+                <article key={p.slug} className={className}>
+                  {inner}
+                </article>
+              );
+            })}
           </div>
+
 
           <div className="mt-24 rounded-2xl border border-border bg-card p-10 md:p-14 text-center">
             <h3 className="text-3xl md:text-4xl font-light tracking-tight">
