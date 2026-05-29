@@ -163,14 +163,14 @@ function ParkplatzPost() {
             Das Problem: Wer in Google „Parkplatz Riga", „Riga Uzwil parken" oder „Parkplatz Riga 2026" eingibt, landet meistens nicht direkt bei der richtigen Einfahrt. Genau dafür haben wir diese Seite aufgesetzt.
           </p>
 
-          <figure className="mt-10">
+          <figure className="mt-10 relative left-1/2 right-1/2 -translate-x-1/2 w-screen max-w-[100vw] px-6 lg:px-10">
             <img
               src={rigaMap}
               alt="Lageplan Riga26 Uzwil mit Messegelände Schiiwise, Eingang und Einfahrt zum Besucherparkplatz"
-              className="w-full rounded-xl border border-border"
+              className="w-full max-w-7xl mx-auto rounded-xl border border-border"
               loading="lazy"
             />
-            <figcaption className="mt-3 text-xs text-foreground/60">
+            <figcaption className="mt-3 max-w-7xl mx-auto text-xs text-foreground/60">
               Lageplan: Messegelände Schiiwise und Einfahrt zum Besucherparkplatz der Riga26 in Uzwil.
             </figcaption>
           </figure>
