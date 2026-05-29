@@ -28,13 +28,23 @@ export const Route = createFileRoute("/blog/")({
 const posts = [
   {
     slug: "riga26",
-    title: "Synaptive an der Riga26 in Uzwil am Stand B8",
+    title: "Synaptive an der Riga26 in Uzwil am Stand B8 – mit Eröffnungsvideo",
     excerpt:
-      "Wir sind vom 28.–31. Mai 2026 an der Riga26 in Uzwil. Alle Infos zu Öffnungszeiten, Anfahrt und Parkplatz.",
+      "Wir sind vom 28.–31. Mai 2026 an der Riga26 in Uzwil und haben das offizielle Eröffnungsvideo der Messe produziert.",
     date: "20. Mai 2026",
     category: "Event",
     href: "/blog/riga26",
     image: rigaLogo,
+  },
+  {
+    slug: "parkplatz-riga26",
+    title: "Parkplatz Riga26 Uzwil: Einfahrt, Anfahrt & Google-Maps-Link",
+    excerpt:
+      "Der Parkplatz der Riga26 in Uzwil ist über Google schwer zu finden. Hier sind Lageplan, Koordinaten und ein direkter Maps-Link zur Einfahrt.",
+    date: "21. Mai 2026",
+    category: "Anfahrt",
+    href: "/blog/parkplatz-riga26",
+    image: rigaMap,
   },
   {
     slug: "visual-storytelling-2026",
