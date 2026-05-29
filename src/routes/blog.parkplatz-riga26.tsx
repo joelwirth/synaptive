@@ -4,9 +4,9 @@ import { Header } from "@/components/site/Header";
 import { Footer } from "@/components/site/Footer";
 import rigaMap from "@/assets/riga26-map.webp";
 
-const TITLE = "Parkplatz Riga26 Uzwil: Einfahrt, Anfahrt & Google-Maps-Link zum Besucherparkplatz";
+const TITLE = "Parkplatz Riga26 Uzwil: Wo parkieren beim Synaptive-Besuch am Stand B8?";
 const DESCRIPTION =
-  "Parkplatz Riga in Uzwil: hier finden Sie die genaue Einfahrt zum Besucherparkplatz der Riga26, Koordinaten, Lageplan, Anfahrt und einen direkten Google-Maps-Link – damit Sie ohne Suchen ankommen.";
+  "Sie besuchen Synaptive an der Riga26 in Uzwil am Stand B8? Hier finden Sie den Besucherparkplatz: Lageplan, Einfahrt, Google-Maps-Link und Fussweg zu unserem Stand – ohne Suchen ankommen.";
 const URL = "https://synaptive.studio/blog/parkplatz-riga26";
 const PARK_COORDS = "47.440789, 9.147917";
 const PARK_MAPS = "https://www.google.com/maps/search/?api=1&query=47.440789,9.147917";
