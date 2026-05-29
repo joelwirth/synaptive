@@ -126,7 +126,7 @@ function ParkplatzPost() {
             Parkplatz <span className="text-primary">Riga26</span> Uzwil – für Ihren Synaptive-Besuch am Stand B8
           </h1>
           <p className="mt-6 text-lg text-foreground/70">
-            Sie möchten <strong>Synaptive an der Riga26</strong> in Uzwil am <strong>Stand B8</strong> besuchen und fragen sich, <strong>wo Sie parkieren</strong> können? Auf dieser Seite finden Sie den <strong>Besucherparkplatz der Riga26</strong> – inklusive Übersichtsplan, direktem Maps-Link zur <strong>Einfahrt</strong> und dem kurzen Weg von dort zum Synaptive Stand.
+            So finden Sie den Parkplatz der Riga26: Der Übersichtsplan unten zeigt Ihnen den Besucherparkplatz, den Eingang zum Messegelände Schiiwise und unseren Synaptive Stand B8 auf einen Blick. Direkt darunter starten Sie die Navigation zur Einfahrt mit einem Klick – und stehen nach wenigen Gehminuten bei uns am Stand.
           </p>
 
           {/* Übersichtsplan zuerst – damit Besucher die Lage sofort einordnen können */}
