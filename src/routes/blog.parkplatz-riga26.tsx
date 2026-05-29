@@ -126,7 +126,7 @@ function ParkplatzPost() {
             Parkplatz <span className="text-primary">Riga26</span> Uzwil – für Ihren Synaptive-Besuch am Stand B8
           </h1>
           <p className="mt-6 text-lg text-foreground/70">
-            Sie möchten <strong>Synaptive an der Riga26</strong> in Uzwil am <strong>Stand B8</strong> besuchen und fragen sich, <strong>wo Sie parkieren</strong> können? Viele googeln „Parkplatz Riga", „Riga parkieren" oder „Parkplatz Riga 2026" – und finden die Einfahrt zum Besucherparkplatz trotzdem nicht. Hier sind Lageplan, direkter Maps-Link und der kurze Weg von dort zu unserem Stand.
+            Sie möchten <strong>Synaptive an der Riga26</strong> in Uzwil am <strong>Stand B8</strong> besuchen und fragen sich, <strong>wo Sie parkieren</strong> können? Auf dieser Seite finden Sie den <strong>Besucherparkplatz der Riga26</strong> – inklusive Übersichtsplan, direktem Maps-Link zur <strong>Einfahrt</strong> und dem kurzen Weg von dort zum Synaptive Stand.
           </p>
 
           {/* Übersichtsplan zuerst – damit Besucher die Lage sofort einordnen können */}
@@ -173,7 +173,7 @@ function ParkplatzPost() {
             Die <strong>Besucherparkplätze der Riga26</strong> liegen direkt beim Messegelände Schiiwise in Uzwil. Der Parkplatz befindet sich auf einer Wiese, die für die Dauer der Messe als Besucherparkplatz dient und vor Ort klar signalisiert ist. Vom Parkplatz erreichen Sie in wenigen Gehminuten den Haupteingang – und von dort den <strong>Synaptive Stand B8</strong>.
           </p>
           <p className="mt-4 text-foreground/80 leading-relaxed">
-            Das Problem: Wer in Google „Parkplatz Riga", „Riga Uzwil parken" oder „Parkplatz Riga 2026" eingibt, landet meistens nicht direkt bei der richtigen Einfahrt. Damit Sie zu unserem Stand kommen, ohne im Dorf herumzufahren, haben wir diese Seite aufgesetzt.
+            Damit Sie die Einfahrt zum <strong>Parkplatz Riga 2026</strong> ohne Umweg über das Dorf finden, nutzen Sie am besten den direkten Maps-Link oben. So kommen Sie zügig auf den Besucherparkplatz und in wenigen Minuten zu unserem Stand B8.
           </p>
 
           <h2 className="mt-14 text-2xl md:text-3xl font-light tracking-tight">
