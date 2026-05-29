@@ -116,7 +116,7 @@ function BlogPage() {
               const className =
                 "group rounded-xl border border-border bg-card overflow-hidden hover:border-primary transition-colors block";
               return "href" in p && p.href ? (
-                <Link key={p.slug} to={p.href} className={className}>
+                <Link key={p.slug} to={p.href as "/"} className={className}>
                   {inner}
                 </Link>
               ) : (
