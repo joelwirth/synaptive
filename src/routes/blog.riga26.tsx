@@ -139,9 +139,9 @@ function RigaPost() {
           </h2>
           <ul className="mt-6 divide-y divide-border rounded-xl border border-border bg-card">
             {[
-              ["Donnerstag, 28. Mai 2026", "11:30 – 23:00 Uhr"],
-              ["Freitag, 29. Mai 2026", "07:30 – 23:00 Uhr"],
-              ["Samstag, 30. Mai 2026", "10:00 – 23:00 Uhr"],
+              ["Donnerstag, 28. Mai 2026", "11:30 – 20:00 Uhr"],
+              ["Freitag, 29. Mai 2026", "07:30 – 20:00 Uhr"],
+              ["Samstag, 30. Mai 2026", "10:00 – 20:00 Uhr"],
               ["Sonntag, 31. Mai 2026", "09:00 – 17:00 Uhr"],
             ].map(([d, h]) => (
               <li key={d} className="flex items-center justify-between px-5 py-4 text-sm">
@@ -150,9 +150,13 @@ function RigaPost() {
               </li>
             ))}
           </ul>
+          <p className="mt-4 text-sm text-foreground/70">
+            Hinweis: Die Ausstellungshallen sind von Donnerstag bis Samstag jeweils bis 20:00 Uhr geöffnet. Festwirtschaft und Rahmenprogramm laufen darüber hinaus.
+          </p>
           <p className="mt-6 text-foreground/80">
             <strong>Unser Tipp:</strong> Wenn Sie gezielt mit uns sprechen möchten, besuchen Sie uns direkt am Synaptive Stand B8.
           </p>
+
 
           {/* Kurzer Parking-Hinweis mit Verlinkung auf den dedizierten Parkplatz-Post */}
           <div className="mt-14 rounded-2xl border border-primary/40 bg-primary/5 p-6 md:p-8">
