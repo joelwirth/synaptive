@@ -82,8 +82,8 @@ function RigaPost() {
             Vom 28. bis 31. Mai 2026 findet die Riga26 auf dem Messegelände Schiiwise in Uzwil statt. Synaptive ist als Aussteller mit dabei. Sie finden uns vor Ort am <strong>Stand B8</strong>.
           </p>
 
-          <div className="mt-10 rounded-xl border border-border bg-card p-6 flex items-center justify-center">
-            <img src={rigaLogo} alt="Riga26 – Regionale Industrie- und Gewerbeausstellung Oberuzwil, Uzwil, Oberbüren" className="max-h-32 w-auto" />
+          <div className="mt-10 rounded-xl border border-border bg-white p-10 flex items-center justify-center min-h-[320px]">
+            <img src={rigaLogo} alt="Riga26 – Regionale Industrie- und Gewerbeausstellung Oberuzwil, Uzwil, Oberbüren" className="max-h-64 w-auto" />
           </div>
 
           <p className="mt-10 text-foreground/80 leading-relaxed">
