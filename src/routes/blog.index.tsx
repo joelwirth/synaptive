@@ -96,12 +96,12 @@ function BlogPage() {
             {posts.map((p) => {
               const inner = (
                 <>
-                  <div className="aspect-[16/10] bg-white relative overflow-hidden">
+                  <div className={`aspect-[16/10] relative overflow-hidden ${p.slug === "parkplatz-riga26" ? "bg-muted" : "bg-white"}`}>
                     {"image" in p && p.image ? (
                       <img
                         src={p.image as string}
                         alt={p.title}
-                        className="absolute inset-0 w-full h-full object-contain p-6"
+                        className={`absolute inset-0 w-full h-full ${p.slug === "parkplatz-riga26" ? "object-cover" : "object-contain p-6"}`}
                       />
                     ) : (
                       <div className="absolute inset-0 grid place-items-center bg-gradient-to-br from-primary/20 via-primary/5 to-background">
@@ -111,6 +111,7 @@ function BlogPage() {
                       </div>
                     )}
                   </div>
+
                   <div className="p-6">
                     <div className="flex items-center gap-3 text-xs text-foreground/60">
                       <span className="uppercase tracking-wider text-primary">
