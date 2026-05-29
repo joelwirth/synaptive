@@ -19,7 +19,7 @@ export const Route = createFileRoute("/blog/parkplatz-riga26")({
       {
         name: "keywords",
         content:
-          "Parkplatz Riga, Parkplatz Riga26, Parkplatz Riga 2026, Riga parkieren, Riga Uzwil parken, Parkplatz Riga Uzwil, Besucherparkplatz Riga26, Einfahrt Parkplatz Riga, Anfahrt Riga26, Schiiwise Uzwil parken",
+          "Parkplatz Riga, Parkplatz Riga26, Parkplatz Riga 2026, Riga parkieren, Riga Uzwil parken, Parkplatz Riga Uzwil, Besucherparkplatz Riga26, Einfahrt Parkplatz Riga, Anfahrt Riga26, Schiiwise Uzwil parken, Synaptive Riga26, Stand B8 Riga, Synaptive besuchen Riga",
       },
       { property: "og:title", content: TITLE },
       { property: "og:description", content: DESCRIPTION },
