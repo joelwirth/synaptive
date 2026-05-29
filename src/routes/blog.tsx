@@ -2,6 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight, Calendar } from "lucide-react";
 import { Header } from "@/components/site/Header";
 import { Footer } from "@/components/site/Footer";
+import rigaLogo from "@/assets/riga26-logo.png";
 
 export const Route = createFileRoute("/blog")({
   head: () => ({
