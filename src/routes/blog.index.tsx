@@ -88,7 +88,7 @@ function BlogPage() {
             </h1>
             <p className="mt-6 text-lg text-foreground/70 max-w-2xl">
               Was uns bewegt, beschäftigt und inspiriert. Aus unserem Studio –
-              für dich.
+              für Sie.
             </p>
           </div>
 
@@ -155,7 +155,7 @@ function BlogPage() {
               Lust auf ein Projekt mit uns?
             </h3>
             <p className="mt-4 text-foreground/70 max-w-xl mx-auto">
-              Wir freuen uns auf deine Nachricht – egal ob konkrete Idee oder
+              Wir freuen uns auf Ihre Nachricht – egal ob konkrete Idee oder
               erster Gedanke.
             </p>
             <Link

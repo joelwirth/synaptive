@@ -22,7 +22,7 @@ function NotFoundComponent() {
         <h1 className="text-7xl font-bold text-foreground">404</h1>
         <h2 className="mt-4 text-xl font-semibold text-foreground">Seite nicht gefunden</h2>
         <p className="mt-2 text-sm text-muted-foreground">
-          Die Seite, die du suchst, existiert nicht oder wurde verschoben.
+          Die Seite, die Sie suchen, existiert nicht oder wurde verschoben.
         </p>
         <div className="mt-6">
           <Link

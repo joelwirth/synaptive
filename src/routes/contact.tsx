@@ -11,13 +11,13 @@ export const Route = createFileRoute("/contact")({
       {
         name: "description",
         content:
-          "Lass uns über dein nächstes Projekt sprechen. Foto, Video & Visual Communication aus St. Gallen.",
+          "Lassen Sie uns über Ihr nächstes Projekt sprechen. Foto, Video & Visual Communication aus St. Gallen.",
       },
       { property: "og:title", content: "Kontakt — Synaptive Studio" },
       {
         property: "og:description",
         content:
-          "Lass uns über dein nächstes Projekt sprechen. Foto, Video & Visual Communication aus St. Gallen.",
+          "Lassen Sie uns über Ihr nächstes Projekt sprechen. Foto, Video & Visual Communication aus St. Gallen.",
       },
     ],
   }),
@@ -33,10 +33,10 @@ function ContactPage() {
         <div className="mx-auto max-w-7xl px-6 lg:px-10">
           <p className="text-primary text-xs tracking-[0.25em] uppercase mb-6">Kontakt</p>
           <h1 className="text-5xl md:text-7xl font-semibold tracking-tight leading-[1.05] max-w-4xl">
-            Lass uns über dein <span className="text-primary">Projekt</span> sprechen.
+            Lassen Sie uns über Ihr <span className="text-primary">Projekt</span> sprechen.
           </h1>
           <p className="mt-8 text-muted-foreground max-w-xl text-base">
-            Egal ob Foto, Video, Web oder eine ganzheitliche Kampagne – wir freuen uns auf deine
+            Egal ob Foto, Video, Web oder eine ganzheitliche Kampagne – wir freuen uns auf Ihre
             Anfrage und melden uns innerhalb von 24 Stunden zurück.
           </p>
         </div>
@@ -76,8 +76,8 @@ function ContactPage() {
             <div className="border-t border-border pt-8">
               <p className="text-xs uppercase tracking-[0.25em] text-muted-foreground mb-3">Antwortzeit</p>
               <p className="text-sm text-muted-foreground max-w-sm">
-                Wir antworten in der Regel innerhalb von 24 Stunden. Bei dringenden Anfragen erreichst
-                du uns am schnellsten telefonisch.
+                Wir antworten in der Regel innerhalb von 24 Stunden. Bei dringenden Anfragen erreichen
+                Sie uns am schnellsten telefonisch.
               </p>
             </div>
           </div>
