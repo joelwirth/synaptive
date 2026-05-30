@@ -73,9 +73,9 @@ export function ContactForm() {
     return (
       <div className="w-full max-w-2xl border border-primary/40 bg-primary/5 p-8 md:p-10">
         <div className="text-xs uppercase tracking-[0.25em] text-primary mb-3">Nachricht gesendet</div>
-        <h3 className="text-2xl md:text-3xl font-light text-foreground mb-3">Danke — wir haben deine Anfrage erhalten.</h3>
+        <h3 className="text-2xl md:text-3xl font-light text-foreground mb-3">Danke — wir haben Ihre Anfrage erhalten.</h3>
         <p className="text-sm text-muted-foreground mb-6">
-          Wir melden uns innerhalb von 24 Stunden bei dir zurück.
+          Wir melden uns innerhalb von 24 Stunden bei Ihnen zurück.
         </p>
         <button
           type="button"

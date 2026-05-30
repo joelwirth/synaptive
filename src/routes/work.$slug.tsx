@@ -411,10 +411,10 @@ function CasePage() {
               <div>
                 <p className="text-primary text-xs tracking-[0.25em] uppercase mb-6">Let's talk</p>
                 <h2 className="text-4xl md:text-6xl font-semibold tracking-tight leading-[1.05]">
-                  Lass uns über dein <span className="text-primary">Projekt</span> sprechen.
+                  Lassen Sie uns über Ihr <span className="text-primary">Projekt</span> sprechen.
                 </h2>
                 <p className="mt-6 text-muted-foreground max-w-lg">
-                  Erzähl uns von deiner Idee, deiner Marke oder deiner Vision – wir entwickeln daraus
+                  Erzählen Sie uns von Ihrer Idee, Ihrer Marke oder Ihrer Vision – wir entwickeln daraus
                   Visuals, die verbinden und im Gedächtnis bleiben.
                 </p>
               </div>
