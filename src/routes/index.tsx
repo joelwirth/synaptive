@@ -160,7 +160,7 @@ function Landing() {
       </section>
 
       {/* RESULTS */}
-      <section id="work" className="pb-24">
+      <section id="projekte" className="pb-24">
         <div className="mx-auto max-w-7xl px-6 lg:px-10">
           <div className="relative overflow-hidden rounded-xl border border-border bg-card">
             <img
