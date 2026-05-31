@@ -8,8 +8,8 @@ const TITLE = "Parkplatz Riga26 Uzwil: Wo parkieren beim Synaptive-Besuch am Sta
 const DESCRIPTION =
   "Sie besuchen Synaptive an der Riga26 in Uzwil am Stand B8? Hier finden Sie den Besucherparkplatz: Lageplan, Einfahrt, Google-Maps-Link und Fussweg zu unserem Stand – ohne Suchen ankommen.";
 const URL = "https://synaptive.studio/blog/parkplatz-riga26";
-const PARK_COORDS = "47.440789, 9.147917";
-const PARK_MAPS = "https://www.google.com/maps/search/?api=1&query=47.440789,9.147917";
+const PARK_COORDS = "47.4371089, 9.1397875";
+const PARK_MAPS = "https://www.google.com/maps/search/?api=1&query=47.4371089,9.1397875";
 
 export const Route = createFileRoute("/blog/parkplatz-riga26")({
   head: () => ({
@@ -49,8 +49,8 @@ export const Route = createFileRoute("/blog/parkplatz-riga26")({
               hasMap: PARK_MAPS,
               geo: {
                 "@type": "GeoCoordinates",
-                latitude: 47.440789,
-                longitude: 9.147917,
+                latitude: 47.4371089,
+                longitude: 9.1397875,
               },
               address: {
                 "@type": "PostalAddress",
@@ -68,7 +68,7 @@ export const Route = createFileRoute("/blog/parkplatz-riga26")({
                   acceptedAnswer: {
                     "@type": "Answer",
                     text:
-                      "Der Besucherparkplatz der Riga26 liegt direkt beim Messegelände Schiiwise in Uzwil. Die Einfahrt zum Parkplatz befindet sich bei den Koordinaten 47.440789, 9.147917. Direkt in Google Maps öffnen: " +
+                      "Der Besucherparkplatz der Riga26 liegt direkt beim Messegelände Schiiwise in Uzwil. Die Einfahrt zum Parkplatz befindet sich bei den Koordinaten 47.4371089, 9.1397875. Direkt in Google Maps öffnen: " +
                       PARK_MAPS,
                   },
                 },
@@ -78,7 +78,7 @@ export const Route = createFileRoute("/blog/parkplatz-riga26")({
                   acceptedAnswer: {
                     "@type": "Answer",
                     text:
-                      "Die normale Google-Suche nach 'Parkplatz Riga' oder 'Riga parkieren' zeigt die Einfahrt nicht zuverlässig an. Nutzen Sie deshalb den direkten Google-Maps-Link oder die Koordinaten 47.440789, 9.147917 – damit fahren Sie ohne Umwege auf den Besucherparkplatz der Riga26.",
+                      "Die normale Google-Suche nach 'Parkplatz Riga' oder 'Riga parkieren' zeigt die Einfahrt nicht zuverlässig an. Nutzen Sie deshalb den direkten Google-Maps-Link oder die Koordinaten 47.4371089, 9.1397875 – damit fahren Sie ohne Umwege auf den Besucherparkplatz der Riga26.",
                   },
                 },
                 {
@@ -87,7 +87,7 @@ export const Route = createFileRoute("/blog/parkplatz-riga26")({
                   acceptedAnswer: {
                     "@type": "Answer",
                     text:
-                      "Ja, die Riga26 stellt ausgeschilderte Besucherparkplätze in der Nähe des Messegeländes Schiiwise in Uzwil zur Verfügung. Folgen Sie vor Ort der Signalisation oder fahren Sie die Einfahrt direkt über die Koordinaten 47.440789, 9.147917 an.",
+                      "Ja, die Riga26 stellt ausgeschilderte Besucherparkplätze in der Nähe des Messegeländes Schiiwise in Uzwil zur Verfügung. Folgen Sie vor Ort der Signalisation oder fahren Sie die Einfahrt direkt über die Koordinaten 47.4371089, 9.1397875 an.",
                   },
                 },
                 {
@@ -165,7 +165,7 @@ function ParkplatzPost() {
                 Google Maps
               </a>
               <a
-                href={`https://maps.apple.com/?ll=47.440789,9.147917&q=${encodeURIComponent("Parkplatz Riga26")}`}
+                href={`https://maps.apple.com/?ll=47.4371089,9.1397875&q=${encodeURIComponent("Parkplatz Riga26")}`}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-2 rounded-full border border-border bg-card px-5 py-3 text-sm font-medium hover:border-primary transition-colors"
@@ -174,7 +174,7 @@ function ParkplatzPost() {
                 Apple Maps
               </a>
               <a
-                href="https://waze.com/ul?ll=47.440789,9.147917&navigate=yes"
+                href="https://waze.com/ul?ll=47.4371089,9.1397875&navigate=yes"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-2 rounded-full border border-border bg-card px-5 py-3 text-sm font-medium hover:border-primary transition-colors"
