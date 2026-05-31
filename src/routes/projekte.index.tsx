@@ -3,7 +3,7 @@ import { Header } from "@/components/site/Header";
 import { Footer } from "@/components/site/Footer";
 import { cases } from "@/lib/cases";
 
-export const Route = createFileRoute("/work/")({
+export const Route = createFileRoute("/projekte/")({
   head: () => ({
     meta: [
       { title: "Work — Synaptive" },
@@ -46,7 +46,7 @@ function WorkPage() {
             {cases.map((c) => (
               <Link
                 key={c.slug}
-                to="/work/$slug"
+                to="/projekte/$slug"
                 params={{ slug: c.slug }}
                 className="group block rounded-xl overflow-hidden border border-border bg-card hover:border-primary/60 transition-colors"
               >

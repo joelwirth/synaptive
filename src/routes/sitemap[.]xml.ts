@@ -16,13 +16,13 @@ export const Route = createFileRoute("/sitemap.xml")({
       GET: async () => {
         const entries: SitemapEntry[] = [
           { path: "/", changefreq: "weekly", priority: "1.0" },
-          { path: "/work", changefreq: "weekly", priority: "0.9" },
+          { path: "/projekte", changefreq: "weekly", priority: "0.9" },
           { path: "/kontakt", changefreq: "monthly", priority: "0.7" },
           { path: "/blog", changefreq: "weekly", priority: "0.8" },
           { path: "/blog/riga26", changefreq: "monthly", priority: "0.8" },
           { path: "/blog/parkplatz-riga26", changefreq: "monthly", priority: "0.8" },
           ...cases.map((c) => ({
-            path: `/work/${c.slug}`,
+            path: `/projekte/${c.slug}`,
             changefreq: "monthly" as const,
             priority: "0.8",
           })),
