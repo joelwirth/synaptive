@@ -86,11 +86,12 @@ export function Header({ activeCase = false }: { activeCase?: boolean }) {
   return (
     <>
       <header
-        className={`fixed top-0 left-0 right-0 z-[60] transition-all duration-300 ${
+        className={`fixed top-0 left-0 right-0 z-[60] transition-colors duration-300 ${
           scrolled || open || openMega
-            ? "bg-background/40 backdrop-blur-xl border-b border-white/10 shadow-[0_8px_32px_rgba(0,0,0,0.35)]"
+            ? "bg-background/90 backdrop-blur-md border-b border-white/10 shadow-[0_8px_32px_rgba(0,0,0,0.35)]"
             : "bg-transparent"
         }`}
+
       >
         <div className="mx-auto max-w-7xl px-6 lg:px-10 py-3 md:py-6 flex items-center justify-between">
           <Link to="/" aria-label="Synaptive home" className="flex items-center relative z-[60]" onClick={() => setOpen(false)}>
@@ -177,7 +178,7 @@ export function Header({ activeCase = false }: { activeCase?: boolean }) {
               }`}
             >
               <div className="mx-auto max-w-7xl px-6 lg:px-10 pb-8">
-                <div className="rounded-2xl border border-white/10 bg-background/80 backdrop-blur-xl shadow-[0_20px_60px_rgba(0,0,0,0.4)] p-6">
+                <div className="rounded-2xl border border-white/10 bg-background shadow-[0_20px_60px_rgba(0,0,0,0.4)] p-6">
                   <div className="flex items-stretch gap-4">
                     <div className="grid grid-cols-3 gap-4 flex-1">
                       {n.mega.items.map((it) => (
