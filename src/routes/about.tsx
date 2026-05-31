@@ -102,7 +102,7 @@ function AboutPage() {
               </div>
               <div className="flex lg:justify-end">
                 <Link
-                  to="/contact"
+                  to="/kontakt"
                   className="inline-flex items-center gap-3 bg-primary text-primary-foreground px-7 py-4 text-sm font-medium hover:opacity-90 transition-opacity"
                 >
                   Kontakt aufnehmen

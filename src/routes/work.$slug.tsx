@@ -420,7 +420,7 @@ function CasePage() {
               </div>
               <div className="flex flex-col gap-4 lg:items-end">
                 <Link
-                  to="/contact"
+                  to="/kontakt"
                   className="inline-flex items-center gap-3 rounded-full bg-primary text-primary-foreground px-7 py-4 text-sm font-medium hover:opacity-90 transition-opacity"
                 >
                   Let's create

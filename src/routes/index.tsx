@@ -142,7 +142,7 @@ function Landing() {
             {services.map((s) => (
               <Link
                 key={s.title}
-                to="/contact"
+                to="/kontakt"
                 className="group rounded-xl border border-border bg-card p-8 hover:border-primary/60 transition-colors block"
               >
                 <div className="text-primary mb-8">
@@ -316,7 +316,7 @@ function Landing() {
               </div>
               <div className="flex flex-col gap-4 lg:items-end">
                 <Link
-                  to="/contact"
+                  to="/kontakt"
                   className="inline-flex items-center gap-3 rounded-full bg-primary text-primary-foreground px-7 py-4 text-sm font-medium hover:opacity-90 transition-opacity"
                 >
                   Let's create

@@ -22,7 +22,7 @@ export function FloatingContact() {
     setOpen(false);
     setShowTip(false);
     setTipDismissed(true);
-    navigate({ to: "/contact" });
+    navigate({ to: "/kontakt" });
   };
 
 
