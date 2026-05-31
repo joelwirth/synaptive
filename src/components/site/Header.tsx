@@ -214,15 +214,13 @@ export function Header({ activeCase = false }: { activeCase?: boolean }) {
                     <Link
                       to={n.mega.moreHref as "/"}
                       onClick={() => setOpenMega(null)}
-                      className="group w-32 shrink-0 rounded-xl overflow-hidden border border-dashed border-primary/40 bg-card hover:border-primary transition-colors flex flex-col"
+                      className="group w-40 shrink-0 rounded-xl overflow-hidden border border-dashed border-primary/40 bg-gradient-to-br from-primary/15 to-transparent hover:border-primary transition-colors flex items-center justify-between gap-3 px-4 py-4"
                     >
-                      <div className="flex-1 flex items-center justify-center bg-gradient-to-br from-primary/15 to-transparent">
-                        <ArrowRight className="w-10 h-10 text-primary transition-transform duration-300 group-hover:translate-x-1" />
-                      </div>
-                      <div className="p-4">
+                      <div className="min-w-0">
                         <p className="text-[10px] uppercase tracking-widest text-primary">Mehr</p>
-                        <p className="mt-1.5 text-sm font-medium">{n.mega.moreLabel}</p>
+                        <p className="mt-1.5 text-sm font-medium leading-tight">{n.mega.moreLabel}</p>
                       </div>
+                      <ArrowRight className="w-6 h-6 shrink-0 text-primary transition-transform duration-300 group-hover:translate-x-1" />
                     </Link>
                   </div>
                 </div>
