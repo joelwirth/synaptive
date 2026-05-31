@@ -77,6 +77,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
+      { name: "google-site-verification", content: "DuFVWqTS2hlo-biKd5r-2I3qN-LpbQ5pdwuZrB9fJS4" },
       { title: "Synaptive – Visual Communication Studio" },
       { name: "description", content: "Foto, Video, Web und Kommunikation für Unternehmen, Marken und Produkte – individuell angepasst an Ziele, Anforderungen und Budget." },
       { name: "author", content: "Lovable" },
