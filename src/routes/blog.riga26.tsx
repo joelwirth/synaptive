@@ -206,7 +206,7 @@ function RigaPost() {
               Sie können nicht vorbeikommen? Schreiben Sie uns – wir freuen uns auf Ihre Nachricht.
             </p>
             <Link
-              to="/contact"
+              to="/kontakt"
               className="mt-8 inline-flex items-center gap-2 rounded-full bg-primary text-primary-foreground px-6 py-3 text-sm font-medium hover:opacity-90 transition-opacity"
             >
               Kontakt aufnehmen

@@ -16,7 +16,7 @@ export function Footer() {
           </div>
           <div>
             <p className="text-foreground">+41 71 232 37 10</p>
-            <Link to="/contact" className="hover:text-primary transition-colors">Kontaktformular</Link>
+            <Link to="/kontakt" className="hover:text-primary transition-colors">Kontaktformular</Link>
           </div>
           <div className="text-right md:text-left">
             <p>© 2026 Synaptive Studio</p>
