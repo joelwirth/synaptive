@@ -104,7 +104,7 @@ export function Header({ activeCase = false }: { activeCase?: boolean }) {
               return (
                 <div
                   key={n.label}
-                  className="relative"
+                  className="relative flex items-center gap-1"
                   onMouseEnter={() => {
                     if (isMega) {
                       cancelClose();
@@ -121,19 +121,19 @@ export function Header({ activeCase = false }: { activeCase?: boolean }) {
                     data-cursor="hide"
                     data-text={n.label}
                     onClick={() => setOpenMega(null)}
-                    className={`nav-link relative inline-flex items-center gap-1 whitespace-nowrap py-1 transition-colors duration-200 ${
+                    className={`nav-link relative py-1 transition-colors duration-200 ${
                       activeCase && n.label === "Projekte" ? "text-primary" : "text-foreground/80 hover:text-foreground"
                     }`}
                     aria-haspopup={isMega || undefined}
                     aria-expanded={isMega ? isOpen : undefined}
                   >
-                    <span>{n.label}</span>
-                    {isMega && (
-                      <ChevronDown
-                        className={`w-3 h-3 shrink-0 transition-transform duration-200 ${isOpen ? "rotate-180" : ""}`}
-                      />
-                    )}
+                    {n.label}
                   </Link>
+                  {isMega && (
+                    <ChevronDown
+                      className={`w-3 h-3 shrink-0 text-foreground/80 transition-transform duration-200 ${isOpen ? "rotate-180" : ""}`}
+                    />
+                  )}
                 </div>
               );
             })}
