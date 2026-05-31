@@ -86,11 +86,12 @@ export function Header({ activeCase = false }: { activeCase?: boolean }) {
   return (
     <>
       <header
-        className={`fixed top-0 left-0 right-0 z-[60] transition-all duration-300 ${
+        className={`fixed top-0 left-0 right-0 z-[60] transition-colors duration-300 ${
           scrolled || open || openMega
-            ? "bg-background/40 backdrop-blur-xl border-b border-white/10 shadow-[0_8px_32px_rgba(0,0,0,0.35)]"
+            ? "bg-background/90 backdrop-blur-md border-b border-white/10 shadow-[0_8px_32px_rgba(0,0,0,0.35)]"
             : "bg-transparent"
         }`}
+
       >
         <div className="mx-auto max-w-7xl px-6 lg:px-10 py-3 md:py-6 flex items-center justify-between">
           <Link to="/" aria-label="Synaptive home" className="flex items-center relative z-[60]" onClick={() => setOpen(false)}>
