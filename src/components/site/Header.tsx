@@ -177,7 +177,7 @@ export function Header({ activeCase = false }: { activeCase?: boolean }) {
               }`}
             >
               <div className="mx-auto max-w-7xl px-6 lg:px-10 pb-8">
-                <div className="rounded-2xl border border-white/10 bg-background/80 backdrop-blur-xl shadow-[0_20px_60px_rgba(0,0,0,0.4)] p-6">
+                <div className="rounded-2xl border border-white/10 bg-background shadow-[0_20px_60px_rgba(0,0,0,0.4)] p-6">
                   <div className="flex items-stretch gap-4">
                     <div className="grid grid-cols-3 gap-4 flex-1">
                       {n.mega.items.map((it) => (
