@@ -113,7 +113,7 @@ function Landing() {
             Foto, Video & Kommunikation für Marken, die gesehen und erinnert werden wollen.
           </p>
           <Link
-            to="/work"
+            to="/projekte"
             className="mt-10 inline-flex items-center gap-3 rounded-full border border-border px-6 py-3 text-sm hover:border-primary hover:text-primary transition-colors"
           >
             Unsere Arbeiten ansehen
@@ -160,7 +160,7 @@ function Landing() {
       </section>
 
       {/* RESULTS */}
-      <section id="work" className="pb-24">
+      <section id="projekte" className="pb-24">
         <div className="mx-auto max-w-7xl px-6 lg:px-10">
           <div className="relative overflow-hidden rounded-xl border border-border bg-card">
             <img
@@ -184,7 +184,7 @@ function Landing() {
                 geliefert.
               </p>
               <Link
-                to="/work"
+                to="/projekte"
                 className="mt-8 inline-flex items-center gap-3 rounded-full border border-border px-6 py-3 text-sm hover:border-primary hover:text-primary transition-colors"
               >
                 Unsere Arbeiten ansehen
@@ -214,7 +214,7 @@ function Landing() {
             {cases.slice(0, 3).map((c) => (
               <Link
                 key={c.slug}
-                to="/work/$slug"
+                to="/projekte/$slug"
                 params={{ slug: c.slug }}
                 className="group block rounded-xl overflow-hidden border border-border bg-card hover:border-primary/60 transition-colors"
               >
@@ -239,7 +239,7 @@ function Landing() {
           </div>
           <div className="mt-12 flex justify-center">
             <Link
-              to="/work"
+              to="/projekte"
               className="inline-flex items-center gap-3 rounded-full border border-border px-6 py-3 text-sm hover:border-primary hover:text-primary transition-colors"
             >
               Weitere entdecken
@@ -264,7 +264,7 @@ function Landing() {
               Unterschied machen.
             </p>
             <Link
-              to="/about"
+              to="/ueber-uns"
               className="mt-8 inline-flex items-center gap-2 text-sm text-primary"
             >
               Mehr über uns <ArrowRight className="w-3.5 h-3.5" />

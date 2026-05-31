@@ -9,17 +9,22 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
+import { Route as UeberUnsRouteImport } from './routes/ueber-uns'
 import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
 import { Route as KontaktRouteImport } from './routes/kontakt'
-import { Route as AboutRouteImport } from './routes/about'
 import { Route as IndexRouteImport } from './routes/index'
-import { Route as WorkIndexRouteImport } from './routes/work.index'
+import { Route as ProjekteIndexRouteImport } from './routes/projekte.index'
 import { Route as BlogIndexRouteImport } from './routes/blog.index'
-import { Route as WorkSlugRouteImport } from './routes/work.$slug'
+import { Route as ProjekteSlugRouteImport } from './routes/projekte.$slug'
 import { Route as BlogRiga26RouteImport } from './routes/blog.riga26'
 import { Route as BlogParkplatzRiga26RouteImport } from './routes/blog.parkplatz-riga26'
 import { Route as LovableEmailQueueProcessRouteImport } from './routes/lovable/email/queue/process'
 
+const UeberUnsRoute = UeberUnsRouteImport.update({
+  id: '/ueber-uns',
+  path: '/ueber-uns',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
   id: '/sitemap.xml',
   path: '/sitemap.xml',
@@ -30,19 +35,14 @@ const KontaktRoute = KontaktRouteImport.update({
   path: '/kontakt',
   getParentRoute: () => rootRouteImport,
 } as any)
-const AboutRoute = AboutRouteImport.update({
-  id: '/about',
-  path: '/about',
-  getParentRoute: () => rootRouteImport,
-} as any)
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
-const WorkIndexRoute = WorkIndexRouteImport.update({
-  id: '/work/',
-  path: '/work/',
+const ProjekteIndexRoute = ProjekteIndexRouteImport.update({
+  id: '/projekte/',
+  path: '/projekte/',
   getParentRoute: () => rootRouteImport,
 } as any)
 const BlogIndexRoute = BlogIndexRouteImport.update({
@@ -50,9 +50,9 @@ const BlogIndexRoute = BlogIndexRouteImport.update({
   path: '/blog/',
   getParentRoute: () => rootRouteImport,
 } as any)
-const WorkSlugRoute = WorkSlugRouteImport.update({
-  id: '/work/$slug',
-  path: '/work/$slug',
+const ProjekteSlugRoute = ProjekteSlugRouteImport.update({
+  id: '/projekte/$slug',
+  path: '/projekte/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
 const BlogRiga26Route = BlogRiga26RouteImport.update({
@@ -74,95 +74,102 @@ const LovableEmailQueueProcessRoute =
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
-  '/about': typeof AboutRoute
   '/kontakt': typeof KontaktRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
+  '/ueber-uns': typeof UeberUnsRoute
   '/blog/parkplatz-riga26': typeof BlogParkplatzRiga26Route
   '/blog/riga26': typeof BlogRiga26Route
-  '/work/$slug': typeof WorkSlugRoute
+  '/projekte/$slug': typeof ProjekteSlugRoute
   '/blog/': typeof BlogIndexRoute
-  '/work/': typeof WorkIndexRoute
+  '/projekte/': typeof ProjekteIndexRoute
   '/lovable/email/queue/process': typeof LovableEmailQueueProcessRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
-  '/about': typeof AboutRoute
   '/kontakt': typeof KontaktRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
+  '/ueber-uns': typeof UeberUnsRoute
   '/blog/parkplatz-riga26': typeof BlogParkplatzRiga26Route
   '/blog/riga26': typeof BlogRiga26Route
-  '/work/$slug': typeof WorkSlugRoute
+  '/projekte/$slug': typeof ProjekteSlugRoute
   '/blog': typeof BlogIndexRoute
-  '/work': typeof WorkIndexRoute
+  '/projekte': typeof ProjekteIndexRoute
   '/lovable/email/queue/process': typeof LovableEmailQueueProcessRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
-  '/about': typeof AboutRoute
   '/kontakt': typeof KontaktRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
+  '/ueber-uns': typeof UeberUnsRoute
   '/blog/parkplatz-riga26': typeof BlogParkplatzRiga26Route
   '/blog/riga26': typeof BlogRiga26Route
-  '/work/$slug': typeof WorkSlugRoute
+  '/projekte/$slug': typeof ProjekteSlugRoute
   '/blog/': typeof BlogIndexRoute
-  '/work/': typeof WorkIndexRoute
+  '/projekte/': typeof ProjekteIndexRoute
   '/lovable/email/queue/process': typeof LovableEmailQueueProcessRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
     | '/'
-    | '/about'
     | '/kontakt'
     | '/sitemap.xml'
+    | '/ueber-uns'
     | '/blog/parkplatz-riga26'
     | '/blog/riga26'
-    | '/work/$slug'
+    | '/projekte/$slug'
     | '/blog/'
-    | '/work/'
+    | '/projekte/'
     | '/lovable/email/queue/process'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
-    | '/about'
     | '/kontakt'
     | '/sitemap.xml'
+    | '/ueber-uns'
     | '/blog/parkplatz-riga26'
     | '/blog/riga26'
-    | '/work/$slug'
+    | '/projekte/$slug'
     | '/blog'
-    | '/work'
+    | '/projekte'
     | '/lovable/email/queue/process'
   id:
     | '__root__'
     | '/'
-    | '/about'
     | '/kontakt'
     | '/sitemap.xml'
+    | '/ueber-uns'
     | '/blog/parkplatz-riga26'
     | '/blog/riga26'
-    | '/work/$slug'
+    | '/projekte/$slug'
     | '/blog/'
-    | '/work/'
+    | '/projekte/'
     | '/lovable/email/queue/process'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
-  AboutRoute: typeof AboutRoute
   KontaktRoute: typeof KontaktRoute
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
+  UeberUnsRoute: typeof UeberUnsRoute
   BlogParkplatzRiga26Route: typeof BlogParkplatzRiga26Route
   BlogRiga26Route: typeof BlogRiga26Route
-  WorkSlugRoute: typeof WorkSlugRoute
+  ProjekteSlugRoute: typeof ProjekteSlugRoute
   BlogIndexRoute: typeof BlogIndexRoute
-  WorkIndexRoute: typeof WorkIndexRoute
+  ProjekteIndexRoute: typeof ProjekteIndexRoute
   LovableEmailQueueProcessRoute: typeof LovableEmailQueueProcessRoute
 }
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
+    '/ueber-uns': {
+      id: '/ueber-uns'
+      path: '/ueber-uns'
+      fullPath: '/ueber-uns'
+      preLoaderRoute: typeof UeberUnsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/sitemap.xml': {
       id: '/sitemap.xml'
       path: '/sitemap.xml'
@@ -177,13 +184,6 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof KontaktRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/about': {
-      id: '/about'
-      path: '/about'
-      fullPath: '/about'
-      preLoaderRoute: typeof AboutRouteImport
-      parentRoute: typeof rootRouteImport
-    }
     '/': {
       id: '/'
       path: '/'
@@ -191,11 +191,11 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/work/': {
-      id: '/work/'
-      path: '/work'
-      fullPath: '/work/'
-      preLoaderRoute: typeof WorkIndexRouteImport
+    '/projekte/': {
+      id: '/projekte/'
+      path: '/projekte'
+      fullPath: '/projekte/'
+      preLoaderRoute: typeof ProjekteIndexRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/blog/': {
@@ -205,11 +205,11 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof BlogIndexRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/work/$slug': {
-      id: '/work/$slug'
-      path: '/work/$slug'
-      fullPath: '/work/$slug'
-      preLoaderRoute: typeof WorkSlugRouteImport
+    '/projekte/$slug': {
+      id: '/projekte/$slug'
+      path: '/projekte/$slug'
+      fullPath: '/projekte/$slug'
+      preLoaderRoute: typeof ProjekteSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/blog/riga26': {
@@ -238,14 +238,14 @@ declare module '@tanstack/react-router' {
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
-  AboutRoute: AboutRoute,
   KontaktRoute: KontaktRoute,
   SitemapDotxmlRoute: SitemapDotxmlRoute,
+  UeberUnsRoute: UeberUnsRoute,
   BlogParkplatzRiga26Route: BlogParkplatzRiga26Route,
   BlogRiga26Route: BlogRiga26Route,
-  WorkSlugRoute: WorkSlugRoute,
+  ProjekteSlugRoute: ProjekteSlugRoute,
   BlogIndexRoute: BlogIndexRoute,
-  WorkIndexRoute: WorkIndexRoute,
+  ProjekteIndexRoute: ProjekteIndexRoute,
   LovableEmailQueueProcessRoute: LovableEmailQueueProcessRoute,
 }
 export const routeTree = rootRouteImport

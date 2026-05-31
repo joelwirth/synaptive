@@ -6,7 +6,7 @@ import { BrandSection } from "@/components/site/BrandSection";
 import founder1 from "@/assets/founder-1.jpg";
 import founder2 from "@/assets/founder-2.jpg";
 
-export const Route = createFileRoute("/about")({
+export const Route = createFileRoute("/ueber-uns")({
   head: () => ({
     meta: [
       { title: "Über uns — Synaptive" },

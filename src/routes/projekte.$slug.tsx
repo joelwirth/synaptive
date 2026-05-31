@@ -65,7 +65,7 @@ function BuhlerHorizontalScroll({
   );
 }
 
-export const Route = createFileRoute("/work/$slug")({
+export const Route = createFileRoute("/projekte/$slug")({
   loader: ({ params }) => {
     const c = getCase(params.slug);
     if (!c) throw notFound();
@@ -74,7 +74,7 @@ export const Route = createFileRoute("/work/$slug")({
   head: ({ params, loaderData }) => {
     if (!loaderData) return { meta: [] };
     const title = `${loaderData.client} — ${loaderData.title} ${loaderData.titleAccent} | Synaptive`;
-    const url = `https://synaptive.studio/work/${params.slug}`;
+    const url = `https://synaptive.studio/projekte/${params.slug}`;
     const image = `https://synaptive.studio${loaderData.heroImage}`;
     return {
       meta: [
@@ -144,7 +144,7 @@ function CasePage() {
       <section className="pt-32 pb-16">
         <div className="mx-auto max-w-7xl px-6 lg:px-10">
           <Link
-            to="/work"
+            to="/projekte"
             className="inline-flex items-center gap-2 text-sm text-muted-foreground hover:text-primary mb-12"
           >
             <ArrowLeft className="w-4 h-4" /> Zurück zu Work
