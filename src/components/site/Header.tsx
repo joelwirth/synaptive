@@ -178,51 +178,54 @@ export function Header({ activeCase = false }: { activeCase?: boolean }) {
             >
               <div className="mx-auto max-w-7xl px-6 lg:px-10 pb-8">
                 <div className="rounded-2xl border border-white/10 bg-background/80 backdrop-blur-xl shadow-[0_20px_60px_rgba(0,0,0,0.4)] p-6">
-                  <div className="grid grid-cols-4 gap-4">
-                    {n.mega.items.map((it) => (
-                      <Link
-                        key={it.href}
-                        to={it.href as "/"}
-                        onClick={() => setOpenMega(null)}
-                        className="group rounded-xl overflow-hidden border border-border bg-card hover:border-primary transition-colors"
-                      >
-                        <div className={`aspect-[16/10] relative overflow-hidden ${it.imageFit === "contain" ? "bg-white" : "bg-muted"}`}>
-                          {it.image && (
-                            <img
-                              src={it.image}
-                              alt={it.title}
-                              loading="lazy"
-                              className={`absolute inset-0 w-full h-full ${
-                                it.imageFit === "contain" ? "object-contain p-4" : "object-cover group-hover:scale-105 transition-transform duration-700"
-                              }`}
-                            />
-                          )}
-                        </div>
-                        <div className="p-4">
-                          {it.subtitle && (
-                            <p className="text-[10px] uppercase tracking-widest text-primary">{it.subtitle}</p>
-                          )}
-                          <p className="mt-1.5 text-sm font-medium line-clamp-2 group-hover:text-primary transition-colors">
-                            {it.title}
-                          </p>
-                        </div>
-                      </Link>
-                    ))}
+                  <div className="flex items-stretch gap-4">
+                    <div className="grid grid-cols-3 gap-4 flex-1">
+                      {n.mega.items.map((it) => (
+                        <Link
+                          key={it.href}
+                          to={it.href as "/"}
+                          onClick={() => setOpenMega(null)}
+                          className="group rounded-xl overflow-hidden border border-border bg-card hover:border-primary transition-colors"
+                        >
+                          <div className={`aspect-[16/10] relative overflow-hidden ${it.imageFit === "contain" ? "bg-white" : "bg-muted"}`}>
+                            {it.image && (
+                              <img
+                                src={it.image}
+                                alt={it.title}
+                                loading="lazy"
+                                className={`absolute inset-0 w-full h-full ${
+                                  it.imageFit === "contain" ? "object-contain p-4" : "object-cover group-hover:scale-105 transition-transform duration-700"
+                                }`}
+                              />
+                            )}
+                          </div>
+                          <div className="p-4">
+                            {it.subtitle && (
+                              <p className="text-[10px] uppercase tracking-widest text-primary">{it.subtitle}</p>
+                            )}
+                            <p className="mt-1.5 text-sm font-medium line-clamp-2 group-hover:text-primary transition-colors">
+                              {it.title}
+                            </p>
+                          </div>
+                        </Link>
+                      ))}
+                    </div>
                     <Link
                       to={n.mega.moreHref as "/"}
                       onClick={() => setOpenMega(null)}
-                      className="group rounded-xl overflow-hidden border border-dashed border-primary/40 bg-card hover:border-primary transition-colors flex flex-col"
+                      className="group w-32 shrink-0 rounded-xl overflow-hidden border border-dashed border-primary/40 bg-card hover:border-primary transition-colors flex flex-col"
                     >
-                      <div className="aspect-[16/10] flex items-center justify-center bg-gradient-to-br from-primary/15 to-transparent">
+                      <div className="flex-1 flex items-center justify-center bg-gradient-to-br from-primary/15 to-transparent">
                         <ArrowRight className="w-10 h-10 text-primary transition-transform duration-300 group-hover:translate-x-1" />
                       </div>
                       <div className="p-4">
-                        <p className="text-[10px] uppercase tracking-widest text-primary">Mehr anzeigen</p>
+                        <p className="text-[10px] uppercase tracking-widest text-primary">Mehr</p>
                         <p className="mt-1.5 text-sm font-medium">{n.mega.moreLabel}</p>
                       </div>
                     </Link>
                   </div>
                 </div>
+
               </div>
             </div>
           );
