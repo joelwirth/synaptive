@@ -121,16 +121,16 @@ export function Header({ activeCase = false }: { activeCase?: boolean }) {
                     data-cursor="hide"
                     data-text={n.label}
                     onClick={() => setOpenMega(null)}
-                    className={`nav-link relative inline-flex items-center gap-1 py-1 transition-colors duration-200 ${
+                    className={`nav-link relative inline-flex items-center gap-1 whitespace-nowrap py-1 transition-colors duration-200 ${
                       activeCase && n.label === "Projekte" ? "text-primary" : "text-foreground/80 hover:text-foreground"
                     }`}
                     aria-haspopup={isMega || undefined}
                     aria-expanded={isMega ? isOpen : undefined}
                   >
-                    {n.label}
+                    <span>{n.label}</span>
                     {isMega && (
                       <ChevronDown
-                        className={`w-3 h-3 transition-transform duration-200 ${isOpen ? "rotate-180" : ""}`}
+                        className={`w-3 h-3 shrink-0 transition-transform duration-200 ${isOpen ? "rotate-180" : ""}`}
                       />
                     )}
                   </Link>
