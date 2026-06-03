@@ -68,14 +68,14 @@ export const cases: CaseStudy[] = [
     title: "Riga26 – Gewerbe-",
     titleAccent: "Imagefilm.",
     intro:
-      "Offizielles Eröffnungsvideo der Riga26 in Uzwil: ein cineastischer Imagefilm der Gewerberegion Uzwil & Oberbüren, der Menschen, Handwerk und Industrie der Region in Szene setzt.",
+      "Offizielles Eröffnungsvideo der Riga26 in Uzwil und langlebiger Imagefilm der Gewerbeverbände Uzwil & Oberbüren – cineastisch erzählt, mit Fokus auf Menschen, Handwerk und Industrie der Region.",
     services: "Director, DoP, Edit, Score",
     year: "2026",
     heroImage: rigaPlaceholder,
     challenge:
-      "Zur Eröffnung der Riga26 – der grossen Gewerbeausstellung in Uzwil – galt es, einen Imagefilm zu schaffen, der die Vielfalt, das Können und den Charakter der Gewerberegion Uzwil & Oberbüren in wenigen Minuten emotional erlebbar macht. Der Film sollte am Eröffnungsabend vor Publikum auf grosser Leinwand wirken und gleichzeitig digital weiterleben.",
+      "Zur Eröffnung der Riga26 – der Regionalen Industrie- und Gewerbeausstellung 2026 in Uzwil – galt es, einen Imagefilm zu schaffen, der die Vielfalt, das Können und den Charakter der Gewerberegion Uzwil & Oberbüren in wenigen Minuten emotional erlebbar macht. Der Film sollte am Eröffnungsabend auf grosser Leinwand wirken – und darüber hinaus den beteiligten Verbänden (Gewerbeverein Uzwil, Gewerbeverein Oberbüren, AGV Uzwil) als langfristig einsetzbares Imagevideo der Region dienen.",
     solution:
-      "Wir entwickelten ein cineastisches Storytelling-Konzept, das die Menschen und Betriebe der Region in den Mittelpunkt stellt. Ruhige, präzise komponierte Bilder treffen auf authentische Momente aus Werkstatt, Produktion, Handwerk und Alltag – verwoben zu einem stimmigen Porträt einer lebendigen Gewerberegion.",
+      "Wir entwickelten ein cineastisches Storytelling-Konzept, das die Menschen und Betriebe der Region in den Mittelpunkt stellt. Ruhige, präzise komponierte Bilder treffen auf authentische Momente aus Werkstatt, Produktion, Handwerk und Alltag – ergänzt um historische Aufnahmen der Vereinigung für Kulturgut Uzwil und der Gemeinde Uzwil. So entsteht ein zeitloses Porträt einer lebendigen Wirtschaftsregion, das über die Riga26 hinaus als Imagefilm der Gewerbeverbände weiterlebt.",
     gallery: [
       { src: rigaPlaceholder, alt: "Riga26 Imagefilm – Platzhalter Still 1" },
       { src: rigaPlaceholder, alt: "Riga26 Imagefilm – Platzhalter Still 2" },
@@ -86,13 +86,14 @@ export const cases: CaseStudy[] = [
     resultBullets: [
       "Offizielles Eröffnungsvideo der Riga26 in Uzwil",
       "Premiere vor Publikum am Eröffnungsabend",
-      "Cineastische Bildsprache mit Fokus auf Menschen & Handwerk",
-      "Einsatz auf Social Media, Website und in der Messekommunikation",
+      "Langfristiger Imagefilm der Gewerbeverbände Uzwil & Oberbüren (Gewerbeverein Uzwil, GV Oberbüren, AGV Uzwil)",
+      "Cineastische Bildsprache mit Fokus auf Menschen, Handwerk und Industrie",
+      "Einsatz auf Social Media, Websites der Verbände und in der Messekommunikation",
     ],
     resultImage: rigaLogo,
     quote:
-      "Die Riga26 zeigt die Stärke, das Können und den Zusammenhalt der Gewerberegion Uzwil & Oberbüren – eine Bühne für die Betriebe, die unsere Region jeden Tag prägen.",
-    quoteAuthor: "Riga26 – Gewerbeausstellung Uzwil",
+      "Die Gewerberegion Uzwil & Oberbüren steht für Unternehmertum, Innovation, Vielfalt und starke regionale Zusammenarbeit – vom traditionellen Handwerk bis zu modernen Industriebetrieben.",
+    quoteAuthor: "Gewerberegion Uzwil & Oberbüren",
     bts: [
       { src: rigaPlaceholder, alt: "BTS – Platzhalter 1" },
       { src: rigaPlaceholder, alt: "BTS – Platzhalter 2" },
@@ -101,6 +102,28 @@ export const cases: CaseStudy[] = [
     ],
     links: [
       { label: "Zum Blogbeitrag", href: "/blog/riga26" },
+      { label: "Gewerbeverein Uzwil", href: "https://www.gewerbeverein-uzwil.ch" },
+      { label: "GV Oberbüren", href: "https://www.gv-oberbueren.ch" },
+      { label: "AGV Uzwil", href: "https://www.agv-uzwil.ch" },
+    ],
+    credits: [
+      {
+        title: "Produktion",
+        entries: [
+          { role: "Director / DoP / Edit", name: "Fabio Reichmuth · Synaptive" },
+        ],
+      },
+      {
+        title: "Musik",
+        entries: [{ name: "D'Amore Film Music Productions" }],
+      },
+      {
+        title: "Historische Aufnahmen",
+        entries: [
+          { name: "Vereinigung für Kulturgut Uzwil" },
+          { name: "Gemeinde Uzwil" },
+        ],
+      },
     ],
   },
   {
