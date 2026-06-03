@@ -11,11 +11,11 @@ export function Riga26Popup() {
 
   useEffect(() => {
     if (typeof window === "undefined") return;
-    // Don't show on the Riga blog posts themselves
+    // Don't show on the Riga blog posts or the case study itself
     if (
       location.pathname.startsWith("/blog/riga26") ||
       location.pathname.startsWith("/blog/parkplatz-riga26") ||
-      location.pathname.startsWith("/projekte")
+      location.pathname.startsWith("/projekte/riga26-imagefilm")
     ) {
       return;
     }
