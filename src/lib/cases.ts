@@ -27,6 +27,10 @@ import buhlerSpread4 from "@/assets/buhler-spread-4.webp";
 import buhlerHero from "@/assets/buhler-hero.webp";
 const buhlerMagazineMock = "/buhler-magazine-final.jpg";
 
+import rigaPlaceholder from "@/assets/riga26-placeholder.svg";
+import rigaLogo from "@/assets/riga26-logo.png";
+import rigaMap from "@/assets/riga26-map.webp";
+
 export type CreditGroup = {
   title: string;
   entries: { role?: string; name: string }[];
