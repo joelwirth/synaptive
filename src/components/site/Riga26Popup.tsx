@@ -11,11 +11,11 @@ export function Riga26Popup() {
 
   useEffect(() => {
     if (typeof window === "undefined") return;
-    // Don't show on the Riga blog posts themselves
+    // Don't show on the Riga blog posts or the case study itself
     if (
       location.pathname.startsWith("/blog/riga26") ||
       location.pathname.startsWith("/blog/parkplatz-riga26") ||
-      location.pathname.startsWith("/projekte")
+      location.pathname.startsWith("/projekte/riga26-imagefilm")
     ) {
       return;
     }
@@ -72,10 +72,10 @@ export function Riga26Popup() {
             id="riga26-popup-title"
             className="mt-3 text-2xl md:text-3xl font-light tracking-tight"
           >
-            Wir sind an der <span className="text-primary">Riga 2026</span> – besuchen Sie uns!
+            Wir waren an der <span className="text-primary">Riga 2026</span> – danke für Ihren Besuch!
           </h2>
           <p className="mt-3 text-sm md:text-base text-foreground/70 leading-relaxed">
-            28.–31. Mai 2026, Messegelände Schiiwise, Uzwil. Synaptive freut sich auf Ihren Besuch am Stand B8.
+            Wir durften das offizielle Eröffnungsvideo der Riga26 produzieren – ein Imagefilm der Gewerberegion Uzwil & Oberbüren.
           </p>
 
           <div className="mt-5 aspect-video w-full overflow-hidden rounded-xl border border-border bg-black">
@@ -94,19 +94,20 @@ export function Riga26Popup() {
 
           <div className="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-3">
             <Link
-              to="/blog/riga26"
+              to="/projekte/$slug"
+              params={{ slug: "riga26-imagefilm" }}
               onClick={close}
               className="inline-flex items-center justify-center gap-2 rounded-full bg-primary text-primary-foreground px-5 py-3 text-sm font-medium hover:opacity-90 transition-opacity"
             >
-              Mehr zur Riga26
+              Zur Case Study
               <ArrowRight className="h-4 w-4" />
             </Link>
             <Link
-              to="/blog/parkplatz-riga26"
+              to="/blog/riga26"
               onClick={close}
               className="inline-flex items-center justify-center gap-2 rounded-full border border-border bg-card text-foreground px-5 py-3 text-sm font-medium hover:border-primary transition-colors"
             >
-              Parkplatz & Anfahrt
+              Zum Blogbeitrag
               <ArrowRight className="h-4 w-4" />
             </Link>
           </div>

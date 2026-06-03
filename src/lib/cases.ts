@@ -27,6 +27,10 @@ import buhlerSpread4 from "@/assets/buhler-spread-4.webp";
 import buhlerHero from "@/assets/buhler-hero.webp";
 const buhlerMagazineMock = "/buhler-magazine-final.jpg";
 
+import rigaPlaceholder from "@/assets/riga26-placeholder.svg";
+import rigaLogo from "@/assets/riga26-logo.png";
+import rigaMap from "@/assets/riga26-map.webp";
+
 export type CreditGroup = {
   title: string;
   entries: { role?: string; name: string }[];
@@ -58,6 +62,47 @@ export type CaseStudy = {
 };
 
 export const cases: CaseStudy[] = [
+  {
+    slug: "riga26-imagefilm",
+    client: "Gewerberegion Uzwil & Oberbüren",
+    title: "Riga26 – Gewerbe-",
+    titleAccent: "Imagefilm.",
+    intro:
+      "Offizielles Eröffnungsvideo der Riga26 in Uzwil: ein cineastischer Imagefilm der Gewerberegion Uzwil & Oberbüren, der Menschen, Handwerk und Industrie der Region in Szene setzt.",
+    services: "Director, DoP, Edit, Score",
+    year: "2026",
+    heroImage: rigaPlaceholder,
+    challenge:
+      "Zur Eröffnung der Riga26 – der grossen Gewerbeausstellung in Uzwil – galt es, einen Imagefilm zu schaffen, der die Vielfalt, das Können und den Charakter der Gewerberegion Uzwil & Oberbüren in wenigen Minuten emotional erlebbar macht. Der Film sollte am Eröffnungsabend vor Publikum auf grosser Leinwand wirken und gleichzeitig digital weiterleben.",
+    solution:
+      "Wir entwickelten ein cineastisches Storytelling-Konzept, das die Menschen und Betriebe der Region in den Mittelpunkt stellt. Ruhige, präzise komponierte Bilder treffen auf authentische Momente aus Werkstatt, Produktion, Handwerk und Alltag – verwoben zu einem stimmigen Porträt einer lebendigen Gewerberegion.",
+    gallery: [
+      { src: rigaPlaceholder, alt: "Riga26 Imagefilm – Platzhalter Still 1" },
+      { src: rigaPlaceholder, alt: "Riga26 Imagefilm – Platzhalter Still 2" },
+      { src: rigaPlaceholder, alt: "Riga26 Imagefilm – Platzhalter Still 3" },
+    ],
+    resultTitle: "Ein emotionales Porträt der",
+    resultAccent: "Gewerberegion.",
+    resultBullets: [
+      "Offizielles Eröffnungsvideo der Riga26 in Uzwil",
+      "Premiere vor Publikum am Eröffnungsabend",
+      "Cineastische Bildsprache mit Fokus auf Menschen & Handwerk",
+      "Einsatz auf Social Media, Website und in der Messekommunikation",
+    ],
+    resultImage: rigaLogo,
+    quote:
+      "Die Riga26 zeigt die Stärke, das Können und den Zusammenhalt der Gewerberegion Uzwil & Oberbüren – eine Bühne für die Betriebe, die unsere Region jeden Tag prägen.",
+    quoteAuthor: "Riga26 – Gewerbeausstellung Uzwil",
+    bts: [
+      { src: rigaPlaceholder, alt: "BTS – Platzhalter 1" },
+      { src: rigaPlaceholder, alt: "BTS – Platzhalter 2" },
+      { src: rigaPlaceholder, alt: "BTS – Platzhalter 3" },
+      { src: rigaMap, alt: "Riga26 – Lageplan Messegelände Uzwil" },
+    ],
+    links: [
+      { label: "Zum Blogbeitrag", href: "/blog/riga26" },
+    ],
+  },
   {
     slug: "laderach",
     client: "LÄDERACH",
