@@ -245,6 +245,23 @@ function CasePage() {
         </section>
       )}
 
+      {/* Riga26 Imagefilm Embed */}
+      {c.slug === "riga26-imagefilm" && (
+        <section className="pb-8">
+          <div className="mx-auto max-w-7xl px-6 lg:px-10">
+            <div className="aspect-video overflow-hidden rounded-xl bg-card">
+              <iframe
+                src="https://www.youtube.com/embed/60m3sbsfTz0"
+                title="Riga26 – Eröffnungsvideo / Gewerbe-Imagefilm"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowFullScreen
+                className="w-full h-full"
+              />
+            </div>
+          </div>
+        </section>
+      )}
+
 
       {/* GALLERY */}
       {c.slug !== "buhler" && (
