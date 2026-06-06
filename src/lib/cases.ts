@@ -64,18 +64,18 @@ export type CaseStudy = {
 export const cases: CaseStudy[] = [
   {
     slug: "riga26-imagefilm",
-    client: "Gewerberegion Uzwil & Oberbüren",
+    client: "GV Uzwil, GV Oberbüren, AGV Uzwil",
     title: "Riga26 – Gewerbe-",
     titleAccent: "Imagefilm.",
     intro:
-      "Offizielles Eröffnungsvideo der Riga26 in Uzwil und langlebiger Imagefilm der Gewerbeverbände Uzwil & Oberbüren – cineastisch erzählt, mit Fokus auf Menschen, Handwerk und Industrie der Region.",
+      "Offizielles Eröffnungsvideo der riga26 in Uzwil und langlebiger Imagefilm der GV Uzwil, GV Oberbüren sowie der AGV Uzwil – cineastisch erzählt, mit Fokus auf Menschen, Handwerk und Industrie der Region.",
     services: "Director, DoP, Edit, Score",
     year: "2026",
     heroImage: rigaPlaceholder,
     challenge:
-      "Zur Eröffnung der Riga26 – der Regionalen Industrie- und Gewerbeausstellung 2026 in Uzwil – galt es, einen Imagefilm zu schaffen, der die Vielfalt, das Können und den Charakter der Gewerberegion Uzwil & Oberbüren in wenigen Minuten emotional erlebbar macht. Der Film sollte am Eröffnungsabend auf grosser Leinwand wirken – und darüber hinaus den beteiligten Verbänden (Gewerbeverein Uzwil, Gewerbeverein Oberbüren, AGV Uzwil) als langfristig einsetzbares Imagevideo der Region dienen.",
+      "Zur Eröffnung der riga26 – der Regionalen Industrie- und Gewerbeausstellung 2026 in Uzwil – galt es, einen Imagefilm zu schaffen, der die Vielfalt, das Können und den Charakter der Region in wenigen Minuten emotional erlebbar macht. Der Film sollte am Eröffnungstag auf grosser Leinwand wirken – und darüber hinaus den beteiligten Verbänden (GV Uzwil, GV Oberbüren, AGV Uzwil) als langfristig einsetzbares Imagevideo der Region dienen.",
     solution:
-      "Wir entwickelten ein cineastisches Storytelling-Konzept, das die Menschen und Betriebe der Region in den Mittelpunkt stellt. Ruhige, präzise komponierte Bilder treffen auf authentische Momente aus Werkstatt, Produktion, Handwerk und Alltag – ergänzt um historische Aufnahmen der Vereinigung für Kulturgut Uzwil und der Gemeinde Uzwil. So entsteht ein zeitloses Porträt einer lebendigen Wirtschaftsregion, das über die Riga26 hinaus als Imagefilm der Gewerbeverbände weiterlebt.",
+      "Wir entwickelten ein cineastisches Storytelling-Konzept, das die Menschen und Betriebe der Region in den Mittelpunkt stellt. Ruhige, präzise komponierte Bilder treffen auf authentische Momente aus Werkstatt, Produktion, Handwerk und Alltag – ergänzt um historische Aufnahmen der Vereinigung für Kulturgut Uzwil und der Gemeinde Uzwil. So entsteht ein zeitloses Porträt einer lebendigen Wirtschaftsregion, das über die riga26 hinaus als Imagefilm der GV Uzwil, GV Oberbüren und AGV Uzwil weiterlebt.",
     gallery: [
       { src: rigaPlaceholder, alt: "Riga26 Imagefilm – Platzhalter Still 1" },
       { src: rigaPlaceholder, alt: "Riga26 Imagefilm – Platzhalter Still 2" },
@@ -84,16 +84,16 @@ export const cases: CaseStudy[] = [
     resultTitle: "Ein emotionales Porträt der",
     resultAccent: "Gewerberegion.",
     resultBullets: [
-      "Offizielles Eröffnungsvideo der Riga26 in Uzwil",
-      "Premiere vor Publikum am Eröffnungsabend",
-      "Langfristiger Imagefilm der Gewerbeverbände Uzwil & Oberbüren (Gewerbeverein Uzwil, GV Oberbüren, AGV Uzwil)",
+      "Offizielles Eröffnungsvideo der riga26 in Uzwil",
+      "Premiere vor geladenem Publikum am Eröffnungstag",
+      "Langfristiger Imagefilm der GV Uzwil, GV Oberbüren und AGV Uzwil",
       "Cineastische Bildsprache mit Fokus auf Menschen, Handwerk und Industrie",
       "Einsatz auf Social Media, Websites der Verbände und in der Messekommunikation",
     ],
     resultImage: rigaLogo,
     quote:
       "Die Gewerberegion Uzwil & Oberbüren steht für Unternehmertum, Innovation, Vielfalt und starke regionale Zusammenarbeit – vom traditionellen Handwerk bis zu modernen Industriebetrieben.",
-    quoteAuthor: "Gewerberegion Uzwil & Oberbüren",
+    quoteAuthor: "GV Uzwil, GV Oberbüren, AGV Uzwil",
     bts: [
       { src: rigaPlaceholder, alt: "BTS – Platzhalter 1" },
       { src: rigaPlaceholder, alt: "BTS – Platzhalter 2" },
