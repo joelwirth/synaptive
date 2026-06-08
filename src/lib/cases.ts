@@ -40,6 +40,7 @@ import rigaStill17 from "@/assets/riga26-still-17.webp.asset.json";
 import rigaStill19 from "@/assets/riga26-still-19.webp.asset.json";
 import rigaStill20 from "@/assets/riga26-still-20.webp.asset.json";
 import rigaStill2 from "@/assets/riga26-still-2.webp.asset.json";
+import rigaStill118 from "@/assets/riga26-still-118.webp.asset.json";
 const rigaHero = rigaHeroAsset.url;
 
 export type CreditGroup = {
@@ -113,6 +114,7 @@ export const cases: CaseStudy[] = [
       { src: rigaStill20.url, alt: "Riga26 Imagefilm – Luftaufnahme Uzwil mit Alpenpanorama" },
       { src: rigaStill2.url, alt: "Riga26 Imagefilm – Historische Aufnahme Werkstatt Uzwil" },
       { src: rigaMap, alt: "Riga26 – Lageplan Messegelände Uzwil" },
+      { src: rigaStill118.url, alt: "Riga26 Imagefilm – Chocolatier bei der Arbeit mit Schoggi-Masse" },
     ],
     links: [
       { label: "Zum Blogbeitrag", href: "/blog/riga26" },
