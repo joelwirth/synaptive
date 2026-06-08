@@ -30,6 +30,8 @@ const buhlerMagazineMock = "/buhler-magazine-final.jpg";
 import rigaPlaceholder from "@/assets/riga26-placeholder.svg";
 import rigaLogo from "@/assets/riga26-logo.png";
 import rigaMap from "@/assets/riga26-map.webp";
+import rigaHeroAsset from "@/assets/riga26-hero.webp.asset.json";
+const rigaHero = rigaHeroAsset.url;
 
 export type CreditGroup = {
   title: string;
@@ -71,7 +73,7 @@ export const cases: CaseStudy[] = [
       "Offizielles Eröffnungsvideo der riga26 in Uzwil und langlebiger Imagefilm der GV Uzwil, GV Oberbüren sowie der AGV Uzwil – cineastisch erzählt, mit Fokus auf Menschen, Handwerk und Industrie der Region.",
     services: "Director, DoP, Edit, Score",
     year: "2026",
-    heroImage: rigaPlaceholder,
+    heroImage: rigaHero,
     challenge:
       "Zur Eröffnung der riga26 – der Regionalen Industrie- und Gewerbeausstellung 2026 in Uzwil – galt es, einen Imagefilm zu schaffen, der die Vielfalt, das Können und den Charakter der Region in wenigen Minuten emotional erlebbar macht. Der Film sollte am Eröffnungstag auf grosser Leinwand wirken – und darüber hinaus den beteiligten Verbänden (GV Uzwil, GV Oberbüren, AGV Uzwil) als langfristig einsetzbares Imagevideo der Region dienen.",
     solution:
