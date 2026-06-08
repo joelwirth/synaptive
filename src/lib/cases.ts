@@ -28,7 +28,7 @@ import buhlerHero from "@/assets/buhler-hero.webp";
 const buhlerMagazineMock = "/buhler-magazine-final.jpg";
 
 import rigaPlaceholder from "@/assets/riga26-placeholder.svg";
-import rigaLogo from "@/assets/riga26-logo.png";
+import rigaLandscape from "@/assets/riga-landscape.webp";
 import rigaMap from "@/assets/riga26-map.webp";
 import rigaHeroAsset from "@/assets/riga26-hero.webp.asset.json";
 const rigaHero = rigaHeroAsset.url;
@@ -92,7 +92,7 @@ export const cases: CaseStudy[] = [
       "Cineastische Bildsprache mit Fokus auf Menschen, Handwerk und Industrie",
       "Einsatz auf Social Media, Websites der Verbände und in der Messekommunikation",
     ],
-    resultImage: rigaLogo,
+    resultImage: rigaLandscape,
     quote:
       "Die Gewerberegion Uzwil & Oberbüren steht für Unternehmertum, Innovation, Vielfalt und starke regionale Zusammenarbeit – vom traditionellen Handwerk bis zu modernen Industriebetrieben.",
     quoteAuthor: "GV Uzwil, GV Oberbüren, AGV Uzwil",
