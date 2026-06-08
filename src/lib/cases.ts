@@ -28,9 +28,18 @@ import buhlerHero from "@/assets/buhler-hero.webp";
 const buhlerMagazineMock = "/buhler-magazine-final.jpg";
 
 import rigaPlaceholder from "@/assets/riga26-placeholder.svg";
-import rigaLandscape from "@/assets/riga-landscape.webp";
 import rigaMap from "@/assets/riga26-map.webp";
 import rigaHeroAsset from "@/assets/riga26-hero.webp.asset.json";
+import rigaLandscape from "@/assets/riga-landscape.webp";
+import rigaStill7 from "@/assets/riga26-still-7.webp.asset.json";
+import rigaStill10 from "@/assets/riga26-still-10.webp.asset.json";
+import rigaStill11 from "@/assets/riga26-still-11.webp.asset.json";
+import rigaStill15 from "@/assets/riga26-still-15.webp.asset.json";
+import rigaStill16 from "@/assets/riga26-still-16.webp.asset.json";
+import rigaStill17 from "@/assets/riga26-still-17.webp.asset.json";
+import rigaStill19 from "@/assets/riga26-still-19.webp.asset.json";
+import rigaStill20 from "@/assets/riga26-still-20.webp.asset.json";
+import rigaStill2 from "@/assets/riga26-still-2.webp.asset.json";
 const rigaHero = rigaHeroAsset.url;
 
 export type CreditGroup = {
@@ -79,9 +88,9 @@ export const cases: CaseStudy[] = [
     solution:
       "Wir entwickelten ein cineastisches Storytelling-Konzept, das die Menschen und Betriebe der Region in den Mittelpunkt stellt. Ruhige, präzise komponierte Bilder treffen auf authentische Momente aus Werkstatt, Produktion, Handwerk und Alltag – ergänzt um historische Aufnahmen der Vereinigung für Kulturgut Uzwil und der Gemeinde Uzwil. So entsteht ein zeitloses Porträt einer lebendigen Wirtschaftsregion, das über die riga26 hinaus als Imagefilm der GV Uzwil, GV Oberbüren und AGV Uzwil weiterlebt.",
     gallery: [
-      { src: rigaPlaceholder, alt: "Riga26 Imagefilm – Platzhalter Still 1" },
-      { src: rigaPlaceholder, alt: "Riga26 Imagefilm – Platzhalter Still 2" },
-      { src: rigaPlaceholder, alt: "Riga26 Imagefilm – Platzhalter Still 3" },
+      { src: rigaStill19.url, alt: "Riga26 Imagefilm – Luftaufnahme Industriegebiet Uzwil bei Tag" },
+      { src: rigaStill7.url, alt: "Riga26 Imagefilm – Schreiner an der Kreissäge im Werkstatt" },
+      { src: rigaStill16.url, alt: "Riga26 Imagefilm – Portrait Unternehmer im Interview" },
     ],
     resultTitle: "Ein emotionales Porträt der",
     resultAccent: "Gewerberegion.",
@@ -97,9 +106,12 @@ export const cases: CaseStudy[] = [
       "Die Gewerberegion Uzwil & Oberbüren steht für Unternehmertum, Innovation, Vielfalt und starke regionale Zusammenarbeit – vom traditionellen Handwerk bis zu modernen Industriebetrieben.",
     quoteAuthor: "GV Uzwil, GV Oberbüren, AGV Uzwil",
     bts: [
-      { src: rigaPlaceholder, alt: "BTS – Platzhalter 1" },
-      { src: rigaPlaceholder, alt: "BTS – Platzhalter 2" },
-      { src: rigaPlaceholder, alt: "BTS – Platzhalter 3" },
+      { src: rigaStill10.url, alt: "Riga26 Imagefilm – Klavierbauerin bei der Arbeit am Instrument" },
+      { src: rigaStill11.url, alt: "Riga26 Imagefilm – Detailaufnahme Hände beim Klavierstimmen" },
+      { src: rigaStill15.url, alt: "Riga26 Imagefilm – Bühler-Mitarbeiter an Produktionsanlage" },
+      { src: rigaStill17.url, alt: "Riga26 Imagefilm – Industriehalle mit Bediener an Maschine" },
+      { src: rigaStill20.url, alt: "Riga26 Imagefilm – Luftaufnahme Uzwil mit Alpenpanorama" },
+      { src: rigaStill2.url, alt: "Riga26 Imagefilm – Historische Aufnahme Werkstatt Uzwil" },
       { src: rigaMap, alt: "Riga26 – Lageplan Messegelände Uzwil" },
     ],
     links: [
