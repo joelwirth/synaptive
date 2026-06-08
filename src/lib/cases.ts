@@ -117,7 +117,6 @@ export const cases: CaseStudy[] = [
       { src: rigaStill118.url, alt: "Riga26 Imagefilm – Chocolatier bei der Arbeit mit Schoggi-Masse" },
     ],
     links: [
-      { label: "Zum Blogbeitrag", href: "/blog/riga26" },
       { label: "Gewerbeverein Uzwil", href: "https://www.gewerbeverein-uzwil.ch" },
       { label: "GV Oberbüren", href: "https://www.gv-oberbueren.ch" },
       { label: "AGV Uzwil", href: "https://www.agv-uzwil.ch" },
