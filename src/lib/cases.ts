@@ -28,7 +28,7 @@ import buhlerHero from "@/assets/buhler-hero.webp";
 const buhlerMagazineMock = "/buhler-magazine-final.jpg";
 
 import rigaPlaceholder from "@/assets/riga26-placeholder.svg";
-import rigaMap from "@/assets/riga26-map.webp";
+import rigaMap from "@/assets/riga26-new-map.webp";
 import rigaHeroAsset from "@/assets/riga26-hero.webp.asset.json";
 import rigaLandscape from "@/assets/riga-landscape.webp";
 import rigaStill7 from "@/assets/riga26-still-7.webp.asset.json";
