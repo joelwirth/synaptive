@@ -205,7 +205,7 @@ function CasePage() {
               className="aspect-[4/5] overflow-hidden rounded-xl bg-card group relative cursor-zoom-in"
               aria-label="Hero-Bild vergrössern"
             >
-              <img src={c.heroImage} alt={`${c.client} – ${c.title} ${c.titleAccent}`} className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.02]" />
+              <img src={c.heroImage} alt={`${c.client} – ${c.title} ${c.titleAccent}`} className={`w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.02] ${c.slug === "riga26-imagefilm" ? "object-left" : ""}`} />
               <span className="absolute top-3 right-3 grid place-items-center w-9 h-9 rounded-full bg-background/70 backdrop-blur text-foreground opacity-0 group-hover:opacity-100 transition-opacity">
                 <ZoomIn className="w-4 h-4" />
               </span>
