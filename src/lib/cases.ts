@@ -40,6 +40,7 @@ import rigaStill17 from "@/assets/riga26-still-17.webp.asset.json";
 import rigaStill19 from "@/assets/riga26-still-19.webp.asset.json";
 import rigaStill20 from "@/assets/riga26-still-20.webp.asset.json";
 import rigaStill2 from "@/assets/riga26-still-2.webp.asset.json";
+import rigaAerial from "@/assets/riga26-aerial.webp.asset.json";
 const rigaHero = rigaHeroAsset.url;
 
 export type CreditGroup = {
@@ -91,6 +92,7 @@ export const cases: CaseStudy[] = [
       { src: rigaStill19.url, alt: "Riga26 Imagefilm – Luftaufnahme Industriegebiet Uzwil bei Tag" },
       { src: rigaStill7.url, alt: "Riga26 Imagefilm – Schreiner an der Kreissäge im Werkstatt" },
       { src: rigaStill16.url, alt: "Riga26 Imagefilm – Portrait Unternehmer im Interview" },
+      { src: rigaAerial.url, alt: "Riga26 Imagefilm – Luftaufnahme Industrieareal Uzwil mit Alpensicht" },
     ],
     resultTitle: "Ein emotionales Porträt der",
     resultAccent: "Gewerberegion.",
