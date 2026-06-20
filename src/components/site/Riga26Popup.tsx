@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { Link, useRouterState } from "@tanstack/react-router";
+import { Link, useRouterState, useNavigate } from "@tanstack/react-router";
 import { X, ArrowRight, MapPin } from "lucide-react";
 
 const STORAGE_KEY = "riga26-popup-dismissed";
