@@ -8,6 +8,7 @@ const DELAY_MS = 3000;
 export function Riga26Popup() {
   const [open, setOpen] = useState(false);
   const { location } = useRouterState();
+  const navigate = useNavigate();
 
   useEffect(() => {
     if (typeof window === "undefined") return;
