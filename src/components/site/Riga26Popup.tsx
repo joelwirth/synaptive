@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { Link, useRouterState } from "@tanstack/react-router";
+import { Link, useRouterState, useNavigate } from "@tanstack/react-router";
 import { X, ArrowRight, MapPin } from "lucide-react";
 
 const STORAGE_KEY = "riga26-popup-dismissed";
@@ -8,6 +8,7 @@ const DELAY_MS = 3000;
 export function Riga26Popup() {
   const [open, setOpen] = useState(false);
   const { location } = useRouterState();
+  const navigate = useNavigate();
 
   useEffect(() => {
     if (typeof window === "undefined") return;
@@ -93,23 +94,28 @@ export function Riga26Popup() {
           </p>
 
           <div className="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-3">
-            <Link
-              to="/projekte/$slug"
-              params={{ slug: "riga26-imagefilm" }}
-              onClick={close}
+            <button
+              type="button"
+              onClick={() => {
+                close();
+                navigate({ to: "/projekte/$slug", params: { slug: "riga26-imagefilm" } });
+              }}
               className="inline-flex items-center justify-center gap-2 rounded-full bg-primary text-primary-foreground px-5 py-3 text-sm font-medium hover:opacity-90 transition-opacity"
             >
               Zur Case Study
               <ArrowRight className="h-4 w-4" />
-            </Link>
-            <Link
-              to="/blog/riga26"
-              onClick={close}
+            </button>
+            <button
+              type="button"
+              onClick={() => {
+                close();
+                navigate({ to: "/blog/riga26" });
+              }}
               className="inline-flex items-center justify-center gap-2 rounded-full border border-border bg-card text-foreground px-5 py-3 text-sm font-medium hover:border-primary transition-colors"
             >
               Zum Blogbeitrag
               <ArrowRight className="h-4 w-4" />
-            </Link>
+            </button>
           </div>
         </div>
       </div>
